@@ -1,0 +1,32 @@
+b4、 manage ne集中运维平台分为厂小控后
+2平层
+[4.开放接)2.
+对外提侠API，支持对择弟三为系统：
+65医维中提服维能力厂小首警监控
+2、研百动化
+配置笔理数报库，
+3、CMDB
+4、系统发理、维工具箱
+2分格室
+4.指挥室。
+67.的1乐点营能招人资源运营.风险运营
+办、质是运营·放车心营
+4预整预测
+简单网堵官理协以，常用北同网管对接协心
+68.eSight北同接1z协以【SNp
+文件促输协以.旧于报性能/告艺钟件
+FTP
+THTTPS
+2信息收集
+2、基石出云年以u格：FnsinCore
+13存确多品巡啦：调用不筛多品自有持迪行心检，
+71.ChondivetDebug 的 Server新果在控别点的一台度拟,Server里需的组件托
+C小找圳/抓Server
+2.HawkEye Contmller
+3.HawkEye Analyzer
+14、Redlis 组件.
+计点网统点上VRowter/ENAT 行抓树发
+72.版本的Clondivetbebug时
+2、BRCBoard Pouter)果a国oAl
+3、ELB(弹性负我均)
+4.硬件女换机/荡火垢

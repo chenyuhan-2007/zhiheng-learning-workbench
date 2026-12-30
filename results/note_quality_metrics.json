@@ -1,0 +1,10 @@
+{
+  "samples": 2459,
+  "label_distribution": {
+    "知识点": 1764,
+    "噪声": 677,
+    "问题": 18
+  },
+  "status": "weak-supervision",
+  "note": "本地资料弱监督训练；指标仅用于稳定性检查，不代表人工真值准确率。"
+}

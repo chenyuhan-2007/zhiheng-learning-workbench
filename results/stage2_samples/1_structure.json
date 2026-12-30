@@ -1,0 +1,1021 @@
+{
+  "file": "1.pptx",
+  "source_type": "PPT演示文稿",
+  "page_count": 2,
+  "pages": [
+    {
+      "page": 1,
+      "title": "",
+      "source": "PPT原生文本与表格",
+      "confidence": 1.0,
+      "needs_review": false,
+      "blocks": [],
+      "block_count": 0,
+      "native_block_count": 0,
+      "image_ocr_count": 0,
+      "has_image_ocr": false
+    },
+    {
+      "page": 2,
+      "title": "Adapted Visual Branch",
+      "source": "PPT原生文本与表格",
+      "confidence": 1.0,
+      "needs_review": false,
+      "blocks": [
+        {
+          "id": "p2_b60",
+          "order": 60,
+          "shape_id": 180,
+          "shape_name": "Adapted branch heading",
+          "kind": "title",
+          "text": "Adapted Visual Branch",
+          "items": [
+            {
+              "text": "Adapted Visual Branch",
+              "level": 0,
+              "is_bullet": false
+            }
+          ],
+          "paragraph_count": 1,
+          "source": "PPT原生文本",
+          "confidence": 1.0,
+          "needs_review": false,
+          "group_path": "",
+          "left": 1.747,
+          "top": 0.902,
+          "width": 2.147,
+          "height": 0.214
+        },
+        {
+          "id": "p2_b136",
+          "order": 136,
+          "shape_id": 288,
+          "shape_name": "Legend frozen",
+          "kind": "body",
+          "text": "Frozen",
+          "items": [
+            {
+              "text": "Frozen",
+              "level": 0,
+              "is_bullet": false
+            }
+          ],
+          "paragraph_count": 1,
+          "source": "PPT原生文本",
+          "confidence": 1.0,
+          "needs_review": false,
+          "group_path": "g133",
+          "left": 11.624,
+          "top": 0.847,
+          "width": 0.001,
+          "height": 0.0
+        },
+        {
+          "id": "p2_b137",
+          "order": 137,
+          "shape_id": 290,
+          "shape_name": "Legend trainable",
+          "kind": "body",
+          "text": "Trainable",
+          "items": [
+            {
+              "text": "Trainable",
+              "level": 0,
+              "is_bullet": false
+            }
+          ],
+          "paragraph_count": 1,
+          "source": "PPT原生文本",
+          "confidence": 1.0,
+          "needs_review": false,
+          "group_path": "g133",
+          "left": 11.624,
+          "top": 0.848,
+          "width": 0.001,
+          "height": 0.0
+        },
+        {
+          "id": "p2_b138",
+          "order": 138,
+          "shape_id": 291,
+          "shape_name": "Legend forward",
+          "kind": "body",
+          "text": "Forward",
+          "items": [
+            {
+              "text": "Forward",
+              "level": 0,
+              "is_bullet": false
+            }
+          ],
+          "paragraph_count": 1,
+          "source": "PPT原生文本",
+          "confidence": 1.0,
+          "needs_review": false,
+          "group_path": "g133",
+          "left": 11.624,
+          "top": 0.848,
+          "width": 0.001,
+          "height": 0.0
+        },
+        {
+          "id": "p2_b139",
+          "order": 139,
+          "shape_id": 292,
+          "shape_name": "Legend backward",
+          "kind": "body",
+          "text": "Backward",
+          "items": [
+            {
+              "text": "Backward",
+              "level": 0,
+              "is_bullet": false
+            }
+          ],
+          "paragraph_count": 1,
+          "source": "PPT原生文本",
+          "confidence": 1.0,
+          "needs_review": false,
+          "group_path": "g133",
+          "left": 11.624,
+          "top": 0.848,
+          "width": 0.001,
+          "height": 0.0
+        },
+        {
+          "id": "p2_b155",
+          "order": 155,
+          "shape_id": 178,
+          "shape_name": "Image x label",
+          "kind": "body",
+          "text": "Image input",
+          "items": [
+            {
+              "text": "Image input",
+              "level": 0,
+              "is_bullet": false
+            }
+          ],
+          "paragraph_count": 1,
+          "source": "PPT原生文本",
+          "confidence": 1.0,
+          "needs_review": false,
+          "group_path": "",
+          "left": 0.362,
+          "top": 1.146,
+          "width": 1.022,
+          "height": 0.249
+        },
+        {
+          "id": "p2_b70",
+          "order": 70,
+          "shape_id": 192,
+          "shape_name": "z feature label",
+          "kind": "body",
+          "text": "z (B × 768)",
+          "items": [
+            {
+              "text": "z (B × 768)",
+              "level": 0,
+              "is_bullet": false
+            }
+          ],
+          "paragraph_count": 1,
+          "source": "PPT原生文本",
+          "confidence": 1.0,
+          "needs_review": false,
+          "group_path": "",
+          "left": 4.702,
+          "top": 1.031,
+          "width": 1.321,
+          "height": 0.197
+        },
+        {
+          "id": "p2_b64",
+          "order": 64,
+          "shape_id": 184,
+          "shape_name": "Adapted encoder label",
+          "kind": "body",
+          "text": "CLIP ViT-L/14",
+          "items": [
+            {
+              "text": "CLIP ViT-L/14",
+              "level": 0,
+              "is_bullet": false
+            }
+          ],
+          "paragraph_count": 1,
+          "source": "PPT原生文本",
+          "confidence": 1.0,
+          "needs_review": false,
+          "group_path": "",
+          "left": 2.066,
+          "top": 1.241,
+          "width": 1.377,
+          "height": 0.233
+        },
+        {
+          "id": "p2_b65",
+          "order": 65,
+          "shape_id": 185,
+          "shape_name": "Adapter plus",
+          "kind": "body",
+          "text": "+",
+          "items": [
+            {
+              "text": "+",
+              "level": 0,
+              "is_bullet": false
+            }
+          ],
+          "paragraph_count": 1,
+          "source": "PPT原生文本",
+          "confidence": 1.0,
+          "needs_review": false,
+          "group_path": "",
+          "left": 3.332,
+          "top": 1.247,
+          "width": 0.145,
+          "height": 0.233
+        },
+        {
+          "id": "p2_b11",
+          "order": 11,
+          "shape_id": 18,
+          "shape_name": "LoRA box",
+          "kind": "body",
+          "text": "LoRA",
+          "items": [
+            {
+              "text": "LoRA",
+              "level": 0,
+              "is_bullet": false
+            }
+          ],
+          "paragraph_count": 1,
+          "source": "PPT原生文本",
+          "confidence": 1.0,
+          "needs_review": false,
+          "group_path": "",
+          "left": 3.471,
+          "top": 1.204,
+          "width": 0.781,
+          "height": 0.268
+        },
+        {
+          "id": "p2_b73",
+          "order": 73,
+          "shape_id": 200,
+          "shape_name": "Image head label",
+          "kind": "body",
+          "text": "Image Head",
+          "items": [
+            {
+              "text": "Image Head",
+              "level": 0,
+              "is_bullet": false
+            }
+          ],
+          "paragraph_count": 1,
+          "source": "PPT原生文本",
+          "confidence": 1.0,
+          "needs_review": false,
+          "group_path": "",
+          "left": 6.556,
+          "top": 1.241,
+          "width": 1.063,
+          "height": 0.233
+        },
+        {
+          "id": "p2_b61",
+          "order": 61,
+          "shape_id": 181,
+          "shape_name": "Frozen branch heading",
+          "kind": "body",
+          "text": "Frozen Reference Branch",
+          "items": [
+            {
+              "text": "Frozen Reference Branch",
+              "level": 0,
+              "is_bullet": false
+            }
+          ],
+          "paragraph_count": 1,
+          "source": "PPT原生文本",
+          "confidence": 1.0,
+          "needs_review": false,
+          "group_path": "",
+          "left": 1.762,
+          "top": 1.78,
+          "width": 2.306,
+          "height": 0.217
+        },
+        {
+          "id": "p2_b71",
+          "order": 71,
+          "shape_id": 195,
+          "shape_name": "f ref feature shape",
+          "kind": "body",
+          "text": "(B × 768)",
+          "items": [
+            {
+              "text": "(B × 768)",
+              "level": 0,
+              "is_bullet": false
+            }
+          ],
+          "paragraph_count": 1,
+          "source": "PPT原生文本",
+          "confidence": 1.0,
+          "needs_review": false,
+          "group_path": "",
+          "left": 5.049,
+          "top": 1.847,
+          "width": 0.845,
+          "height": 0.177
+        },
+        {
+          "id": "p2_b67",
+          "order": 67,
+          "shape_id": 189,
+          "shape_name": "Frozen encoder label",
+          "kind": "body",
+          "text": "CLIP ViT-L/14",
+          "items": [
+            {
+              "text": "CLIP ViT-L/14",
+              "level": 0,
+              "is_bullet": false
+            }
+          ],
+          "paragraph_count": 1,
+          "source": "PPT原生文本",
+          "confidence": 1.0,
+          "needs_review": false,
+          "group_path": "",
+          "left": 2.174,
+          "top": 2.076,
+          "width": 1.651,
+          "height": 0.233
+        },
+        {
+          "id": "p2_b74",
+          "order": 74,
+          "shape_id": 202,
+          "shape_name": "Reference head label",
+          "kind": "body",
+          "text": "Reference Head",
+          "items": [
+            {
+              "text": "Reference Head",
+              "level": 0,
+              "is_bullet": false
+            }
+          ],
+          "paragraph_count": 1,
+          "source": "PPT原生文本",
+          "confidence": 1.0,
+          "needs_review": false,
+          "group_path": "",
+          "left": 6.44,
+          "top": 2.081,
+          "width": 1.298,
+          "height": 0.254
+        },
+        {
+          "id": "p2_b77",
+          "order": 77,
+          "shape_id": 222,
+          "shape_name": "Loss sum symbol",
+          "kind": "body",
+          "text": "+",
+          "items": [
+            {
+              "text": "+",
+              "level": 0,
+              "is_bullet": false
+            }
+          ],
+          "paragraph_count": 1,
+          "source": "PPT原生文本",
+          "confidence": 1.0,
+          "needs_review": false,
+          "group_path": "",
+          "left": 10.611,
+          "top": 2.133,
+          "width": 0.322,
+          "height": 0.329
+        },
+        {
+          "id": "p2_b157",
+          "order": 157,
+          "shape_id": 48,
+          "shape_name": "文本框 47",
+          "kind": "body",
+          "text": "Text input\nA small black-and-white dog lying on a beige sofa.",
+          "items": [
+            {
+              "text": "Text input",
+              "level": 0,
+              "is_bullet": false
+            },
+            {
+              "text": "A small black-and-white dog lying on a beige sofa.",
+              "level": 0,
+              "is_bullet": false
+            }
+          ],
+          "paragraph_count": 2,
+          "source": "PPT原生文本",
+          "confidence": 1.0,
+          "needs_review": false,
+          "group_path": "",
+          "left": 0.298,
+          "top": 2.496,
+          "width": 1.226,
+          "height": 0.739
+        },
+        {
+          "id": "p2_b62",
+          "order": 62,
+          "shape_id": 182,
+          "shape_name": "Auxiliary branch heading",
+          "kind": "body",
+          "text": "Auxiliary Text Branch",
+          "items": [
+            {
+              "text": "Auxiliary Text Branch",
+              "level": 0,
+              "is_bullet": false
+            }
+          ],
+          "paragraph_count": 1,
+          "source": "PPT原生文本",
+          "confidence": 1.0,
+          "needs_review": false,
+          "group_path": "",
+          "left": 1.783,
+          "top": 2.513,
+          "width": 1.758,
+          "height": 0.228
+        },
+        {
+          "id": "p2_b72",
+          "order": 72,
+          "shape_id": 198,
+          "shape_name": "f text feature shape",
+          "kind": "body",
+          "text": "(B × 768)",
+          "items": [
+            {
+              "text": "(B × 768)",
+              "level": 0,
+              "is_bullet": false
+            }
+          ],
+          "paragraph_count": 1,
+          "source": "PPT原生文本",
+          "confidence": 1.0,
+          "needs_review": false,
+          "group_path": "",
+          "left": 5.162,
+          "top": 2.602,
+          "width": 0.716,
+          "height": 0.195
+        },
+        {
+          "id": "p2_b182",
+          "order": 182,
+          "shape_id": 60,
+          "shape_name": "文本框 59",
+          "kind": "body",
+          "text": "Modified Backward Signal",
+          "items": [
+            {
+              "text": "Modified Backward Signal",
+              "level": 0,
+              "is_bullet": false
+            }
+          ],
+          "paragraph_count": 1,
+          "source": "PPT原生文本",
+          "confidence": 1.0,
+          "needs_review": false,
+          "group_path": "",
+          "left": 12.732,
+          "top": 2.627,
+          "width": 0.503,
+          "height": 2.281
+        },
+        {
+          "id": "p2_b69",
+          "order": 69,
+          "shape_id": 191,
+          "shape_name": "Auxiliary encoder label",
+          "kind": "body",
+          "text": "CLIP Text Encoder",
+          "items": [
+            {
+              "text": "CLIP Text Encoder",
+              "level": 0,
+              "is_bullet": false
+            }
+          ],
+          "paragraph_count": 1,
+          "source": "PPT原生文本",
+          "confidence": 1.0,
+          "needs_review": false,
+          "group_path": "",
+          "left": 2.153,
+          "top": 2.825,
+          "width": 1.852,
+          "height": 0.233
+        },
+        {
+          "id": "p2_b75",
+          "order": 75,
+          "shape_id": 204,
+          "shape_name": "Text head label",
+          "kind": "body",
+          "text": "Text Head",
+          "items": [
+            {
+              "text": "Text Head",
+              "level": 0,
+              "is_bullet": false
+            }
+          ],
+          "paragraph_count": 1,
+          "source": "PPT原生文本",
+          "confidence": 1.0,
+          "needs_review": false,
+          "group_path": "",
+          "left": 6.66,
+          "top": 2.833,
+          "width": 1.016,
+          "height": 0.246
+        },
+        {
+          "id": "p2_b159",
+          "order": 159,
+          "shape_id": 25,
+          "shape_name": "文本框 24",
+          "kind": "body",
+          "text": "Signal Extraction",
+          "items": [
+            {
+              "text": "Signal Extraction",
+              "level": 0,
+              "is_bullet": false
+            }
+          ],
+          "paragraph_count": 1,
+          "source": "PPT原生文本",
+          "confidence": 1.0,
+          "needs_review": false,
+          "group_path": "",
+          "left": 1.651,
+          "top": 3.419,
+          "width": 1.715,
+          "height": 0.301
+        },
+        {
+          "id": "p2_b124",
+          "order": 124,
+          "shape_id": 438,
+          "shape_name": "文本框 437",
+          "kind": "body",
+          "text": "DAC:Direction-Amplitude Coordination",
+          "items": [
+            {
+              "text": "DAC:Direction-Amplitude Coordination",
+              "level": 0,
+              "is_bullet": false
+            }
+          ],
+          "paragraph_count": 1,
+          "source": "PPT原生文本",
+          "confidence": 1.0,
+          "needs_review": false,
+          "group_path": "",
+          "left": 7.492,
+          "top": 3.448,
+          "width": 3.378,
+          "height": 0.301
+        },
+        {
+          "id": "p2_b79",
+          "order": 79,
+          "shape_id": 248,
+          "shape_name": "a visual reference symbol",
+          "kind": "body",
+          "text": "a",
+          "items": [
+            {
+              "text": "a",
+              "level": 0,
+              "is_bullet": false
+            }
+          ],
+          "paragraph_count": 1,
+          "source": "PPT原生文本",
+          "confidence": 1.0,
+          "needs_review": false,
+          "group_path": "",
+          "left": 3.568,
+          "top": 3.926,
+          "width": 1.023,
+          "height": 0.225
+        },
+        {
+          "id": "p2_b121",
+          "order": 121,
+          "shape_id": 435,
+          "shape_name": "文本框 434",
+          "kind": "body",
+          "text": "RPR:Reference-Preserving Rectification",
+          "items": [
+            {
+              "text": "RPR:Reference-Preserving Rectification",
+              "level": 0,
+              "is_bullet": false
+            }
+          ],
+          "paragraph_count": 1,
+          "source": "PPT原生文本",
+          "confidence": 1.0,
+          "needs_review": false,
+          "group_path": "",
+          "left": 5.119,
+          "top": 3.941,
+          "width": 3.931,
+          "height": 0.301
+        },
+        {
+          "id": "p2_b122",
+          "order": 122,
+          "shape_id": 437,
+          "shape_name": "文本框 436",
+          "kind": "body",
+          "text": "AAC:Adaptive Amplitude Constraint",
+          "items": [
+            {
+              "text": "AAC:Adaptive Amplitude Constraint",
+              "level": 0,
+              "is_bullet": false
+            }
+          ],
+          "paragraph_count": 1,
+          "source": "PPT原生文本",
+          "confidence": 1.0,
+          "needs_review": false,
+          "group_path": "",
+          "left": 8.643,
+          "top": 3.943,
+          "width": 3.681,
+          "height": 0.301
+        },
+        {
+          "id": "p2_b176",
+          "order": 176,
+          "shape_id": 246,
+          "shape_name": "Min clamp label",
+          "kind": "body",
+          "text": "min(·, 0)",
+          "items": [
+            {
+              "text": "min(·, 0)",
+              "level": 0,
+              "is_bullet": false
+            }
+          ],
+          "paragraph_count": 1,
+          "source": "PPT原生文本",
+          "confidence": 1.0,
+          "needs_review": false,
+          "group_path": "",
+          "left": 2.424,
+          "top": 4.097,
+          "width": 0.757,
+          "height": 0.217
+        },
+        {
+          "id": "p2_b80",
+          "order": 80,
+          "shape_id": 249,
+          "shape_name": "a visual reference caption",
+          "kind": "body",
+          "text": "(visual reference)",
+          "items": [
+            {
+              "text": "(visual reference)",
+              "level": 0,
+              "is_bullet": false
+            }
+          ],
+          "paragraph_count": 1,
+          "source": "PPT原生文本",
+          "confidence": 1.0,
+          "needs_review": false,
+          "group_path": "",
+          "left": 3.436,
+          "top": 4.174,
+          "width": 1.249,
+          "height": 0.161
+        },
+        {
+          "id": "p2_b161",
+          "order": 161,
+          "shape_id": 419,
+          "shape_name": "a visual reference symbol",
+          "kind": "body",
+          "text": "stop-grad",
+          "items": [
+            {
+              "text": "stop-grad",
+              "level": 0,
+              "is_bullet": false
+            }
+          ],
+          "paragraph_count": 1,
+          "source": "PPT原生文本",
+          "confidence": 1.0,
+          "needs_review": false,
+          "group_path": "",
+          "left": 3.59,
+          "top": 4.41,
+          "width": 1.023,
+          "height": 0.225
+        },
+        {
+          "id": "p2_b84",
+          "order": 84,
+          "shape_id": 261,
+          "shape_name": "RPR vector b label",
+          "kind": "body",
+          "text": "b",
+          "items": [
+            {
+              "text": "b",
+              "level": 0,
+              "is_bullet": false
+            }
+          ],
+          "paragraph_count": 1,
+          "source": "PPT原生文本",
+          "confidence": 1.0,
+          "needs_review": false,
+          "group_path": "",
+          "left": 5.341,
+          "top": 4.535,
+          "width": 0.274,
+          "height": 0.25
+        },
+        {
+          "id": "p2_b85",
+          "order": 85,
+          "shape_id": 262,
+          "shape_name": "RPR vector q label",
+          "kind": "body",
+          "text": "r",
+          "items": [
+            {
+              "text": "r",
+              "level": 0,
+              "is_bullet": false
+            }
+          ],
+          "paragraph_count": 1,
+          "source": "PPT原生文本",
+          "confidence": 1.0,
+          "needs_review": false,
+          "group_path": "",
+          "left": 6.224,
+          "top": 4.455,
+          "width": 0.266,
+          "height": 0.242
+        },
+        {
+          "id": "p2_b81",
+          "order": 81,
+          "shape_id": 250,
+          "shape_name": "b candidate symbol",
+          "kind": "body",
+          "text": "b",
+          "items": [
+            {
+              "text": "b",
+              "level": 0,
+              "is_bullet": false
+            }
+          ],
+          "paragraph_count": 1,
+          "source": "PPT原生文本",
+          "confidence": 1.0,
+          "needs_review": false,
+          "group_path": "",
+          "left": 3.805,
+          "top": 4.942,
+          "width": 0.499,
+          "height": 0.224
+        },
+        {
+          "id": "p2_b178",
+          "order": 178,
+          "shape_id": 457,
+          "shape_name": "RPR vector q label",
+          "kind": "body",
+          "text": "q",
+          "items": [
+            {
+              "text": "q",
+              "level": 0,
+              "is_bullet": false
+            }
+          ],
+          "paragraph_count": 1,
+          "source": "PPT原生文本",
+          "confidence": 1.0,
+          "needs_review": false,
+          "group_path": "",
+          "left": 8.459,
+          "top": 4.808,
+          "width": 0.289,
+          "height": 0.28
+        },
+        {
+          "id": "p2_b86",
+          "order": 86,
+          "shape_id": 273,
+          "shape_name": "AAC vector g label",
+          "kind": "body",
+          "text": "g",
+          "items": [
+            {
+              "text": "g",
+              "level": 0,
+              "is_bullet": false
+            }
+          ],
+          "paragraph_count": 1,
+          "source": "PPT原生文本",
+          "confidence": 1.0,
+          "needs_review": false,
+          "group_path": "",
+          "left": 10.151,
+          "top": 4.826,
+          "width": 0.25,
+          "height": 0.242
+        },
+        {
+          "id": "p2_b78",
+          "order": 78,
+          "shape_id": 247,
+          "shape_name": "ReLU label",
+          "kind": "body",
+          "text": "ReLU(·)",
+          "items": [
+            {
+              "text": "ReLU(·)",
+              "level": 0,
+              "is_bullet": false
+            }
+          ],
+          "paragraph_count": 1,
+          "source": "PPT原生文本",
+          "confidence": 1.0,
+          "needs_review": false,
+          "group_path": "",
+          "left": 2.453,
+          "top": 5.074,
+          "width": 0.724,
+          "height": 0.264
+        },
+        {
+          "id": "p2_b82",
+          "order": 82,
+          "shape_id": 251,
+          "shape_name": "b candidate caption",
+          "kind": "body",
+          "text": "(candidate)",
+          "items": [
+            {
+              "text": "(candidate)",
+              "level": 0,
+              "is_bullet": false
+            }
+          ],
+          "paragraph_count": 1,
+          "source": "PPT原生文本",
+          "confidence": 1.0,
+          "needs_review": false,
+          "group_path": "",
+          "left": 3.608,
+          "top": 5.176,
+          "width": 0.897,
+          "height": 0.161
+        },
+        {
+          "id": "p2_b164",
+          "order": 164,
+          "shape_id": 8,
+          "shape_name": "a visual reference symbol",
+          "kind": "body",
+          "text": "stop-grad",
+          "items": [
+            {
+              "text": "stop-grad",
+              "level": 0,
+              "is_bullet": false
+            }
+          ],
+          "paragraph_count": 1,
+          "source": "PPT原生文本",
+          "confidence": 1.0,
+          "needs_review": false,
+          "group_path": "",
+          "left": 3.591,
+          "top": 5.421,
+          "width": 1.023,
+          "height": 0.225
+        },
+        {
+          "id": "p2_b119",
+          "order": 119,
+          "shape_id": 427,
+          "shape_name": "RPR vector q label",
+          "kind": "body",
+          "text": "u",
+          "items": [
+            {
+              "text": "u",
+              "level": 0,
+              "is_bullet": false
+            }
+          ],
+          "paragraph_count": 1,
+          "source": "PPT原生文本",
+          "confidence": 1.0,
+          "needs_review": false,
+          "group_path": "",
+          "left": 6.147,
+          "top": 5.464,
+          "width": 0.266,
+          "height": 0.242
+        },
+        {
+          "id": "p2_b88",
+          "order": 88,
+          "shape_id": 275,
+          "shape_name": "AAC vector sd label",
+          "kind": "body",
+          "text": "sd",
+          "items": [
+            {
+              "text": "sd",
+              "level": 0,
+              "is_bullet": false
+            }
+          ],
+          "paragraph_count": 1,
+          "source": "PPT原生文本",
+          "confidence": 1.0,
+          "needs_review": false,
+          "group_path": "",
+          "left": 9.704,
+          "top": 5.627,
+          "width": 0.419,
+          "height": 0.25
+        },
+        {
+          "id": "p2_b87",
+          "order": 87,
+          "shape_id": 274,
+          "shape_name": "AAC vector d label",
+          "kind": "body",
+          "text": "d",
+          "items": [
+            {
+              "text": "d",
+              "level": 0,
+              "is_bullet": false
+            }
+          ],
+          "paragraph_count": 1,
+          "source": "PPT原生文本",
+          "confidence": 1.0,
+          "needs_review": false,
+          "group_path": "",
+          "left": 10.196,
+          "top": 5.557,
+          "width": 0.258,
+          "height": 0.25
+        }
+      ],
+      "block_count": 41,
+      "native_block_count": 41,
+      "image_ocr_count": 0,
+      "has_image_ocr": false
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+tab
+172、虚拟化的特点[份飞
+caps
+en
+14.独立，
+shift
+173应拟化是海hypervisor进科模拟实m.宠装夫宠器引馨面NanegpaeCgrop.
+Namespace
+ctrl
+限制资源（cpU内布，提晓器长多能用多少资源）
+Hgpemisor（kvm机机度机化层，
+Dookerfrle
+：镜像拍建服本
+门4.给名女享立机日校，虐拟机不支女享内校。
+17b.一么服务装二-个以启动1000+完
+177.Docker身个开源的气
+17a.Docker构
+2.DockerDaemon迪社.负美管边镜象亮名.月培环源
+(C1S禁相）
+Pegi3tg镜像裤
+Xbocker Container 老书.
+5oclerImages镜缘烫板tw#o
+我层仔时，酒循01标准
+Lb.Cortainerd
+·CSI完饰接不
+OC1开级究器标准
+：CM1宠表网铭折（管网场）
+181.kbernetes从L版本年奶移际对dlockerohim的直择支择
+182、2mnC灵由docker么习15年特0C1克的nhme1具
+184、完器之间使用pervso隔岛a
+18、Linnx cgmup* (控组)作限说,两尚进程组励炎源使用实发添配解让
+S pid
+(ob.Linnx nameSpave
+Ver
+015
+Mnt

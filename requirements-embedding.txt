@@ -1,0 +1,8 @@
+# Optional multilingual MiniLM sentence-alignment enhancement.
+# The main BGE knowledge clustering uses transformers and torch from
+# requirements.txt; sentence-transformers is not required for it.
+sentence-transformers>=3.0
+torch>=2.2
+# Optional domain Word2Vec auxiliary signal. BGE remains the primary model.
+jieba>=0.42
+gensim>=4.3

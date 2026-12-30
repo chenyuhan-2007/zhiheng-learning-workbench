@@ -1,0 +1,156 @@
+{
+  "source": "teammate-500-plus-1299-plus-curated-rewrite",
+  "dataset": {
+    "total": 1809,
+    "train": 1285,
+    "dev": 202,
+    "test": 322,
+    "curated_rewrite": 10,
+    "positive_rate": 0.7833
+  },
+  "cv_macro_f1": 0.9138,
+  "cv_std": 0.0195,
+  "test": {
+    "accuracy": 0.9006,
+    "precision": 0.9236,
+    "recall": 0.9638,
+    "f1": 0.9433,
+    "false_positive_rate": 0.4783,
+    "tp": 266,
+    "tn": 24,
+    "fp": 22,
+    "fn": 10
+  },
+  "fused": {
+    "0.30": {
+      "precision": 0.881,
+      "recall": 0.9928,
+      "f1": 0.9336
+    },
+    "0.40": {
+      "precision": 0.8893,
+      "recall": 0.9891,
+      "f1": 0.9365
+    },
+    "0.50": {
+      "precision": 0.9097,
+      "recall": 0.9855,
+      "f1": 0.9461
+    },
+    "0.55": {
+      "precision": 0.915,
+      "recall": 0.9746,
+      "f1": 0.9439
+    },
+    "0.60": {
+      "precision": 0.9336,
+      "recall": 0.9674,
+      "f1": 0.9502
+    }
+  },
+  "by_diff_type": {
+    "前提条件变化": {
+      "n": 4,
+      "accuracy": 0.5
+    },
+    "否定词变化": {
+      "n": 20,
+      "accuracy": 1.0
+    },
+    "必要条件变化": {
+      "n": 23,
+      "accuracy": 1.0
+    },
+    "性质反转": {
+      "n": 13,
+      "accuracy": 1.0
+    },
+    "数字或单位变化": {
+      "n": 7,
+      "accuracy": 0.7143
+    },
+    "概念或关键词变化": {
+      "n": 7,
+      "accuracy": 0.5714
+    },
+    "比较关系变化": {
+      "n": 8,
+      "accuracy": 1.0
+    },
+    "比较符号变化": {
+      "n": 50,
+      "accuracy": 1.0
+    },
+    "结论方向变化": {
+      "n": 43,
+      "accuracy": 0.9302
+    },
+    "范围变化": {
+      "n": 43,
+      "accuracy": 1.0
+    },
+    "语义一致": {
+      "n": 46,
+      "accuracy": 0.5217
+    },
+    "顺序反转": {
+      "n": 58,
+      "accuracy": 1.0
+    }
+  },
+  "threshold_scan": {
+    "0.35": {
+      "precision": 0.894,
+      "recall": 0.9783,
+      "f1": 0.9343
+    },
+    "0.40": {
+      "precision": 0.9,
+      "recall": 0.9783,
+      "f1": 0.9375
+    },
+    "0.45": {
+      "precision": 0.9085,
+      "recall": 0.971,
+      "f1": 0.9387
+    },
+    "0.50": {
+      "precision": 0.9236,
+      "recall": 0.9638,
+      "f1": 0.9433
+    },
+    "0.55": {
+      "precision": 0.9319,
+      "recall": 0.942,
+      "f1": 0.9369
+    },
+    "0.60": {
+      "precision": 0.9552,
+      "recall": 0.9275,
+      "f1": 0.9412
+    },
+    "0.65": {
+      "precision": 0.9733,
+      "recall": 0.9239,
+      "f1": 0.948
+    }
+  },
+  "curated_rewrite": {
+    "n": 10,
+    "fit_accuracy": 1.0,
+    "fit_predictions": [
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0
+    ],
+    "oof_accuracy": 0.4
+  },
+  "feature_version": "pair-general-v3"
+}

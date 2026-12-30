@@ -1,0 +1,17 @@
+﻿page_id,image,line_count,average_confidence,low_confidence_lines,status
+page_01,page_01.jpg,30,0.6079,28,待人工校对
+page_02,page_02.jpg,34,0.6373,30,待人工校对
+page_03,page_03.jpg,48,0.6498,40,待人工校对
+page_04,page_04.jpg,26,0.6953,19,待人工校对
+page_05,page_05.jpg,24,0.6729,19,待人工校对
+page_06,page_06.jpg,31,0.6218,27,待人工校对
+page_07,page_07.jpg,32,0.6341,29,待人工校对
+page_08,page_08.jpg,26,0.6487,21,待人工校对
+page_09,page_09.jpg,34,0.6264,32,待人工校对
+page_10,page_10.jpg,26,0.6216,25,待人工校对
+page_11,page_11.jpg,26,0.6093,26,待人工校对
+page_12,page_12.jpg,31,0.6223,31,待人工校对
+page_13,page_13.jpg,36,0.6415,31,待人工校对
+page_14,page_14.jpg,38,0.6517,32,待人工校对
+page_15,page_15.jpg,41,0.6791,33,待人工校对
+page_16,page_16.jpg,29,0.6553,24,待人工校对

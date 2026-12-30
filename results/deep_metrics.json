@@ -1,0 +1,82 @@
+{
+  "model": "BiLSTM+Attention",
+  "device": "cpu",
+  "dataset": {
+    "train": 767,
+    "dev": 169,
+    "test": 175
+  },
+  "config": {
+    "embedding_dim": 96,
+    "hidden_dim": 64,
+    "dropout": 0.3,
+    "feature_dim": 15,
+    "max_length": 256
+  },
+  "decision_threshold": 0.475,
+  "threshold_dev_f1": 0.897,
+  "best_dev_f1": 0.8902,
+  "metrics": {
+    "accuracy": 0.8857,
+    "precision": 0.8778,
+    "recall": 0.8977,
+    "f1": 0.8876,
+    "false_positive_rate": 0.1264,
+    "tp": 79,
+    "tn": 76,
+    "fp": 11,
+    "fn": 9
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 0.6447,
+      "dev_f1": 0.6357
+    },
+    {
+      "epoch": 2,
+      "loss": 0.54,
+      "dev_f1": 0.869
+    },
+    {
+      "epoch": 3,
+      "loss": 0.4126,
+      "dev_f1": 0.7338
+    },
+    {
+      "epoch": 4,
+      "loss": 0.3009,
+      "dev_f1": 0.8902
+    },
+    {
+      "epoch": 5,
+      "loss": 0.228,
+      "dev_f1": 0.8447
+    },
+    {
+      "epoch": 6,
+      "loss": 0.1219,
+      "dev_f1": 0.8323
+    },
+    {
+      "epoch": 7,
+      "loss": 0.0697,
+      "dev_f1": 0.7714
+    },
+    {
+      "epoch": 8,
+      "loss": 0.0329,
+      "dev_f1": 0.8378
+    },
+    {
+      "epoch": 9,
+      "loss": 0.016,
+      "dev_f1": 0.8138
+    },
+    {
+      "epoch": 10,
+      "loss": 0.0121,
+      "dev_f1": 0.8387
+    }
+  ]
+}

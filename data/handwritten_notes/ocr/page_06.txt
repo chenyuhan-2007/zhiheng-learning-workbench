@@ -1,0 +1,31 @@
+mar
+S4.Cloud=Na方ve后扫点F1应用微服务递，打回业务新点
+（业务重构机列新）
+华Staok次菜特包托
+展性、性
+4.生
+人基础安地层
+2资源地层
+3云服务局
+外华为云tack惠础冷绝层还的算支型：x8b/鲲鹏飞腾海克服务器
+5.华为云Sta浪的英型厂小管理滤食
+es
+灵活性：采用SOA服务化辣构
+13呼致性：换保标雅OpenSLackAP1择1z
+3磁盘管理
+启动组升，监控组件
+bl.Cps架构核决厂人Storter 与cps-monitor
+2、 bS(stribute Service) 与 SwH(取件本)
+历发服务软件色库
+3.Cps Server
+CPS 若.
+4. cps client
+bz.Senice om 1能
+2英派管社
+人应拟机镜您
+）2、元快照
+万唐网络
+4.承统宽丝·
+ManageDne运维中心监控厂人云服务自身
+2、租户资源
+【不云服务价依赖丽基础出技（计第存佛，网络）

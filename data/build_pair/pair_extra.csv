@@ -1,0 +1,1300 @@
+﻿group_id,textbook,note,label,diff_type,split,augmentation
+extra-compare-0000,当页表项数量大于2 万条时，平均访存时间显著下降。,当页表项数量小于2 万条时，平均访存时间显著下降。,1,比较符号变化,train,extra-compare
+extra-compare-0001,缓存命中率不得超过95%。,缓存命中率不得低于95%。,1,比较符号变化,test,extra-compare
+extra-compare-0002,查询响应时间至少为4 KB。,查询响应时间最多为4 KB。,1,比较符号变化,dev,extra-compare
+extra-compare-0003,缓存命中率的取值上限是80%。,缓存命中率的取值下限是80%。,1,比较符号变化,train,extra-compare
+extra-compare-0004,当索引大小大于1 GB时，回源请求明显变多。,当索引大小小于1 GB时，回源请求明显变多。,1,比较符号变化,dev,extra-compare
+extra-compare-0005,磁盘占用不得超过65%。,磁盘占用不得低于65%。,1,比较符号变化,test,extra-compare
+extra-compare-0006,页表项数量至少为95%。,页表项数量最多为95%。,1,比较符号变化,train,extra-compare
+extra-compare-0007,召回率的取值上限是0.5 秒。,召回率的取值下限是0.5 秒。,1,比较符号变化,test,extra-compare
+extra-compare-0008,当初始化时间大于0.5 秒时，系统吞吐明显提升。,当初始化时间小于0.5 秒时，系统吞吐明显提升。,1,比较符号变化,train,extra-compare
+extra-compare-0009,并发连接数不得超过95%。,并发连接数不得低于95%。,1,比较符号变化,train,extra-compare
+extra-compare-0010,索引大小至少为1 GB。,索引大小最多为1 GB。,1,比较符号变化,train,extra-compare
+extra-compare-0011,索引大小的取值上限是16 核。,索引大小的取值下限是16 核。,1,比较符号变化,train,extra-compare
+extra-compare-0012,当请求延迟大于1000 QPS时，查询耗时明显增加。,当请求延迟小于1000 QPS时，查询耗时明显增加。,1,比较符号变化,train,extra-compare
+extra-compare-0013,查询响应时间不得超过90%。,查询响应时间不得低于90%。,1,比较符号变化,train,extra-compare
+extra-compare-0014,查询响应时间至少为2 万条。,查询响应时间最多为2 万条。,1,比较符号变化,train,extra-compare
+extra-compare-0015,召回率的取值上限是16 核。,召回率的取值下限是16 核。,1,比较符号变化,train,extra-compare
+extra-compare-0016,当召回率大于80%时，查询耗时明显增加。,当召回率小于80%时，查询耗时明显增加。,1,比较符号变化,dev,extra-compare
+extra-compare-0017,并发连接数不得超过0.5 秒。,并发连接数不得低于0.5 秒。,1,比较符号变化,train,extra-compare
+extra-compare-0018,吞吐量至少为4 KB。,吞吐量最多为4 KB。,1,比较符号变化,train,extra-compare
+extra-compare-0019,缓存命中率的取值上限是0.5 秒。,缓存命中率的取值下限是0.5 秒。,1,比较符号变化,train,extra-compare
+extra-compare-0020,当页表项数量大于4 KB时，内存压力随之增大。,当页表项数量小于4 KB时，内存压力随之增大。,1,比较符号变化,train,extra-compare
+extra-compare-0021,索引大小不得超过240 ms。,索引大小不得低于240 ms。,1,比较符号变化,test,extra-compare
+extra-compare-0022,吞吐量至少为90%。,吞吐量最多为90%。,1,比较符号变化,train,extra-compare
+extra-compare-0023,召回率的取值上限是95%。,召回率的取值下限是95%。,1,比较符号变化,train,extra-compare
+extra-compare-0024,当并发连接数大于32 位时，查询耗时明显增加。,当并发连接数小于32 位时，查询耗时明显增加。,1,比较符号变化,train,extra-compare
+extra-compare-0025,索引大小不得超过80%。,索引大小不得低于80%。,1,比较符号变化,test,extra-compare
+extra-compare-0026,分类准确率至少为65%。,分类准确率最多为65%。,1,比较符号变化,train,extra-compare
+extra-compare-0027,并发连接数的取值上限是32 位。,并发连接数的取值下限是32 位。,1,比较符号变化,train,extra-compare
+extra-compare-0028,当页表项数量大于2 万条时，扫描的数据块数量骤增。,当页表项数量小于2 万条时，扫描的数据块数量骤增。,1,比较符号变化,train,extra-compare
+extra-compare-0029,初始化时间不得超过0.5 秒。,初始化时间不得低于0.5 秒。,1,比较符号变化,train,extra-compare
+extra-compare-0030,分类准确率至少为95%。,分类准确率最多为95%。,1,比较符号变化,train,extra-compare
+extra-compare-0031,吞吐量的取值上限是95%。,吞吐量的取值下限是95%。,1,比较符号变化,train,extra-compare
+extra-compare-0032,当内存占用率大于240 ms时，平均访存时间显著下降。,当内存占用率小于240 ms时，平均访存时间显著下降。,1,比较符号变化,test,extra-compare
+extra-compare-0033,页表项数量不得超过16 核。,页表项数量不得低于16 核。,1,比较符号变化,train,extra-compare
+extra-compare-0034,内存占用率至少为1000 QPS。,内存占用率最多为1000 QPS。,1,比较符号变化,test,extra-compare
+extra-compare-0035,页表项数量的取值上限是95%。,页表项数量的取值下限是95%。,1,比较符号变化,train,extra-compare
+extra-compare-0036,当吞吐量大于4 KB时，请求超时增多。,当吞吐量小于4 KB时，请求超时增多。,1,比较符号变化,test,extra-compare
+extra-compare-0037,召回率不得超过4 KB。,召回率不得低于4 KB。,1,比较符号变化,train,extra-compare
+extra-compare-0039,并发连接数的取值上限是65%。,并发连接数的取值下限是65%。,1,比较符号变化,test,extra-compare
+extra-compare-0040,当请求延迟大于0.5 秒时，查询耗时明显增加。,当请求延迟小于0.5 秒时，查询耗时明显增加。,1,比较符号变化,train,extra-compare
+extra-compare-0041,初始化时间不得超过90%。,初始化时间不得低于90%。,1,比较符号变化,dev,extra-compare
+extra-compare-0042,页表项数量至少为1 GB。,页表项数量最多为1 GB。,1,比较符号变化,train,extra-compare
+extra-compare-0043,查询响应时间的取值上限是0.5 秒。,查询响应时间的取值下限是0.5 秒。,1,比较符号变化,test,extra-compare
+extra-compare-0044,当并发连接数大于2 万条时，内存压力随之增大。,当并发连接数小于2 万条时，内存压力随之增大。,1,比较符号变化,train,extra-compare
+extra-compare-0045,分类准确率不得超过1000 QPS。,分类准确率不得低于1000 QPS。,1,比较符号变化,dev,extra-compare
+extra-compare-0046,页表项数量至少为32 位。,页表项数量最多为32 位。,1,比较符号变化,train,extra-compare
+extra-compare-0047,初始化时间的取值上限是2 万条。,初始化时间的取值下限是2 万条。,1,比较符号变化,train,extra-compare
+extra-compare-0048,当内存占用率大于90%时，扫描的数据块数量骤增。,当内存占用率小于90%时，扫描的数据块数量骤增。,1,比较符号变化,train,extra-compare
+extra-compare-0049,请求延迟不得超过32 位。,请求延迟不得低于32 位。,1,比较符号变化,train,extra-compare
+extra-compare-0050,初始化时间至少为65%。,初始化时间最多为65%。,1,比较符号变化,dev,extra-compare
+extra-compare-0051,索引大小的取值上限是4 KB。,索引大小的取值下限是4 KB。,1,比较符号变化,train,extra-compare
+extra-compare-0052,当索引大小大于16 核时，作业失败率上升。,当索引大小小于16 核时，作业失败率上升。,1,比较符号变化,train,extra-compare
+extra-compare-0053,页表项数量不得超过90%。,页表项数量不得低于90%。,1,比较符号变化,train,extra-compare
+extra-compare-0054,页表项数量至少为90%。,页表项数量最多为90%。,1,比较符号变化,train,extra-compare
+extra-compare-0055,初始化时间的取值上限是16 核。,初始化时间的取值下限是16 核。,1,比较符号变化,train,extra-compare
+extra-compare-0056,当分类准确率大于240 ms时，平均访存时间显著下降。,当分类准确率小于240 ms时，平均访存时间显著下降。,1,比较符号变化,train,extra-compare
+extra-compare-0057,并发连接数不得超过16 核。,并发连接数不得低于16 核。,1,比较符号变化,test,extra-compare
+extra-compare-0058,分类准确率至少为80%。,分类准确率最多为80%。,1,比较符号变化,train,extra-compare
+extra-compare-0059,请求延迟的取值上限是2 万条。,请求延迟的取值下限是2 万条。,1,比较符号变化,dev,extra-compare
+extra-compare-0060,当并发连接数大于1000 QPS时，扫描的数据块数量骤增。,当并发连接数小于1000 QPS时，扫描的数据块数量骤增。,1,比较符号变化,dev,extra-compare
+extra-compare-0061,缓存命中率不得超过0.5 秒。,缓存命中率不得低于0.5 秒。,1,比较符号变化,train,extra-compare
+extra-compare-0062,请求延迟至少为1 GB。,请求延迟最多为1 GB。,1,比较符号变化,test,extra-compare
+extra-compare-0063,查询响应时间的取值上限是240 ms。,查询响应时间的取值下限是240 ms。,1,比较符号变化,train,extra-compare
+extra-compare-0064,当初始化时间大于1000 QPS时，内存压力随之增大。,当初始化时间小于1000 QPS时，内存压力随之增大。,1,比较符号变化,train,extra-compare
+extra-compare-0065,缓存命中率不得超过16 核。,缓存命中率不得低于16 核。,1,比较符号变化,train,extra-compare
+extra-compare-0066,请求延迟至少为0.5 秒。,请求延迟最多为0.5 秒。,1,比较符号变化,train,extra-compare
+extra-compare-0068,当分类准确率大于80%时，平均访存时间显著下降。,当分类准确率小于80%时，平均访存时间显著下降。,1,比较符号变化,test,extra-compare
+extra-compare-0070,分类准确率至少为2 万条。,分类准确率最多为2 万条。,1,比较符号变化,test,extra-compare
+extra-compare-0071,页表项数量的取值上限是32 位。,页表项数量的取值下限是32 位。,1,比较符号变化,test,extra-compare
+extra-compare-0072,当并发连接数大于95%时，请求超时增多。,当并发连接数小于95%时，请求超时增多。,1,比较符号变化,dev,extra-compare
+extra-compare-0073,召回率不得超过1 GB。,召回率不得低于1 GB。,1,比较符号变化,test,extra-compare
+extra-compare-0074,内存占用率至少为95%。,内存占用率最多为95%。,1,比较符号变化,train,extra-compare
+extra-compare-0075,查询响应时间的取值上限是80%。,查询响应时间的取值下限是80%。,1,比较符号变化,test,extra-compare
+extra-compare-0076,当分类准确率大于1 GB时，回源请求明显变多。,当分类准确率小于1 GB时，回源请求明显变多。,1,比较符号变化,dev,extra-compare
+extra-compare-0078,查询响应时间至少为16 核。,查询响应时间最多为16 核。,1,比较符号变化,dev,extra-compare
+extra-compare-0079,分类准确率的取值上限是16 核。,分类准确率的取值下限是16 核。,1,比较符号变化,train,extra-compare
+extra-compare-0080,当并发连接数大于80%时，系统吞吐明显提升。,当并发连接数小于80%时，系统吞吐明显提升。,1,比较符号变化,train,extra-compare
+extra-compare-0081,召回率不得超过0.5 秒。,召回率不得低于0.5 秒。,1,比较符号变化,train,extra-compare
+extra-compare-0083,内存占用率的取值上限是1 GB。,内存占用率的取值下限是1 GB。,1,比较符号变化,train,extra-compare
+extra-compare-0084,当请求延迟大于240 ms时，平均访存时间显著下降。,当请求延迟小于240 ms时，平均访存时间显著下降。,1,比较符号变化,train,extra-compare
+extra-compare-0085,磁盘占用不得超过95%。,磁盘占用不得低于95%。,1,比较符号变化,test,extra-compare
+extra-compare-0086,分类准确率至少为32 位。,分类准确率最多为32 位。,1,比较符号变化,train,extra-compare
+extra-compare-0087,初始化时间的取值上限是90%。,初始化时间的取值下限是90%。,1,比较符号变化,train,extra-compare
+extra-compare-0088,当并发连接数大于2 万条时，系统吞吐明显提升。,当并发连接数小于2 万条时，系统吞吐明显提升。,1,比较符号变化,train,extra-compare
+extra-compare-0089,页表项数量不得超过2 万条。,页表项数量不得低于2 万条。,1,比较符号变化,train,extra-compare
+extra-compare-0090,召回率至少为90%。,召回率最多为90%。,1,比较符号变化,test,extra-compare
+extra-compare-0091,缓存命中率的取值上限是1000 QPS。,缓存命中率的取值下限是1000 QPS。,1,比较符号变化,train,extra-compare
+extra-compare-0092,当磁盘占用大于80%时，作业失败率上升。,当磁盘占用小于80%时，作业失败率上升。,1,比较符号变化,train,extra-compare
+extra-compare-0093,磁盘占用不得超过90%。,磁盘占用不得低于90%。,1,比较符号变化,train,extra-compare
+extra-compare-0095,并发连接数的取值上限是95%。,并发连接数的取值下限是95%。,1,比较符号变化,test,extra-compare
+extra-compare-0096,当吞吐量大于240 ms时，作业失败率上升。,当吞吐量小于240 ms时，作业失败率上升。,1,比较符号变化,train,extra-compare
+extra-compare-0097,页表项数量不得超过240 ms。,页表项数量不得低于240 ms。,1,比较符号变化,train,extra-compare
+extra-compare-0098,初始化时间至少为0.5 秒。,初始化时间最多为0.5 秒。,1,比较符号变化,train,extra-compare
+extra-compare-0099,并发连接数的取值上限是80%。,并发连接数的取值下限是80%。,1,比较符号变化,train,extra-compare
+extra-compare-0100,当吞吐量大于2 万条时，扫描的数据块数量骤增。,当吞吐量小于2 万条时，扫描的数据块数量骤增。,1,比较符号变化,train,extra-compare
+extra-compare-0101,内存占用率不得超过4 KB。,内存占用率不得低于4 KB。,1,比较符号变化,test,extra-compare
+extra-compare-0103,索引大小的取值上限是65%。,索引大小的取值下限是65%。,1,比较符号变化,test,extra-compare
+extra-compare-0104,当缓存命中率大于2 万条时，请求超时增多。,当缓存命中率小于2 万条时，请求超时增多。,1,比较符号变化,test,extra-compare
+extra-compare-0105,初始化时间不得超过1 GB。,初始化时间不得低于1 GB。,1,比较符号变化,train,extra-compare
+extra-compare-0106,缓存命中率至少为90%。,缓存命中率最多为90%。,1,比较符号变化,train,extra-compare
+extra-compare-0108,当索引大小大于240 ms时，请求超时增多。,当索引大小小于240 ms时，请求超时增多。,1,比较符号变化,train,extra-compare
+extra-compare-0109,磁盘占用不得超过2 万条。,磁盘占用不得低于2 万条。,1,比较符号变化,train,extra-compare
+extra-compare-0110,索引大小至少为1000 QPS。,索引大小最多为1000 QPS。,1,比较符号变化,train,extra-compare
+extra-compare-0111,磁盘占用的取值上限是65%。,磁盘占用的取值下限是65%。,1,比较符号变化,dev,extra-compare
+extra-compare-0112,当内存占用率大于2 万条时，作业失败率上升。,当内存占用率小于2 万条时，作业失败率上升。,1,比较符号变化,train,extra-compare
+extra-compare-0113,磁盘占用不得超过80%。,磁盘占用不得低于80%。,1,比较符号变化,dev,extra-compare
+extra-compare-0114,页表项数量至少为4 KB。,页表项数量最多为4 KB。,1,比较符号变化,train,extra-compare
+extra-compare-0116,当并发连接数大于240 ms时，作业失败率上升。,当并发连接数小于240 ms时，作业失败率上升。,1,比较符号变化,train,extra-compare
+extra-compare-0117,并发连接数不得超过65%。,并发连接数不得低于65%。,1,比较符号变化,train,extra-compare
+extra-compare-0119,缓存命中率的取值上限是95%。,缓存命中率的取值下限是95%。,1,比较符号变化,dev,extra-compare
+extra-compare-0120,当内存占用率大于1000 QPS时，扫描的数据块数量骤增。,当内存占用率小于1000 QPS时，扫描的数据块数量骤增。,1,比较符号变化,train,extra-compare
+extra-compare-0121,初始化时间不得超过95%。,初始化时间不得低于95%。,1,比较符号变化,train,extra-compare
+extra-compare-0122,缓存命中率至少为240 ms。,缓存命中率最多为240 ms。,1,比较符号变化,train,extra-compare
+extra-compare-0123,召回率的取值上限是240 ms。,召回率的取值下限是240 ms。,1,比较符号变化,dev,extra-compare
+extra-compare-0124,当分类准确率大于90%时，内存压力随之增大。,当分类准确率小于90%时，内存压力随之增大。,1,比较符号变化,dev,extra-compare
+extra-compare-0125,召回率不得超过1000 QPS。,召回率不得低于1000 QPS。,1,比较符号变化,train,extra-compare
+extra-compare-0126,并发连接数至少为16 核。,并发连接数最多为16 核。,1,比较符号变化,train,extra-compare
+extra-compare-0127,内存占用率的取值上限是32 位。,内存占用率的取值下限是32 位。,1,比较符号变化,train,extra-compare
+extra-compare-0128,当查询响应时间大于90%时，扫描的数据块数量骤增。,当查询响应时间小于90%时，扫描的数据块数量骤增。,1,比较符号变化,train,extra-compare
+extra-compare-0129,分类准确率不得超过90%。,分类准确率不得低于90%。,1,比较符号变化,train,extra-compare
+extra-compare-0130,请求延迟至少为16 核。,请求延迟最多为16 核。,1,比较符号变化,train,extra-compare
+extra-compare-0131,磁盘占用的取值上限是1 GB。,磁盘占用的取值下限是1 GB。,1,比较符号变化,train,extra-compare
+extra-compare-0132,当磁盘占用大于80%时，扫描的数据块数量骤增。,当磁盘占用小于80%时，扫描的数据块数量骤增。,1,比较符号变化,train,extra-compare
+extra-compare-0133,磁盘占用不得超过0.5 秒。,磁盘占用不得低于0.5 秒。,1,比较符号变化,test,extra-compare
+extra-compare-0134,内存占用率至少为80%。,内存占用率最多为80%。,1,比较符号变化,train,extra-compare
+extra-compare-0135,分类准确率的取值上限是4 KB。,分类准确率的取值下限是4 KB。,1,比较符号变化,dev,extra-compare
+extra-compare-0136,当缓存命中率大于90%时，平均访存时间显著下降。,当缓存命中率小于90%时，平均访存时间显著下降。,1,比较符号变化,train,extra-compare
+extra-compare-0139,查询响应时间的取值上限是1 GB。,查询响应时间的取值下限是1 GB。,1,比较符号变化,train,extra-compare
+extra-compare-0140,当页表项数量大于95%时，查询耗时明显增加。,当页表项数量小于95%时，查询耗时明显增加。,1,比较符号变化,train,extra-compare
+extra-compare-0142,索引大小至少为95%。,索引大小最多为95%。,1,比较符号变化,train,extra-compare
+extra-compare-0144,当请求延迟大于65%时，回源请求明显变多。,当请求延迟小于65%时，回源请求明显变多。,1,比较符号变化,train,extra-compare
+extra-compare-0145,吞吐量不得超过80%。,吞吐量不得低于80%。,1,比较符号变化,train,extra-compare
+extra-compare-0146,初始化时间至少为1 GB。,初始化时间最多为1 GB。,1,比较符号变化,test,extra-compare
+extra-compare-0147,分类准确率的取值上限是65%。,分类准确率的取值下限是65%。,1,比较符号变化,train,extra-compare
+extra-compare-0148,当吞吐量大于32 位时，查询耗时明显增加。,当吞吐量小于32 位时，查询耗时明显增加。,1,比较符号变化,train,extra-compare
+extra-compare-0150,请求延迟至少为32 位。,请求延迟最多为32 位。,1,比较符号变化,train,extra-compare
+extra-compare-0151,并发连接数的取值上限是0.5 秒。,并发连接数的取值下限是0.5 秒。,1,比较符号变化,test,extra-compare
+extra-compare-0152,当吞吐量大于95%时，扫描的数据块数量骤增。,当吞吐量小于95%时，扫描的数据块数量骤增。,1,比较符号变化,train,extra-compare
+extra-compare-0154,并发连接数至少为1000 QPS。,并发连接数最多为1000 QPS。,1,比较符号变化,test,extra-compare
+extra-compare-0156,当请求延迟大于1000 QPS时，内存压力随之增大。,当请求延迟小于1000 QPS时，内存压力随之增大。,1,比较符号变化,train,extra-compare
+extra-compare-0158,请求延迟至少为80%。,请求延迟最多为80%。,1,比较符号变化,train,extra-compare
+extra-compare-0159,缓存命中率的取值上限是4 KB。,缓存命中率的取值下限是4 KB。,1,比较符号变化,train,extra-compare
+extra-compare-0160,当初始化时间大于1 GB时，扫描的数据块数量骤增。,当初始化时间小于1 GB时，扫描的数据块数量骤增。,1,比较符号变化,train,extra-compare
+extra-compare-0161,召回率不得超过2 万条。,召回率不得低于2 万条。,1,比较符号变化,test,extra-compare
+extra-compare-0162,吞吐量至少为2 万条。,吞吐量最多为2 万条。,1,比较符号变化,train,extra-compare
+extra-compare-0163,初始化时间的取值上限是1000 QPS。,初始化时间的取值下限是1000 QPS。,1,比较符号变化,test,extra-compare
+extra-compare-0164,当缓存命中率大于4 KB时，请求超时增多。,当缓存命中率小于4 KB时，请求超时增多。,1,比较符号变化,test,extra-compare
+extra-compare-0165,页表项数量不得超过95%。,页表项数量不得低于95%。,1,比较符号变化,train,extra-compare
+extra-compare-0166,吞吐量至少为1000 QPS。,吞吐量最多为1000 QPS。,1,比较符号变化,test,extra-compare
+extra-compare-0167,请求延迟的取值上限是80%。,请求延迟的取值下限是80%。,1,比较符号变化,train,extra-compare
+extra-compare-0168,当内存占用率大于240 ms时，查询耗时明显增加。,当内存占用率小于240 ms时，查询耗时明显增加。,1,比较符号变化,train,extra-compare
+extra-compare-0169,页表项数量不得超过0.5 秒。,页表项数量不得低于0.5 秒。,1,比较符号变化,train,extra-compare
+extra-compare-0170,缓存命中率至少为80%。,缓存命中率最多为80%。,1,比较符号变化,train,extra-compare
+extra-compare-0171,磁盘占用的取值上限是240 ms。,磁盘占用的取值下限是240 ms。,1,比较符号变化,dev,extra-compare
+extra-compare-0172,当吞吐量大于1000 QPS时，内存压力随之增大。,当吞吐量小于1000 QPS时，内存压力随之增大。,1,比较符号变化,train,extra-compare
+extra-compare-0173,分类准确率不得超过16 核。,分类准确率不得低于16 核。,1,比较符号变化,train,extra-compare
+extra-compare-0174,请求延迟至少为1000 QPS。,请求延迟最多为1000 QPS。,1,比较符号变化,test,extra-compare
+extra-compare-0175,索引大小的取值上限是1000 QPS。,索引大小的取值下限是1000 QPS。,1,比较符号变化,train,extra-compare
+extra-compare-0176,当页表项数量大于240 ms时，平均访存时间显著下降。,当页表项数量小于240 ms时，平均访存时间显著下降。,1,比较符号变化,train,extra-compare
+extra-compare-0177,召回率不得超过80%。,召回率不得低于80%。,1,比较符号变化,train,extra-compare
+extra-compare-0178,初始化时间至少为4 KB。,初始化时间最多为4 KB。,1,比较符号变化,train,extra-compare
+extra-compare-0179,内存占用率的取值上限是240 ms。,内存占用率的取值下限是240 ms。,1,比较符号变化,test,extra-compare
+extra-compare-0180,当召回率大于1 GB时，平均访存时间显著下降。,当召回率小于1 GB时，平均访存时间显著下降。,1,比较符号变化,dev,extra-compare
+extra-compare-0181,索引大小不得超过32 位。,索引大小不得低于32 位。,1,比较符号变化,test,extra-compare
+extra-compare-0182,分类准确率至少为240 ms。,分类准确率最多为240 ms。,1,比较符号变化,test,extra-compare
+extra-compare-0183,并发连接数的取值上限是2 万条。,并发连接数的取值下限是2 万条。,1,比较符号变化,test,extra-compare
+extra-compare-0184,当并发连接数大于90%时，作业失败率上升。,当并发连接数小于90%时，作业失败率上升。,1,比较符号变化,train,extra-compare
+extra-compare-0185,内存占用率不得超过90%。,内存占用率不得低于90%。,1,比较符号变化,test,extra-compare
+extra-compare-0187,吞吐量的取值上限是32 位。,吞吐量的取值下限是32 位。,1,比较符号变化,train,extra-compare
+extra-compare-0188,当初始化时间大于16 核时，查询耗时明显增加。,当初始化时间小于16 核时，查询耗时明显增加。,1,比较符号变化,train,extra-compare
+extra-compare-0189,索引大小不得超过4 KB。,索引大小不得低于4 KB。,1,比较符号变化,train,extra-compare
+extra-compare-0191,初始化时间的取值上限是240 ms。,初始化时间的取值下限是240 ms。,1,比较符号变化,test,extra-compare
+extra-compare-0192,当召回率大于65%时，内存压力随之增大。,当召回率小于65%时，内存压力随之增大。,1,比较符号变化,train,extra-compare
+extra-compare-0194,页表项数量至少为65%。,页表项数量最多为65%。,1,比较符号变化,train,extra-compare
+extra-compare-0195,磁盘占用的取值上限是4 KB。,磁盘占用的取值下限是4 KB。,1,比较符号变化,test,extra-compare
+extra-compare-0196,当磁盘占用大于90%时，回源请求明显变多。,当磁盘占用小于90%时，回源请求明显变多。,1,比较符号变化,train,extra-compare
+extra-compare-0199,召回率的取值上限是4 KB。,召回率的取值下限是4 KB。,1,比较符号变化,test,extra-compare
+extra-compare-0200,当缓存命中率大于1 GB时，系统吞吐明显提升。,当缓存命中率小于1 GB时，系统吞吐明显提升。,1,比较符号变化,train,extra-compare
+extra-compare-0201,内存占用率不得超过95%。,内存占用率不得低于95%。,1,比较符号变化,train,extra-compare
+extra-compare-0202,索引大小至少为0.5 秒。,索引大小最多为0.5 秒。,1,比较符号变化,train,extra-compare
+extra-compare-0204,当磁盘占用大于65%时，查询耗时明显增加。,当磁盘占用小于65%时，查询耗时明显增加。,1,比较符号变化,dev,extra-compare
+extra-compare-0205,内存占用率不得超过240 ms。,内存占用率不得低于240 ms。,1,比较符号变化,train,extra-compare
+extra-compare-0207,内存占用率的取值上限是80%。,内存占用率的取值下限是80%。,1,比较符号变化,test,extra-compare
+extra-compare-0208,当分类准确率大于1000 QPS时，回源请求明显变多。,当分类准确率小于1000 QPS时，回源请求明显变多。,1,比较符号变化,train,extra-compare
+extra-compare-0209,内存占用率不得超过1 GB。,内存占用率不得低于1 GB。,1,比较符号变化,train,extra-compare
+extra-compare-0210,内存占用率至少为4 KB。,内存占用率最多为4 KB。,1,比较符号变化,test,extra-compare
+extra-compare-0211,吞吐量的取值上限是80%。,吞吐量的取值下限是80%。,1,比较符号变化,train,extra-compare
+extra-compare-0212,当初始化时间大于16 核时，作业失败率上升。,当初始化时间小于16 核时，作业失败率上升。,1,比较符号变化,dev,extra-compare
+extra-compare-0213,并发连接数不得超过80%。,并发连接数不得低于80%。,1,比较符号变化,test,extra-compare
+extra-compare-0214,初始化时间至少为1000 QPS。,初始化时间最多为1000 QPS。,1,比较符号变化,train,extra-compare
+extra-compare-0215,缓存命中率的取值上限是90%。,缓存命中率的取值下限是90%。,1,比较符号变化,train,extra-compare
+extra-compare-0216,当索引大小大于65%时，回源请求明显变多。,当索引大小小于65%时，回源请求明显变多。,1,比较符号变化,train,extra-compare
+extra-compare-0217,召回率不得超过90%。,召回率不得低于90%。,1,比较符号变化,train,extra-compare
+extra-compare-0218,初始化时间至少为32 位。,初始化时间最多为32 位。,1,比较符号变化,dev,extra-compare
+extra-compare-0219,磁盘占用的取值上限是16 核。,磁盘占用的取值下限是16 核。,1,比较符号变化,train,extra-compare
+extra-compare-0220,当查询响应时间大于240 ms时，内存压力随之增大。,当查询响应时间小于240 ms时，内存压力随之增大。,1,比较符号变化,train,extra-compare
+extra-compare-0221,请求延迟不得超过4 KB。,请求延迟不得低于4 KB。,1,比较符号变化,dev,extra-compare
+extra-compare-0222,缓存命中率至少为16 核。,缓存命中率最多为16 核。,1,比较符号变化,train,extra-compare
+extra-compare-0223,吞吐量的取值上限是0.5 秒。,吞吐量的取值下限是0.5 秒。,1,比较符号变化,train,extra-compare
+extra-compare-0224,当缓存命中率大于1000 QPS时，内存压力随之增大。,当缓存命中率小于1000 QPS时，内存压力随之增大。,1,比较符号变化,train,extra-compare
+extra-compare-0226,并发连接数至少为0.5 秒。,并发连接数最多为0.5 秒。,1,比较符号变化,dev,extra-compare
+extra-compare-0228,当页表项数量大于240 ms时，查询耗时明显增加。,当页表项数量小于240 ms时，查询耗时明显增加。,1,比较符号变化,train,extra-compare
+extra-compare-0229,缓存命中率不得超过32 位。,缓存命中率不得低于32 位。,1,比较符号变化,train,extra-compare
+extra-compare-0230,磁盘占用至少为240 ms。,磁盘占用最多为240 ms。,1,比较符号变化,train,extra-compare
+extra-compare-0231,吞吐量的取值上限是16 核。,吞吐量的取值下限是16 核。,1,比较符号变化,train,extra-compare
+extra-compare-0232,当请求延迟大于90%时，系统吞吐明显提升。,当请求延迟小于90%时，系统吞吐明显提升。,1,比较符号变化,train,extra-compare
+extra-compare-0233,查询响应时间不得超过240 ms。,查询响应时间不得低于240 ms。,1,比较符号变化,train,extra-compare
+extra-compare-0234,查询响应时间至少为1000 QPS。,查询响应时间最多为1000 QPS。,1,比较符号变化,test,extra-compare
+extra-compare-0235,内存占用率的取值上限是90%。,内存占用率的取值下限是90%。,1,比较符号变化,train,extra-compare
+extra-compare-0236,当并发连接数大于32 位时，平均访存时间显著下降。,当并发连接数小于32 位时，平均访存时间显著下降。,1,比较符号变化,train,extra-compare
+extra-compare-0237,分类准确率不得超过240 ms。,分类准确率不得低于240 ms。,1,比较符号变化,train,extra-compare
+extra-compare-0238,缓存命中率至少为32 位。,缓存命中率最多为32 位。,1,比较符号变化,train,extra-compare
+extra-compare-0240,当吞吐量大于2 万条时，回源请求明显变多。,当吞吐量小于2 万条时，回源请求明显变多。,1,比较符号变化,train,extra-compare
+extra-compare-0242,请求延迟至少为95%。,请求延迟最多为95%。,1,比较符号变化,test,extra-compare
+extra-compare-0243,分类准确率的取值上限是0.5 秒。,分类准确率的取值下限是0.5 秒。,1,比较符号变化,train,extra-compare
+extra-compare-0244,当请求延迟大于32 位时，作业失败率上升。,当请求延迟小于32 位时，作业失败率上升。,1,比较符号变化,test,extra-compare
+extra-compare-0245,磁盘占用不得超过1000 QPS。,磁盘占用不得低于1000 QPS。,1,比较符号变化,train,extra-compare
+extra-compare-0246,初始化时间至少为240 ms。,初始化时间最多为240 ms。,1,比较符号变化,test,extra-compare
+extra-compare-0248,当分类准确率大于240 ms时，系统吞吐明显提升。,当分类准确率小于240 ms时，系统吞吐明显提升。,1,比较符号变化,train,extra-compare
+extra-compare-0249,缓存命中率不得超过80%。,缓存命中率不得低于80%。,1,比较符号变化,dev,extra-compare
+extra-compare-0250,内存占用率至少为32 位。,内存占用率最多为32 位。,1,比较符号变化,test,extra-compare
+extra-compare-0252,当并发连接数大于240 ms时，系统吞吐明显提升。,当并发连接数小于240 ms时，系统吞吐明显提升。,1,比较符号变化,train,extra-compare
+extra-compare-0254,磁盘占用至少为1000 QPS。,磁盘占用最多为1000 QPS。,1,比较符号变化,train,extra-compare
+extra-compare-0256,当页表项数量大于0.5 秒时，作业失败率上升。,当页表项数量小于0.5 秒时，作业失败率上升。,1,比较符号变化,train,extra-compare
+extra-compare-0258,召回率至少为240 ms。,召回率最多为240 ms。,1,比较符号变化,train,extra-compare
+extra-compare-0259,内存占用率的取值上限是1000 QPS。,内存占用率的取值下限是1000 QPS。,1,比较符号变化,train,extra-compare
+extra-order-0000,缓存读取的顺序是先查本地缓存后回源数据库。,缓存读取的顺序是先回源数据库后查本地缓存。,1,顺序反转,train,extra-order
+extra-order-0001,MapReduce 提交第一步是切片划分，随后进行调度 Map 任务。,MapReduce 提交第一步是调度 Map 任务，随后进行切片划分。,1,顺序反转,test,extra-order
+extra-order-0002,页面置换先执行选择淘汰页，再执行写入交换区。,页面置换先执行写入交换区，再执行选择淘汰页。,1,顺序反转,train,extra-order
+extra-order-0003,Python 解释执行第一步是词法分析，随后进行执行字节码。,Python 解释执行第一步是执行字节码，随后进行词法分析。,1,顺序反转,train,extra-order
+extra-order-0004,TCP 建立连接第一步是三次握手，随后进行数据传输。,TCP 建立连接第一步是数据传输，随后进行三次握手。,1,顺序反转,test,extra-order
+extra-order-0005,垃圾回收的顺序是先标记存活对象后清除不可达对象。,垃圾回收的顺序是先清除不可达对象后标记存活对象。,1,顺序反转,dev,extra-order
+extra-order-0006,编译流程先执行词法分析，再执行语法分析。,编译流程先执行语法分析，再执行词法分析。,1,顺序反转,train,extra-order
+extra-order-0007,Transformer 编码先执行自注意力计算，再执行前馈网络计算。,Transformer 编码先执行前馈网络计算，再执行自注意力计算。,1,顺序反转,train,extra-order
+extra-order-0008,文件读取的处理次序是打开文件描述符到读取数据块。,文件读取的处理次序是读取数据块到打开文件描述符。,1,顺序反转,test,extra-order
+extra-order-0009,垃圾回收的处理次序是标记存活对象到清除不可达对象。,垃圾回收的处理次序是清除不可达对象到标记存活对象。,1,顺序反转,train,extra-order
+extra-order-0010,消息队列消费第一步是拉取消息，随后进行提交位点。,消息队列消费第一步是提交位点，随后进行拉取消息。,1,顺序反转,train,extra-order
+extra-order-0011,页面置换的顺序是先选择淘汰页后写入交换区。,页面置换的顺序是先写入交换区后选择淘汰页。,1,顺序反转,train,extra-order
+extra-order-0012,进程创建的处理次序是fork 复制地址空间到exec 装入新程序。,进程创建的处理次序是exec 装入新程序到fork 复制地址空间。,1,顺序反转,dev,extra-order
+extra-order-0013,MapReduce 提交先执行切片划分，再执行调度 Map 任务。,MapReduce 提交先执行调度 Map 任务，再执行切片划分。,1,顺序反转,train,extra-order
+extra-order-0014,LSM 树写入的顺序是先写内存表后刷入 SSTable。,LSM 树写入的顺序是先刷入 SSTable后写内存表。,1,顺序反转,train,extra-order
+extra-order-0015,TCP 建立连接需要先完成三次握手，然后进行数据传输。,TCP 建立连接需要先完成数据传输，然后进行三次握手。,1,顺序反转,test,extra-order
+extra-order-0016,TCP 拥塞控制中，慢启动发生在拥塞避免之前。,TCP 拥塞控制中，拥塞避免发生在慢启动之前。,1,顺序反转,dev,extra-order
+extra-order-0017,Kubernetes 调度的顺序是先筛选可用节点后打分排序。,Kubernetes 调度的顺序是先打分排序后筛选可用节点。,1,顺序反转,dev,extra-order
+extra-order-0018,Transformer 编码需要先完成自注意力计算，然后进行前馈网络计算。,Transformer 编码需要先完成前馈网络计算，然后进行自注意力计算。,1,顺序反转,test,extra-order
+extra-order-0019,归并排序的处理次序是递归划分到合并有序段。,归并排序的处理次序是合并有序段到递归划分。,1,顺序反转,dev,extra-order
+extra-order-0020,模型评估先执行计算指标，再执行汇总报告。,模型评估先执行汇总报告，再执行计算指标。,1,顺序反转,test,extra-order
+extra-order-0021,服务注册发现的顺序是先服务注册后服务发现。,服务注册发现的顺序是先服务发现后服务注册。,1,顺序反转,test,extra-order
+extra-order-0022,编译流程第一步是词法分析，随后进行语法分析。,编译流程第一步是语法分析，随后进行词法分析。,1,顺序反转,test,extra-order
+extra-order-0023,缓存读取先执行查本地缓存，再执行回源数据库。,缓存读取先执行回源数据库，再执行查本地缓存。,1,顺序反转,train,extra-order
+extra-order-0024,编译流程的顺序是先词法分析后语法分析。,编译流程的顺序是先语法分析后词法分析。,1,顺序反转,test,extra-order
+extra-order-0025,TCP 关闭连接的顺序是先发起 FIN后等待对端关闭。,TCP 关闭连接的顺序是先等待对端关闭后发起 FIN。,1,顺序反转,train,extra-order
+extra-order-0026,文件读取第一步是打开文件描述符，随后进行读取数据块。,文件读取第一步是读取数据块，随后进行打开文件描述符。,1,顺序反转,train,extra-order
+extra-order-0027,Docker 构建中，拉取基础镜像发生在执行构建指令之前。,Docker 构建中，执行构建指令发生在拉取基础镜像之前。,1,顺序反转,train,extra-order
+extra-order-0028,Transformer 编码第一步是自注意力计算，随后进行前馈网络计算。,Transformer 编码第一步是前馈网络计算，随后进行自注意力计算。,1,顺序反转,train,extra-order
+extra-order-0029,事务提交先执行写入 redo 日志，再执行修改数据页。,事务提交先执行修改数据页，再执行写入 redo 日志。,1,顺序反转,train,extra-order
+extra-order-0030,MapReduce 作业需要先完成Shuffle 阶段，然后进行Reduce 阶段。,MapReduce 作业需要先完成Reduce 阶段，然后进行Shuffle 阶段。,1,顺序反转,train,extra-order
+extra-order-0031,LSM 树写入先执行写内存表，再执行刷入 SSTable。,LSM 树写入先执行刷入 SSTable，再执行写内存表。,1,顺序反转,test,extra-order
+extra-order-0032,Hive 查询中，解析 SQL发生在生成执行计划之前。,Hive 查询中，生成执行计划发生在解析 SQL之前。,1,顺序反转,train,extra-order
+extra-order-0033,服务注册发现需要先完成服务注册，然后进行服务发现。,服务注册发现需要先完成服务发现，然后进行服务注册。,1,顺序反转,test,extra-order
+extra-order-0034,文件读取的顺序是先打开文件描述符后读取数据块。,文件读取的顺序是先读取数据块后打开文件描述符。,1,顺序反转,train,extra-order
+extra-order-0035,磁盘 IO 调度的顺序是先请求入队后按算法出队。,磁盘 IO 调度的顺序是先按算法出队后请求入队。,1,顺序反转,test,extra-order
+extra-order-0036,二级页表查找中，读取页目录项发生在读取页表项之前。,二级页表查找中，读取页表项发生在读取页目录项之前。,1,顺序反转,train,extra-order
+extra-order-0037,TCP 建立连接中，三次握手发生在数据传输之前。,TCP 建立连接中，数据传输发生在三次握手之前。,1,顺序反转,train,extra-order
+extra-order-0038,Docker 构建先执行拉取基础镜像，再执行执行构建指令。,Docker 构建先执行执行构建指令，再执行拉取基础镜像。,1,顺序反转,train,extra-order
+extra-order-0039,垃圾回收需要先完成标记存活对象，然后进行清除不可达对象。,垃圾回收需要先完成清除不可达对象，然后进行标记存活对象。,1,顺序反转,train,extra-order
+extra-order-0040,分词处理先执行词典匹配，再执行歧义消解。,分词处理先执行歧义消解，再执行词典匹配。,1,顺序反转,train,extra-order
+extra-order-0041,二级页表查找需要先完成读取页目录项，然后进行读取页表项。,二级页表查找需要先完成读取页表项，然后进行读取页目录项。,1,顺序反转,test,extra-order
+extra-order-0042,TCP 建立连接的处理次序是三次握手到数据传输。,TCP 建立连接的处理次序是数据传输到三次握手。,1,顺序反转,train,extra-order
+extra-order-0043,Spark 作业的顺序是先Stage 划分后Task 执行。,Spark 作业的顺序是先Task 执行后Stage 划分。,1,顺序反转,train,extra-order
+extra-order-0044,事务提交的顺序是先写入 redo 日志后修改数据页。,事务提交的顺序是先修改数据页后写入 redo 日志。,1,顺序反转,train,extra-order
+extra-order-0045,TCP 建立连接先执行三次握手，再执行数据传输。,TCP 建立连接先执行数据传输，再执行三次握手。,1,顺序反转,test,extra-order
+extra-order-0046,正则匹配先执行构造自动机，再执行回溯匹配。,正则匹配先执行回溯匹配，再执行构造自动机。,1,顺序反转,test,extra-order
+extra-order-0047,Hive 查询的处理次序是解析 SQL到生成执行计划。,Hive 查询的处理次序是生成执行计划到解析 SQL。,1,顺序反转,train,extra-order
+extra-order-0048,二级页表查找第一步是读取页目录项，随后进行读取页表项。,二级页表查找第一步是读取页表项，随后进行读取页目录项。,1,顺序反转,train,extra-order
+extra-order-0049,模型训练需要先完成前向计算，然后进行反向传播。,模型训练需要先完成反向传播，然后进行前向计算。,1,顺序反转,train,extra-order
+extra-order-0050,数据清洗中，解析字段发生在填充缺失值之前。,数据清洗中，填充缺失值发生在解析字段之前。,1,顺序反转,train,extra-order
+extra-order-0051,Docker 构建的处理次序是拉取基础镜像到执行构建指令。,Docker 构建的处理次序是执行构建指令到拉取基础镜像。,1,顺序反转,train,extra-order
+extra-order-0052,Spark 作业需要先完成Stage 划分，然后进行Task 执行。,Spark 作业需要先完成Task 执行，然后进行Stage 划分。,1,顺序反转,train,extra-order
+extra-order-0053,数据清洗的顺序是先解析字段后填充缺失值。,数据清洗的顺序是先填充缺失值后解析字段。,1,顺序反转,test,extra-order
+extra-order-0054,编译流程的处理次序是词法分析到语法分析。,编译流程的处理次序是语法分析到词法分析。,1,顺序反转,train,extra-order
+extra-order-0055,反向传播第一步是计算梯度，随后进行更新参数。,反向传播第一步是更新参数，随后进行计算梯度。,1,顺序反转,train,extra-order
+extra-order-0056,Transformer 编码的处理次序是自注意力计算到前馈网络计算。,Transformer 编码的处理次序是前馈网络计算到自注意力计算。,1,顺序反转,train,extra-order
+extra-order-0057,数据库写入需要先完成写日志，然后进行刷盘。,数据库写入需要先完成刷盘，然后进行写日志。,1,顺序反转,test,extra-order
+extra-order-0058,反向传播先执行计算梯度，再执行更新参数。,反向传播先执行更新参数，再执行计算梯度。,1,顺序反转,train,extra-order
+extra-order-0059,TCP 拥塞控制的顺序是先慢启动后拥塞避免。,TCP 拥塞控制的顺序是先拥塞避免后慢启动。,1,顺序反转,train,extra-order
+extra-order-0060,MapReduce 作业先执行Shuffle 阶段，再执行Reduce 阶段。,MapReduce 作业先执行Reduce 阶段，再执行Shuffle 阶段。,1,顺序反转,train,extra-order
+extra-order-0061,Spark 作业第一步是Stage 划分，随后进行Task 执行。,Spark 作业第一步是Task 执行，随后进行Stage 划分。,1,顺序反转,train,extra-order
+extra-order-0062,数据库连接池先执行取连接，再执行归还连接。,数据库连接池先执行归还连接，再执行取连接。,1,顺序反转,train,extra-order
+extra-order-0063,消息队列消费的处理次序是拉取消息到提交位点。,消息队列消费的处理次序是提交位点到拉取消息。,1,顺序反转,train,extra-order
+extra-order-0064,快排分区中，选基准元素发生在划分左右子序列之前。,快排分区中，划分左右子序列发生在选基准元素之前。,1,顺序反转,test,extra-order
+extra-order-0065,二级页表查找的处理次序是读取页目录项到读取页表项。,二级页表查找的处理次序是读取页表项到读取页目录项。,1,顺序反转,test,extra-order
+extra-order-0066,模型评估的处理次序是计算指标到汇总报告。,模型评估的处理次序是汇总报告到计算指标。,1,顺序反转,train,extra-order
+extra-order-0067,HTTP 请求处理先执行建立连接，再执行发送响应。,HTTP 请求处理先执行发送响应，再执行建立连接。,1,顺序反转,train,extra-order
+extra-order-0068,模型评估的顺序是先计算指标后汇总报告。,模型评估的顺序是先汇总报告后计算指标。,1,顺序反转,test,extra-order
+extra-order-0069,快排分区需要先完成选基准元素，然后进行划分左右子序列。,快排分区需要先完成划分左右子序列，然后进行选基准元素。,1,顺序反转,train,extra-order
+extra-order-0070,模型评估第一步是计算指标，随后进行汇总报告。,模型评估第一步是汇总报告，随后进行计算指标。,1,顺序反转,train,extra-order
+extra-order-0071,磁盘 IO 调度的处理次序是请求入队到按算法出队。,磁盘 IO 调度的处理次序是按算法出队到请求入队。,1,顺序反转,train,extra-order
+extra-order-0072,数据库连接池中，取连接发生在归还连接之前。,数据库连接池中，归还连接发生在取连接之前。,1,顺序反转,train,extra-order
+extra-order-0073,页面置换的处理次序是选择淘汰页到写入交换区。,页面置换的处理次序是写入交换区到选择淘汰页。,1,顺序反转,train,extra-order
+extra-order-0074,数据库连接池需要先完成取连接，然后进行归还连接。,数据库连接池需要先完成归还连接，然后进行取连接。,1,顺序反转,test,extra-order
+extra-order-0075,数据清洗需要先完成解析字段，然后进行填充缺失值。,数据清洗需要先完成填充缺失值，然后进行解析字段。,1,顺序反转,train,extra-order
+extra-order-0076,数据清洗的处理次序是解析字段到填充缺失值。,数据清洗的处理次序是填充缺失值到解析字段。,1,顺序反转,train,extra-order
+extra-order-0077,HTTP 请求处理需要先完成建立连接，然后进行发送响应。,HTTP 请求处理需要先完成发送响应，然后进行建立连接。,1,顺序反转,dev,extra-order
+extra-order-0078,特征工程需要先完成构造特征，然后进行归一化处理。,特征工程需要先完成归一化处理，然后进行构造特征。,1,顺序反转,train,extra-order
+extra-order-0079,TCP 关闭连接需要先完成发起 FIN，然后进行等待对端关闭。,TCP 关闭连接需要先完成等待对端关闭，然后进行发起 FIN。,1,顺序反转,test,extra-order
+extra-order-0080,文件读取中，打开文件描述符发生在读取数据块之前。,文件读取中，读取数据块发生在打开文件描述符之前。,1,顺序反转,test,extra-order
+extra-order-0081,归并排序第一步是递归划分，随后进行合并有序段。,归并排序第一步是合并有序段，随后进行递归划分。,1,顺序反转,train,extra-order
+extra-order-0082,缓存读取第一步是查本地缓存，随后进行回源数据库。,缓存读取第一步是回源数据库，随后进行查本地缓存。,1,顺序反转,train,extra-order
+extra-order-0083,事务提交第一步是写入 redo 日志，随后进行修改数据页。,事务提交第一步是修改数据页，随后进行写入 redo 日志。,1,顺序反转,train,extra-order
+extra-order-0084,归并排序的顺序是先递归划分后合并有序段。,归并排序的顺序是先合并有序段后递归划分。,1,顺序反转,test,extra-order
+extra-order-0085,消息队列消费的顺序是先拉取消息后提交位点。,消息队列消费的顺序是先提交位点后拉取消息。,1,顺序反转,train,extra-order
+extra-order-0086,二级页表查找先执行读取页目录项，再执行读取页表项。,二级页表查找先执行读取页表项，再执行读取页目录项。,1,顺序反转,train,extra-order
+extra-order-0087,数据库写入的顺序是先写日志后刷盘。,数据库写入的顺序是先刷盘后写日志。,1,顺序反转,train,extra-order
+extra-order-0088,TCP 拥塞控制需要先完成慢启动，然后进行拥塞避免。,TCP 拥塞控制需要先完成拥塞避免，然后进行慢启动。,1,顺序反转,test,extra-order
+extra-order-0089,MapReduce 作业中，Shuffle 阶段发生在Reduce 阶段之前。,MapReduce 作业中，Reduce 阶段发生在Shuffle 阶段之前。,1,顺序反转,train,extra-order
+extra-order-0090,快排分区的处理次序是选基准元素到划分左右子序列。,快排分区的处理次序是划分左右子序列到选基准元素。,1,顺序反转,test,extra-order
+extra-order-0091,TCP 关闭连接的处理次序是发起 FIN到等待对端关闭。,TCP 关闭连接的处理次序是等待对端关闭到发起 FIN。,1,顺序反转,train,extra-order
+extra-order-0092,服务注册发现的处理次序是服务注册到服务发现。,服务注册发现的处理次序是服务发现到服务注册。,1,顺序反转,train,extra-order
+extra-order-0093,Python 解释执行中，词法分析发生在执行字节码之前。,Python 解释执行中，执行字节码发生在词法分析之前。,1,顺序反转,test,extra-order
+extra-order-0094,归并排序需要先完成递归划分，然后进行合并有序段。,归并排序需要先完成合并有序段，然后进行递归划分。,1,顺序反转,dev,extra-order
+extra-order-0095,垃圾回收第一步是标记存活对象，随后进行清除不可达对象。,垃圾回收第一步是清除不可达对象，随后进行标记存活对象。,1,顺序反转,dev,extra-order
+extra-order-0096,Docker 构建需要先完成拉取基础镜像，然后进行执行构建指令。,Docker 构建需要先完成执行构建指令，然后进行拉取基础镜像。,1,顺序反转,train,extra-order
+extra-order-0097,消息队列消费中，拉取消息发生在提交位点之前。,消息队列消费中，提交位点发生在拉取消息之前。,1,顺序反转,test,extra-order
+extra-order-0098,进程创建先执行fork 复制地址空间，再执行exec 装入新程序。,进程创建先执行exec 装入新程序，再执行fork 复制地址空间。,1,顺序反转,train,extra-order
+extra-order-0099,Kubernetes 调度中，筛选可用节点发生在打分排序之前。,Kubernetes 调度中，打分排序发生在筛选可用节点之前。,1,顺序反转,test,extra-order
+extra-order-0100,页面置换需要先完成选择淘汰页，然后进行写入交换区。,页面置换需要先完成写入交换区，然后进行选择淘汰页。,1,顺序反转,train,extra-order
+extra-order-0101,反向传播的顺序是先计算梯度后更新参数。,反向传播的顺序是先更新参数后计算梯度。,1,顺序反转,train,extra-order
+extra-order-0102,文件读取需要先完成打开文件描述符，然后进行读取数据块。,文件读取需要先完成读取数据块，然后进行打开文件描述符。,1,顺序反转,test,extra-order
+extra-order-0103,Transformer 编码的顺序是先自注意力计算后前馈网络计算。,Transformer 编码的顺序是先前馈网络计算后自注意力计算。,1,顺序反转,train,extra-order
+extra-order-0104,特征工程中，构造特征发生在归一化处理之前。,特征工程中，归一化处理发生在构造特征之前。,1,顺序反转,train,extra-order
+extra-order-0105,进程创建第一步是fork 复制地址空间，随后进行exec 装入新程序。,进程创建第一步是exec 装入新程序，随后进行fork 复制地址空间。,1,顺序反转,train,extra-order
+extra-order-0106,页面置换第一步是选择淘汰页，随后进行写入交换区。,页面置换第一步是写入交换区，随后进行选择淘汰页。,1,顺序反转,train,extra-order
+extra-order-0107,模型训练中，前向计算发生在反向传播之前。,模型训练中，反向传播发生在前向计算之前。,1,顺序反转,test,extra-order
+extra-order-0108,Hive 查询先执行解析 SQL，再执行生成执行计划。,Hive 查询先执行生成执行计划，再执行解析 SQL。,1,顺序反转,train,extra-order
+extra-order-0109,文件读取先执行打开文件描述符，再执行读取数据块。,文件读取先执行读取数据块，再执行打开文件描述符。,1,顺序反转,train,extra-order
+extra-order-0110,Spark 作业中，Stage 划分发生在Task 执行之前。,Spark 作业中，Task 执行发生在Stage 划分之前。,1,顺序反转,test,extra-order
+extra-order-0111,进程创建的顺序是先fork 复制地址空间后exec 装入新程序。,进程创建的顺序是先exec 装入新程序后fork 复制地址空间。,1,顺序反转,train,extra-order
+extra-order-0112,反向传播的处理次序是计算梯度到更新参数。,反向传播的处理次序是更新参数到计算梯度。,1,顺序反转,train,extra-order
+extra-order-0113,Spark 作业先执行Stage 划分，再执行Task 执行。,Spark 作业先执行Task 执行，再执行Stage 划分。,1,顺序反转,train,extra-order
+extra-order-0114,Kubernetes 调度先执行筛选可用节点，再执行打分排序。,Kubernetes 调度先执行打分排序，再执行筛选可用节点。,1,顺序反转,train,extra-order
+extra-order-0115,数据库连接池的顺序是先取连接后归还连接。,数据库连接池的顺序是先归还连接后取连接。,1,顺序反转,dev,extra-order
+extra-order-0116,HTTP 请求处理的处理次序是建立连接到发送响应。,HTTP 请求处理的处理次序是发送响应到建立连接。,1,顺序反转,train,extra-order
+extra-order-0117,分词处理的顺序是先词典匹配后歧义消解。,分词处理的顺序是先歧义消解后词典匹配。,1,顺序反转,train,extra-order
+extra-order-0118,分词处理中，词典匹配发生在歧义消解之前。,分词处理中，歧义消解发生在词典匹配之前。,1,顺序反转,train,extra-order
+extra-order-0119,缓存读取需要先完成查本地缓存，然后进行回源数据库。,缓存读取需要先完成回源数据库，然后进行查本地缓存。,1,顺序反转,test,extra-order
+extra-order-0120,磁盘 IO 调度需要先完成请求入队，然后进行按算法出队。,磁盘 IO 调度需要先完成按算法出队，然后进行请求入队。,1,顺序反转,train,extra-order
+extra-order-0121,进程创建需要先完成fork 复制地址空间，然后进行exec 装入新程序。,进程创建需要先完成exec 装入新程序，然后进行fork 复制地址空间。,1,顺序反转,train,extra-order
+extra-order-0122,Transformer 编码中，自注意力计算发生在前馈网络计算之前。,Transformer 编码中，前馈网络计算发生在自注意力计算之前。,1,顺序反转,train,extra-order
+extra-order-0123,数据库连接池第一步是取连接，随后进行归还连接。,数据库连接池第一步是归还连接，随后进行取连接。,1,顺序反转,test,extra-order
+extra-order-0124,TCP 拥塞控制第一步是慢启动，随后进行拥塞避免。,TCP 拥塞控制第一步是拥塞避免，随后进行慢启动。,1,顺序反转,test,extra-order
+extra-order-0125,分词处理的处理次序是词典匹配到歧义消解。,分词处理的处理次序是歧义消解到词典匹配。,1,顺序反转,test,extra-order
+extra-order-0126,特征工程先执行构造特征，再执行归一化处理。,特征工程先执行归一化处理，再执行构造特征。,1,顺序反转,test,extra-order
+extra-order-0127,归并排序先执行递归划分，再执行合并有序段。,归并排序先执行合并有序段，再执行递归划分。,1,顺序反转,dev,extra-order
+extra-order-0128,进程创建中，fork 复制地址空间发生在exec 装入新程序之前。,进程创建中，exec 装入新程序发生在fork 复制地址空间之前。,1,顺序反转,train,extra-order
+extra-order-0129,服务注册发现中，服务注册发生在服务发现之前。,服务注册发现中，服务发现发生在服务注册之前。,1,顺序反转,test,extra-order
+extra-order-0130,数据库写入第一步是写日志，随后进行刷盘。,数据库写入第一步是刷盘，随后进行写日志。,1,顺序反转,train,extra-order
+extra-order-0131,Hive 查询的顺序是先解析 SQL后生成执行计划。,Hive 查询的顺序是先生成执行计划后解析 SQL。,1,顺序反转,train,extra-order
+extra-order-0132,模型训练第一步是前向计算，随后进行反向传播。,模型训练第一步是反向传播，随后进行前向计算。,1,顺序反转,train,extra-order
+extra-order-0133,正则匹配需要先完成构造自动机，然后进行回溯匹配。,正则匹配需要先完成回溯匹配，然后进行构造自动机。,1,顺序反转,test,extra-order
+extra-order-0134,服务注册发现先执行服务注册，再执行服务发现。,服务注册发现先执行服务发现，再执行服务注册。,1,顺序反转,test,extra-order
+extra-order-0135,Kubernetes 调度需要先完成筛选可用节点，然后进行打分排序。,Kubernetes 调度需要先完成打分排序，然后进行筛选可用节点。,1,顺序反转,train,extra-order
+extra-order-0136,消息队列消费先执行拉取消息，再执行提交位点。,消息队列消费先执行提交位点，再执行拉取消息。,1,顺序反转,train,extra-order
+extra-order-0137,服务注册发现第一步是服务注册，随后进行服务发现。,服务注册发现第一步是服务发现，随后进行服务注册。,1,顺序反转,train,extra-order
+extra-order-0138,事务提交中，写入 redo 日志发生在修改数据页之前。,事务提交中，修改数据页发生在写入 redo 日志之前。,1,顺序反转,train,extra-order
+extra-order-0139,Python 解释执行先执行词法分析，再执行执行字节码。,Python 解释执行先执行执行字节码，再执行词法分析。,1,顺序反转,train,extra-order
+extra-order-0140,缓存读取中，查本地缓存发生在回源数据库之前。,缓存读取中，回源数据库发生在查本地缓存之前。,1,顺序反转,train,extra-order
+extra-order-0141,页面置换中，选择淘汰页发生在写入交换区之前。,页面置换中，写入交换区发生在选择淘汰页之前。,1,顺序反转,test,extra-order
+extra-order-0142,快排分区第一步是选基准元素，随后进行划分左右子序列。,快排分区第一步是划分左右子序列，随后进行选基准元素。,1,顺序反转,train,extra-order
+extra-order-0143,磁盘 IO 调度第一步是请求入队，随后进行按算法出队。,磁盘 IO 调度第一步是按算法出队，随后进行请求入队。,1,顺序反转,test,extra-order
+extra-order-0144,Python 解释执行的处理次序是词法分析到执行字节码。,Python 解释执行的处理次序是执行字节码到词法分析。,1,顺序反转,train,extra-order
+extra-order-0145,模型训练的处理次序是前向计算到反向传播。,模型训练的处理次序是反向传播到前向计算。,1,顺序反转,test,extra-order
+extra-order-0146,归并排序中，递归划分发生在合并有序段之前。,归并排序中，合并有序段发生在递归划分之前。,1,顺序反转,test,extra-order
+extra-order-0147,LSM 树写入的处理次序是写内存表到刷入 SSTable。,LSM 树写入的处理次序是刷入 SSTable到写内存表。,1,顺序反转,test,extra-order
+extra-order-0148,Docker 构建的顺序是先拉取基础镜像后执行构建指令。,Docker 构建的顺序是先执行构建指令后拉取基础镜像。,1,顺序反转,train,extra-order
+extra-order-0149,正则匹配中，构造自动机发生在回溯匹配之前。,正则匹配中，回溯匹配发生在构造自动机之前。,1,顺序反转,train,extra-order
+extra-order-0150,磁盘 IO 调度先执行请求入队，再执行按算法出队。,磁盘 IO 调度先执行按算法出队，再执行请求入队。,1,顺序反转,train,extra-order
+extra-order-0151,快排分区的顺序是先选基准元素后划分左右子序列。,快排分区的顺序是先划分左右子序列后选基准元素。,1,顺序反转,test,extra-order
+extra-order-0152,HTTP 请求处理第一步是建立连接，随后进行发送响应。,HTTP 请求处理第一步是发送响应，随后进行建立连接。,1,顺序反转,train,extra-order
+extra-order-0153,事务提交需要先完成写入 redo 日志，然后进行修改数据页。,事务提交需要先完成修改数据页，然后进行写入 redo 日志。,1,顺序反转,train,extra-order
+extra-order-0154,缓存读取的处理次序是查本地缓存到回源数据库。,缓存读取的处理次序是回源数据库到查本地缓存。,1,顺序反转,train,extra-order
+extra-order-0155,MapReduce 提交需要先完成切片划分，然后进行调度 Map 任务。,MapReduce 提交需要先完成调度 Map 任务，然后进行切片划分。,1,顺序反转,train,extra-order
+extra-order-0156,MapReduce 提交的顺序是先切片划分后调度 Map 任务。,MapReduce 提交的顺序是先调度 Map 任务后切片划分。,1,顺序反转,train,extra-order
+extra-order-0157,Kubernetes 调度第一步是筛选可用节点，随后进行打分排序。,Kubernetes 调度第一步是打分排序，随后进行筛选可用节点。,1,顺序反转,train,extra-order
+extra-order-0158,HTTP 请求处理的顺序是先建立连接后发送响应。,HTTP 请求处理的顺序是先发送响应后建立连接。,1,顺序反转,test,extra-order
+extra-order-0159,模型训练的顺序是先前向计算后反向传播。,模型训练的顺序是先反向传播后前向计算。,1,顺序反转,train,extra-order
+extra-order-0160,模型评估需要先完成计算指标，然后进行汇总报告。,模型评估需要先完成汇总报告，然后进行计算指标。,1,顺序反转,train,extra-order
+extra-order-0161,TCP 拥塞控制先执行慢启动，再执行拥塞避免。,TCP 拥塞控制先执行拥塞避免，再执行慢启动。,1,顺序反转,train,extra-order
+extra-order-0162,MapReduce 作业的顺序是先Shuffle 阶段后Reduce 阶段。,MapReduce 作业的顺序是先Reduce 阶段后Shuffle 阶段。,1,顺序反转,train,extra-order
+extra-order-0163,Docker 构建第一步是拉取基础镜像，随后进行执行构建指令。,Docker 构建第一步是执行构建指令，随后进行拉取基础镜像。,1,顺序反转,test,extra-order
+extra-order-0164,Spark 作业的处理次序是Stage 划分到Task 执行。,Spark 作业的处理次序是Task 执行到Stage 划分。,1,顺序反转,train,extra-order
+extra-order-0165,数据库写入中，写日志发生在刷盘之前。,数据库写入中，刷盘发生在写日志之前。,1,顺序反转,train,extra-order
+extra-order-0166,数据清洗第一步是解析字段，随后进行填充缺失值。,数据清洗第一步是填充缺失值，随后进行解析字段。,1,顺序反转,train,extra-order
+extra-order-0167,特征工程第一步是构造特征，随后进行归一化处理。,特征工程第一步是归一化处理，随后进行构造特征。,1,顺序反转,dev,extra-order
+extra-order-0168,正则匹配的处理次序是构造自动机到回溯匹配。,正则匹配的处理次序是回溯匹配到构造自动机。,1,顺序反转,test,extra-order
+extra-order-0169,HTTP 请求处理中，建立连接发生在发送响应之前。,HTTP 请求处理中，发送响应发生在建立连接之前。,1,顺序反转,train,extra-order
+extra-order-0170,数据清洗先执行解析字段，再执行填充缺失值。,数据清洗先执行填充缺失值，再执行解析字段。,1,顺序反转,train,extra-order
+extra-order-0171,LSM 树写入第一步是写内存表，随后进行刷入 SSTable。,LSM 树写入第一步是刷入 SSTable，随后进行写内存表。,1,顺序反转,train,extra-order
+extra-order-0172,反向传播需要先完成计算梯度，然后进行更新参数。,反向传播需要先完成更新参数，然后进行计算梯度。,1,顺序反转,train,extra-order
+extra-order-0173,数据库写入先执行写日志，再执行刷盘。,数据库写入先执行刷盘，再执行写日志。,1,顺序反转,train,extra-order
+extra-order-0174,MapReduce 提交中，切片划分发生在调度 Map 任务之前。,MapReduce 提交中，调度 Map 任务发生在切片划分之前。,1,顺序反转,train,extra-order
+extra-order-0175,消息队列消费需要先完成拉取消息，然后进行提交位点。,消息队列消费需要先完成提交位点，然后进行拉取消息。,1,顺序反转,train,extra-order
+extra-order-0176,Hive 查询第一步是解析 SQL，随后进行生成执行计划。,Hive 查询第一步是生成执行计划，随后进行解析 SQL。,1,顺序反转,train,extra-order
+extra-order-0177,分词处理需要先完成词典匹配，然后进行歧义消解。,分词处理需要先完成歧义消解，然后进行词典匹配。,1,顺序反转,train,extra-order
+extra-order-0178,TCP 建立连接的顺序是先三次握手后数据传输。,TCP 建立连接的顺序是先数据传输后三次握手。,1,顺序反转,train,extra-order
+extra-order-0179,MapReduce 作业第一步是Shuffle 阶段，随后进行Reduce 阶段。,MapReduce 作业第一步是Reduce 阶段，随后进行Shuffle 阶段。,1,顺序反转,train,extra-order
+extra-order-0180,模型评估中，计算指标发生在汇总报告之前。,模型评估中，汇总报告发生在计算指标之前。,1,顺序反转,train,extra-order
+extra-order-0181,模型训练先执行前向计算，再执行反向传播。,模型训练先执行反向传播，再执行前向计算。,1,顺序反转,train,extra-order
+extra-order-0182,Hive 查询需要先完成解析 SQL，然后进行生成执行计划。,Hive 查询需要先完成生成执行计划，然后进行解析 SQL。,1,顺序反转,test,extra-order
+extra-order-0183,数据库连接池的处理次序是取连接到归还连接。,数据库连接池的处理次序是归还连接到取连接。,1,顺序反转,test,extra-order
+extra-order-0184,MapReduce 提交的处理次序是切片划分到调度 Map 任务。,MapReduce 提交的处理次序是调度 Map 任务到切片划分。,1,顺序反转,train,extra-order
+extra-order-0185,Python 解释执行需要先完成词法分析，然后进行执行字节码。,Python 解释执行需要先完成执行字节码，然后进行词法分析。,1,顺序反转,train,extra-order
+extra-order-0186,LSM 树写入中，写内存表发生在刷入 SSTable之前。,LSM 树写入中，刷入 SSTable发生在写内存表之前。,1,顺序反转,train,extra-order
+extra-order-0187,正则匹配第一步是构造自动机，随后进行回溯匹配。,正则匹配第一步是回溯匹配，随后进行构造自动机。,1,顺序反转,train,extra-order
+extra-order-0188,事务提交的处理次序是写入 redo 日志到修改数据页。,事务提交的处理次序是修改数据页到写入 redo 日志。,1,顺序反转,dev,extra-order
+extra-order-0189,TCP 关闭连接第一步是发起 FIN，随后进行等待对端关闭。,TCP 关闭连接第一步是等待对端关闭，随后进行发起 FIN。,1,顺序反转,train,extra-order
+extra-order-0190,快排分区先执行选基准元素，再执行划分左右子序列。,快排分区先执行划分左右子序列，再执行选基准元素。,1,顺序反转,train,extra-order
+extra-order-0191,数据库写入的处理次序是写日志到刷盘。,数据库写入的处理次序是刷盘到写日志。,1,顺序反转,test,extra-order
+extra-order-0192,TCP 关闭连接先执行发起 FIN，再执行等待对端关闭。,TCP 关闭连接先执行等待对端关闭，再执行发起 FIN。,1,顺序反转,train,extra-order
+extra-order-0193,TCP 关闭连接中，发起 FIN发生在等待对端关闭之前。,TCP 关闭连接中，等待对端关闭发生在发起 FIN之前。,1,顺序反转,train,extra-order
+extra-order-0194,磁盘 IO 调度中，请求入队发生在按算法出队之前。,磁盘 IO 调度中，按算法出队发生在请求入队之前。,1,顺序反转,test,extra-order
+extra-order-0195,MapReduce 作业的处理次序是Shuffle 阶段到Reduce 阶段。,MapReduce 作业的处理次序是Reduce 阶段到Shuffle 阶段。,1,顺序反转,train,extra-order
+extra-order-0196,正则匹配的顺序是先构造自动机后回溯匹配。,正则匹配的顺序是先回溯匹配后构造自动机。,1,顺序反转,train,extra-order
+extra-order-0197,垃圾回收先执行标记存活对象，再执行清除不可达对象。,垃圾回收先执行清除不可达对象，再执行标记存活对象。,1,顺序反转,test,extra-order
+extra-order-0198,反向传播中，计算梯度发生在更新参数之前。,反向传播中，更新参数发生在计算梯度之前。,1,顺序反转,test,extra-order
+extra-order-0199,编译流程需要先完成词法分析，然后进行语法分析。,编译流程需要先完成语法分析，然后进行词法分析。,1,顺序反转,train,extra-order
+extra-order-0200,二级页表查找的顺序是先读取页目录项后读取页表项。,二级页表查找的顺序是先读取页表项后读取页目录项。,1,顺序反转,test,extra-order
+extra-order-0201,特征工程的处理次序是构造特征到归一化处理。,特征工程的处理次序是归一化处理到构造特征。,1,顺序反转,train,extra-order
+extra-order-0202,分词处理第一步是词典匹配，随后进行歧义消解。,分词处理第一步是歧义消解，随后进行词典匹配。,1,顺序反转,train,extra-order
+extra-order-0203,Python 解释执行的顺序是先词法分析后执行字节码。,Python 解释执行的顺序是先执行字节码后词法分析。,1,顺序反转,train,extra-order
+extra-order-0204,LSM 树写入需要先完成写内存表，然后进行刷入 SSTable。,LSM 树写入需要先完成刷入 SSTable，然后进行写内存表。,1,顺序反转,test,extra-order
+extra-order-0205,Kubernetes 调度的处理次序是筛选可用节点到打分排序。,Kubernetes 调度的处理次序是打分排序到筛选可用节点。,1,顺序反转,train,extra-order
+extra-order-0206,TCP 拥塞控制的处理次序是慢启动到拥塞避免。,TCP 拥塞控制的处理次序是拥塞避免到慢启动。,1,顺序反转,train,extra-order
+extra-order-0207,特征工程的顺序是先构造特征后归一化处理。,特征工程的顺序是先归一化处理后构造特征。,1,顺序反转,test,extra-order
+extra-order-0208,垃圾回收中，标记存活对象发生在清除不可达对象之前。,垃圾回收中，清除不可达对象发生在标记存活对象之前。,1,顺序反转,dev,extra-order
+extra-order-0209,编译流程中，词法分析发生在语法分析之前。,编译流程中，语法分析发生在词法分析之前。,1,顺序反转,train,extra-order
+extra-trend-0000,并发请求过高会导致请求失败率可能持续恶化。,并发请求过高不会引起请求失败率的任何变化。,1,结论方向变化,dev,extra-trend
+extra-trend-0001,当并发请求过高时，查询延迟可能出现明显波动。,当并发请求过高时，查询延迟绝不会可能出现明显波动。,1,结论方向变化,train,extra-trend
+extra-trend-0002,训练样本过少时，参数更新幅度可能显著上升。,训练样本过少时，参数更新幅度一定保持稳定。,1,结论方向变化,train,extra-trend
+extra-trend-0003,并发请求过高会导致请求失败率可能显著上升。,并发请求过高不会引起请求失败率的任何变化。,1,结论方向变化,train,extra-trend
+extra-trend-0004,并发请求过高时，损失函数可能震荡甚至发散。,并发请求过高时，损失函数一定单调下降。,1,结论方向变化,test,extra-trend
+extra-trend-0005,训练样本过少时，验证集准确率可能出现明显波动。,训练样本过少时，验证集准确率一定逐步回落到基线。,1,结论方向变化,test,extra-trend
+extra-trend-0006,页框分配不足会导致内存占用可能震荡甚至发散。,页框分配不足不会引起内存占用的任何变化。,1,结论方向变化,train,extra-trend
+extra-trend-0007,当并发请求过高时，损失函数可能持续恶化。,当并发请求过高时，损失函数绝不会可能持续恶化。,1,结论方向变化,train,extra-trend
+extra-trend-0008,并发请求过高会导致查询延迟可能显著上升。,并发请求过高不会引起查询延迟的任何变化。,1,结论方向变化,train,extra-trend
+extra-trend-0009,当网络带宽受限时，请求失败率可能持续恶化。,当网络带宽受限时，请求失败率绝不会可能持续恶化。,1,结论方向变化,train,extra-trend
+extra-trend-0010,索引缺失会导致损失函数可能显著上升。,索引缺失不会引起损失函数的任何变化。,1,结论方向变化,train,extra-trend
+extra-trend-0011,当索引缺失时，查询延迟可能显著上升。,当索引缺失时，查询延迟绝不会可能显著上升。,1,结论方向变化,train,extra-trend
+extra-trend-0012,当学习率设置过大时，损失函数可能显著上升。,当学习率设置过大时，损失函数绝不会可能显著上升。,1,结论方向变化,train,extra-trend
+extra-trend-0013,训练样本过少时，请求失败率可能显著上升。,训练样本过少时，请求失败率一定保持稳定。,1,结论方向变化,test,extra-trend
+extra-trend-0014,索引缺失时，内存占用可能震荡甚至发散。,索引缺失时，内存占用一定单调下降。,1,结论方向变化,test,extra-trend
+extra-trend-0015,当并发请求过高时，损失函数可能震荡甚至发散。,当并发请求过高时，损失函数绝不会可能震荡甚至发散。,1,结论方向变化,train,extra-trend
+extra-trend-0016,当索引缺失时，请求失败率可能震荡甚至发散。,当索引缺失时，请求失败率绝不会可能震荡甚至发散。,1,结论方向变化,train,extra-trend
+extra-trend-0017,当训练样本过少时，请求失败率可能出现明显波动。,当训练样本过少时，请求失败率绝不会可能出现明显波动。,1,结论方向变化,train,extra-trend
+extra-trend-0018,批次规模过小会导致参数更新幅度可能持续恶化。,批次规模过小不会引起参数更新幅度的任何变化。,1,结论方向变化,train,extra-trend
+extra-trend-0019,索引缺失会导致验证集准确率可能出现明显波动。,索引缺失不会引起验证集准确率的任何变化。,1,结论方向变化,dev,extra-trend
+extra-trend-0020,训练样本过少会导致请求失败率可能显著上升。,训练样本过少不会引起请求失败率的任何变化。,1,结论方向变化,train,extra-trend
+extra-trend-0021,并发请求过高会导致请求失败率可能出现明显波动。,并发请求过高不会引起请求失败率的任何变化。,1,结论方向变化,train,extra-trend
+extra-trend-0022,索引缺失会导致参数更新幅度可能出现明显波动。,索引缺失不会引起参数更新幅度的任何变化。,1,结论方向变化,train,extra-trend
+extra-trend-0023,当网络带宽受限时，内存占用可能显著上升。,当网络带宽受限时，内存占用绝不会可能显著上升。,1,结论方向变化,train,extra-trend
+extra-trend-0024,索引缺失会导致查询延迟可能出现明显波动。,索引缺失不会引起查询延迟的任何变化。,1,结论方向变化,train,extra-trend
+extra-trend-0025,页框分配不足会导致请求失败率可能显著上升。,页框分配不足不会引起请求失败率的任何变化。,1,结论方向变化,train,extra-trend
+extra-trend-0026,并发请求过高时，请求失败率可能震荡甚至发散。,并发请求过高时，请求失败率一定单调下降。,1,结论方向变化,train,extra-trend
+extra-trend-0027,当并发请求过高时，损失函数可能显著上升。,当并发请求过高时，损失函数绝不会可能显著上升。,1,结论方向变化,train,extra-trend
+extra-trend-0028,训练样本过少会导致损失函数可能出现明显波动。,训练样本过少不会引起损失函数的任何变化。,1,结论方向变化,test,extra-trend
+extra-trend-0029,索引缺失时，验证集准确率可能出现明显波动。,索引缺失时，验证集准确率一定逐步回落到基线。,1,结论方向变化,train,extra-trend
+extra-trend-0030,索引缺失时，请求失败率可能显著上升。,索引缺失时，请求失败率一定保持稳定。,1,结论方向变化,test,extra-trend
+extra-trend-0031,并发请求过高会导致内存占用可能持续恶化。,并发请求过高不会引起内存占用的任何变化。,1,结论方向变化,train,extra-trend
+extra-trend-0032,当索引缺失时，验证集准确率可能持续恶化。,当索引缺失时，验证集准确率绝不会可能持续恶化。,1,结论方向变化,train,extra-trend
+extra-trend-0033,索引缺失会导致请求失败率可能震荡甚至发散。,索引缺失不会引起请求失败率的任何变化。,1,结论方向变化,dev,extra-trend
+extra-trend-0034,当网络带宽受限时，请求失败率可能震荡甚至发散。,当网络带宽受限时，请求失败率绝不会可能震荡甚至发散。,1,结论方向变化,train,extra-trend
+extra-trend-0035,当学习率设置过大时，内存占用可能出现明显波动。,当学习率设置过大时，内存占用绝不会可能出现明显波动。,1,结论方向变化,dev,extra-trend
+extra-trend-0036,训练样本过少时，查询延迟可能出现明显波动。,训练样本过少时，查询延迟一定逐步回落到基线。,1,结论方向变化,train,extra-trend
+extra-trend-0037,学习率设置过大会导致查询延迟可能出现明显波动。,学习率设置过大不会引起查询延迟的任何变化。,1,结论方向变化,train,extra-trend
+extra-trend-0038,索引缺失会导致请求失败率可能出现明显波动。,索引缺失不会引起请求失败率的任何变化。,1,结论方向变化,train,extra-trend
+extra-trend-0039,当学习率设置过大时，验证集准确率可能出现明显波动。,当学习率设置过大时，验证集准确率绝不会可能出现明显波动。,1,结论方向变化,train,extra-trend
+extra-trend-0040,学习率设置过大时，内存占用可能出现明显波动。,学习率设置过大时，内存占用一定逐步回落到基线。,1,结论方向变化,test,extra-trend
+extra-trend-0041,网络带宽受限会导致损失函数可能持续恶化。,网络带宽受限不会引起损失函数的任何变化。,1,结论方向变化,train,extra-trend
+extra-trend-0042,页框分配不足会导致查询延迟可能持续恶化。,页框分配不足不会引起查询延迟的任何变化。,1,结论方向变化,test,extra-trend
+extra-trend-0043,页框分配不足会导致验证集准确率可能显著上升。,页框分配不足不会引起验证集准确率的任何变化。,1,结论方向变化,train,extra-trend
+extra-trend-0044,当并发请求过高时，内存占用可能显著上升。,当并发请求过高时，内存占用绝不会可能显著上升。,1,结论方向变化,train,extra-trend
+extra-trend-0045,当训练样本过少时，参数更新幅度可能显著上升。,当训练样本过少时，参数更新幅度绝不会可能显著上升。,1,结论方向变化,test,extra-trend
+extra-trend-0046,训练样本过少会导致内存占用可能出现明显波动。,训练样本过少不会引起内存占用的任何变化。,1,结论方向变化,train,extra-trend
+extra-trend-0047,当训练样本过少时，参数更新幅度可能出现明显波动。,当训练样本过少时，参数更新幅度绝不会可能出现明显波动。,1,结论方向变化,train,extra-trend
+extra-trend-0048,当页框分配不足时，请求失败率可能显著上升。,当页框分配不足时，请求失败率绝不会可能显著上升。,1,结论方向变化,train,extra-trend
+extra-trend-0049,当训练样本过少时，内存占用可能震荡甚至发散。,当训练样本过少时，内存占用绝不会可能震荡甚至发散。,1,结论方向变化,train,extra-trend
+extra-trend-0050,网络带宽受限会导致损失函数可能震荡甚至发散。,网络带宽受限不会引起损失函数的任何变化。,1,结论方向变化,train,extra-trend
+extra-trend-0051,训练样本过少时，内存占用可能出现明显波动。,训练样本过少时，内存占用一定逐步回落到基线。,1,结论方向变化,train,extra-trend
+extra-trend-0052,当索引缺失时，查询延迟可能出现明显波动。,当索引缺失时，查询延迟绝不会可能出现明显波动。,1,结论方向变化,train,extra-trend
+extra-trend-0053,学习率设置过大时，参数更新幅度可能震荡甚至发散。,学习率设置过大时，参数更新幅度一定单调下降。,1,结论方向变化,train,extra-trend
+extra-trend-0054,页框分配不足会导致查询延迟可能震荡甚至发散。,页框分配不足不会引起查询延迟的任何变化。,1,结论方向变化,train,extra-trend
+extra-trend-0055,缓存容量不足时，查询延迟可能持续恶化。,缓存容量不足时，查询延迟一定不受到影响。,1,结论方向变化,test,extra-trend
+extra-trend-0056,学习率设置过大时，损失函数可能出现明显波动。,学习率设置过大时，损失函数一定逐步回落到基线。,1,结论方向变化,train,extra-trend
+extra-trend-0057,当并发请求过高时，参数更新幅度可能显著上升。,当并发请求过高时，参数更新幅度绝不会可能显著上升。,1,结论方向变化,train,extra-trend
+extra-trend-0058,当页框分配不足时，查询延迟可能持续恶化。,当页框分配不足时，查询延迟绝不会可能持续恶化。,1,结论方向变化,test,extra-trend
+extra-trend-0059,批次规模过小会导致请求失败率可能震荡甚至发散。,批次规模过小不会引起请求失败率的任何变化。,1,结论方向变化,test,extra-trend
+extra-trend-0060,学习率设置过大时，损失函数可能显著上升。,学习率设置过大时，损失函数一定保持稳定。,1,结论方向变化,train,extra-trend
+extra-trend-0061,网络带宽受限时，验证集准确率可能持续恶化。,网络带宽受限时，验证集准确率一定不受到影响。,1,结论方向变化,train,extra-trend
+extra-trend-0062,当训练样本过少时，验证集准确率可能震荡甚至发散。,当训练样本过少时，验证集准确率绝不会可能震荡甚至发散。,1,结论方向变化,train,extra-trend
+extra-trend-0063,当缓存容量不足时，参数更新幅度可能震荡甚至发散。,当缓存容量不足时，参数更新幅度绝不会可能震荡甚至发散。,1,结论方向变化,test,extra-trend
+extra-trend-0064,批次规模过小会导致损失函数可能持续恶化。,批次规模过小不会引起损失函数的任何变化。,1,结论方向变化,train,extra-trend
+extra-trend-0065,当训练样本过少时，内存占用可能持续恶化。,当训练样本过少时，内存占用绝不会可能持续恶化。,1,结论方向变化,train,extra-trend
+extra-trend-0066,缓存容量不足时，参数更新幅度可能持续恶化。,缓存容量不足时，参数更新幅度一定不受到影响。,1,结论方向变化,test,extra-trend
+extra-trend-0067,当页框分配不足时，参数更新幅度可能显著上升。,当页框分配不足时，参数更新幅度绝不会可能显著上升。,1,结论方向变化,train,extra-trend
+extra-trend-0068,批次规模过小会导致查询延迟可能持续恶化。,批次规模过小不会引起查询延迟的任何变化。,1,结论方向变化,train,extra-trend
+extra-trend-0069,当批次规模过小时，请求失败率可能显著上升。,当批次规模过小时，请求失败率绝不会可能显著上升。,1,结论方向变化,train,extra-trend
+extra-trend-0070,并发请求过高时，请求失败率可能出现明显波动。,并发请求过高时，请求失败率一定逐步回落到基线。,1,结论方向变化,train,extra-trend
+extra-trend-0071,批次规模过小时，查询延迟可能出现明显波动。,批次规模过小时，查询延迟一定逐步回落到基线。,1,结论方向变化,test,extra-trend
+extra-trend-0072,当索引缺失时，损失函数可能震荡甚至发散。,当索引缺失时，损失函数绝不会可能震荡甚至发散。,1,结论方向变化,dev,extra-trend
+extra-trend-0073,缓存容量不足会导致内存占用可能出现明显波动。,缓存容量不足不会引起内存占用的任何变化。,1,结论方向变化,train,extra-trend
+extra-trend-0074,当网络带宽受限时，验证集准确率可能显著上升。,当网络带宽受限时，验证集准确率绝不会可能显著上升。,1,结论方向变化,dev,extra-trend
+extra-trend-0075,缓存容量不足时，损失函数可能震荡甚至发散。,缓存容量不足时，损失函数一定单调下降。,1,结论方向变化,train,extra-trend
+extra-trend-0076,批次规模过小时，内存占用可能出现明显波动。,批次规模过小时，内存占用一定逐步回落到基线。,1,结论方向变化,train,extra-trend
+extra-trend-0077,批次规模过小会导致损失函数可能出现明显波动。,批次规模过小不会引起损失函数的任何变化。,1,结论方向变化,train,extra-trend
+extra-trend-0078,页框分配不足会导致请求失败率可能持续恶化。,页框分配不足不会引起请求失败率的任何变化。,1,结论方向变化,train,extra-trend
+extra-trend-0079,训练样本过少会导致查询延迟可能持续恶化。,训练样本过少不会引起查询延迟的任何变化。,1,结论方向变化,test,extra-trend
+extra-trend-0080,当训练样本过少时，内存占用可能显著上升。,当训练样本过少时，内存占用绝不会可能显著上升。,1,结论方向变化,train,extra-trend
+extra-trend-0081,当批次规模过小时，损失函数可能持续恶化。,当批次规模过小时，损失函数绝不会可能持续恶化。,1,结论方向变化,dev,extra-trend
+extra-trend-0082,当训练样本过少时，验证集准确率可能出现明显波动。,当训练样本过少时，验证集准确率绝不会可能出现明显波动。,1,结论方向变化,train,extra-trend
+extra-trend-0083,并发请求过高会导致参数更新幅度可能震荡甚至发散。,并发请求过高不会引起参数更新幅度的任何变化。,1,结论方向变化,train,extra-trend
+extra-trend-0084,网络带宽受限会导致验证集准确率可能震荡甚至发散。,网络带宽受限不会引起验证集准确率的任何变化。,1,结论方向变化,train,extra-trend
+extra-trend-0085,并发请求过高时，验证集准确率可能持续恶化。,并发请求过高时，验证集准确率一定不受到影响。,1,结论方向变化,train,extra-trend
+extra-trend-0086,并发请求过高时，查询延迟可能震荡甚至发散。,并发请求过高时，查询延迟一定单调下降。,1,结论方向变化,test,extra-trend
+extra-trend-0087,当学习率设置过大时，请求失败率可能持续恶化。,当学习率设置过大时，请求失败率绝不会可能持续恶化。,1,结论方向变化,train,extra-trend
+extra-trend-0088,缓存容量不足会导致验证集准确率可能持续恶化。,缓存容量不足不会引起验证集准确率的任何变化。,1,结论方向变化,train,extra-trend
+extra-trend-0089,当页框分配不足时，内存占用可能出现明显波动。,当页框分配不足时，内存占用绝不会可能出现明显波动。,1,结论方向变化,test,extra-trend
+extra-trend-0090,当并发请求过高时，请求失败率可能出现明显波动。,当并发请求过高时，请求失败率绝不会可能出现明显波动。,1,结论方向变化,train,extra-trend
+extra-trend-0091,批次规模过小时，损失函数可能震荡甚至发散。,批次规模过小时，损失函数一定单调下降。,1,结论方向变化,test,extra-trend
+extra-trend-0092,网络带宽受限时，请求失败率可能持续恶化。,网络带宽受限时，请求失败率一定不受到影响。,1,结论方向变化,train,extra-trend
+extra-trend-0093,当训练样本过少时，参数更新幅度可能震荡甚至发散。,当训练样本过少时，参数更新幅度绝不会可能震荡甚至发散。,1,结论方向变化,train,extra-trend
+extra-trend-0094,批次规模过小时，请求失败率可能显著上升。,批次规模过小时，请求失败率一定保持稳定。,1,结论方向变化,train,extra-trend
+extra-trend-0095,索引缺失会导致参数更新幅度可能持续恶化。,索引缺失不会引起参数更新幅度的任何变化。,1,结论方向变化,dev,extra-trend
+extra-trend-0096,网络带宽受限会导致验证集准确率可能持续恶化。,网络带宽受限不会引起验证集准确率的任何变化。,1,结论方向变化,train,extra-trend
+extra-trend-0097,网络带宽受限时，参数更新幅度可能持续恶化。,网络带宽受限时，参数更新幅度一定不受到影响。,1,结论方向变化,train,extra-trend
+extra-trend-0098,缓存容量不足会导致查询延迟可能震荡甚至发散。,缓存容量不足不会引起查询延迟的任何变化。,1,结论方向变化,test,extra-trend
+extra-trend-0099,并发请求过高会导致验证集准确率可能显著上升。,并发请求过高不会引起验证集准确率的任何变化。,1,结论方向变化,train,extra-trend
+extra-trend-0100,当学习率设置过大时，查询延迟可能显著上升。,当学习率设置过大时，查询延迟绝不会可能显著上升。,1,结论方向变化,train,extra-trend
+extra-trend-0101,当缓存容量不足时，内存占用可能震荡甚至发散。,当缓存容量不足时，内存占用绝不会可能震荡甚至发散。,1,结论方向变化,train,extra-trend
+extra-trend-0102,网络带宽受限时，查询延迟可能显著上升。,网络带宽受限时，查询延迟一定保持稳定。,1,结论方向变化,train,extra-trend
+extra-trend-0103,学习率设置过大会导致内存占用可能显著上升。,学习率设置过大不会引起内存占用的任何变化。,1,结论方向变化,train,extra-trend
+extra-trend-0104,训练样本过少时，查询延迟可能显著上升。,训练样本过少时，查询延迟一定保持稳定。,1,结论方向变化,dev,extra-trend
+extra-trend-0105,当学习率设置过大时，验证集准确率可能显著上升。,当学习率设置过大时，验证集准确率绝不会可能显著上升。,1,结论方向变化,train,extra-trend
+extra-trend-0106,学习率设置过大时，参数更新幅度可能出现明显波动。,学习率设置过大时，参数更新幅度一定逐步回落到基线。,1,结论方向变化,train,extra-trend
+extra-trend-0107,页框分配不足会导致查询延迟可能出现明显波动。,页框分配不足不会引起查询延迟的任何变化。,1,结论方向变化,train,extra-trend
+extra-trend-0108,索引缺失会导致参数更新幅度可能显著上升。,索引缺失不会引起参数更新幅度的任何变化。,1,结论方向变化,train,extra-trend
+extra-trend-0109,缓存容量不足时，内存占用可能震荡甚至发散。,缓存容量不足时，内存占用一定单调下降。,1,结论方向变化,train,extra-trend
+extra-trend-0110,当索引缺失时，损失函数可能持续恶化。,当索引缺失时，损失函数绝不会可能持续恶化。,1,结论方向变化,train,extra-trend
+extra-trend-0111,索引缺失会导致请求失败率可能持续恶化。,索引缺失不会引起请求失败率的任何变化。,1,结论方向变化,train,extra-trend
+extra-trend-0112,并发请求过高会导致损失函数可能震荡甚至发散。,并发请求过高不会引起损失函数的任何变化。,1,结论方向变化,test,extra-trend
+extra-trend-0113,当网络带宽受限时，参数更新幅度可能出现明显波动。,当网络带宽受限时，参数更新幅度绝不会可能出现明显波动。,1,结论方向变化,test,extra-trend
+extra-trend-0114,当批次规模过小时，请求失败率可能持续恶化。,当批次规模过小时，请求失败率绝不会可能持续恶化。,1,结论方向变化,dev,extra-trend
+extra-trend-0115,索引缺失时，查询延迟可能出现明显波动。,索引缺失时，查询延迟一定逐步回落到基线。,1,结论方向变化,train,extra-trend
+extra-trend-0116,当学习率设置过大时，内存占用可能显著上升。,当学习率设置过大时，内存占用绝不会可能显著上升。,1,结论方向变化,train,extra-trend
+extra-trend-0117,批次规模过小会导致验证集准确率可能持续恶化。,批次规模过小不会引起验证集准确率的任何变化。,1,结论方向变化,train,extra-trend
+extra-trend-0118,网络带宽受限时，损失函数可能显著上升。,网络带宽受限时，损失函数一定保持稳定。,1,结论方向变化,train,extra-trend
+extra-trend-0119,训练样本过少时，验证集准确率可能震荡甚至发散。,训练样本过少时，验证集准确率一定单调下降。,1,结论方向变化,dev,extra-trend
+extra-trend-0120,当训练样本过少时，查询延迟可能持续恶化。,当训练样本过少时，查询延迟绝不会可能持续恶化。,1,结论方向变化,test,extra-trend
+extra-trend-0121,批次规模过小会导致内存占用可能显著上升。,批次规模过小不会引起内存占用的任何变化。,1,结论方向变化,train,extra-trend
+extra-trend-0122,当网络带宽受限时，查询延迟可能震荡甚至发散。,当网络带宽受限时，查询延迟绝不会可能震荡甚至发散。,1,结论方向变化,train,extra-trend
+extra-trend-0123,页框分配不足时，参数更新幅度可能显著上升。,页框分配不足时，参数更新幅度一定保持稳定。,1,结论方向变化,train,extra-trend
+extra-trend-0124,学习率设置过大会导致损失函数可能出现明显波动。,学习率设置过大不会引起损失函数的任何变化。,1,结论方向变化,train,extra-trend
+extra-trend-0125,索引缺失会导致内存占用可能持续恶化。,索引缺失不会引起内存占用的任何变化。,1,结论方向变化,train,extra-trend
+extra-trend-0126,网络带宽受限会导致请求失败率可能震荡甚至发散。,网络带宽受限不会引起请求失败率的任何变化。,1,结论方向变化,dev,extra-trend
+extra-trend-0127,批次规模过小会导致验证集准确率可能震荡甚至发散。,批次规模过小不会引起验证集准确率的任何变化。,1,结论方向变化,train,extra-trend
+extra-trend-0128,当批次规模过小时，内存占用可能持续恶化。,当批次规模过小时，内存占用绝不会可能持续恶化。,1,结论方向变化,train,extra-trend
+extra-trend-0129,当页框分配不足时，损失函数可能显著上升。,当页框分配不足时，损失函数绝不会可能显著上升。,1,结论方向变化,train,extra-trend
+extra-trend-0130,当页框分配不足时，验证集准确率可能显著上升。,当页框分配不足时，验证集准确率绝不会可能显著上升。,1,结论方向变化,test,extra-trend
+extra-trend-0131,学习率设置过大会导致验证集准确率可能持续恶化。,学习率设置过大不会引起验证集准确率的任何变化。,1,结论方向变化,train,extra-trend
+extra-trend-0132,批次规模过小会导致损失函数可能震荡甚至发散。,批次规模过小不会引起损失函数的任何变化。,1,结论方向变化,train,extra-trend
+extra-trend-0133,当索引缺失时，请求失败率可能显著上升。,当索引缺失时，请求失败率绝不会可能显著上升。,1,结论方向变化,test,extra-trend
+extra-trend-0134,缓存容量不足会导致参数更新幅度可能震荡甚至发散。,缓存容量不足不会引起参数更新幅度的任何变化。,1,结论方向变化,train,extra-trend
+extra-trend-0135,批次规模过小会导致内存占用可能出现明显波动。,批次规模过小不会引起内存占用的任何变化。,1,结论方向变化,train,extra-trend
+extra-trend-0136,当索引缺失时，损失函数可能出现明显波动。,当索引缺失时，损失函数绝不会可能出现明显波动。,1,结论方向变化,dev,extra-trend
+extra-trend-0137,网络带宽受限会导致查询延迟可能显著上升。,网络带宽受限不会引起查询延迟的任何变化。,1,结论方向变化,train,extra-trend
+extra-trend-0138,当批次规模过小时，损失函数可能出现明显波动。,当批次规模过小时，损失函数绝不会可能出现明显波动。,1,结论方向变化,train,extra-trend
+extra-trend-0139,缓存容量不足会导致内存占用可能持续恶化。,缓存容量不足不会引起内存占用的任何变化。,1,结论方向变化,train,extra-trend
+extra-trend-0140,训练样本过少时，查询延迟可能持续恶化。,训练样本过少时，查询延迟一定不受到影响。,1,结论方向变化,train,extra-trend
+extra-trend-0141,缓存容量不足时，查询延迟可能显著上升。,缓存容量不足时，查询延迟一定保持稳定。,1,结论方向变化,train,extra-trend
+extra-trend-0142,缓存容量不足时，内存占用可能出现明显波动。,缓存容量不足时，内存占用一定逐步回落到基线。,1,结论方向变化,train,extra-trend
+extra-trend-0143,训练样本过少会导致损失函数可能震荡甚至发散。,训练样本过少不会引起损失函数的任何变化。,1,结论方向变化,train,extra-trend
+extra-trend-0144,索引缺失会导致验证集准确率可能显著上升。,索引缺失不会引起验证集准确率的任何变化。,1,结论方向变化,train,extra-trend
+extra-trend-0145,学习率设置过大会导致参数更新幅度可能出现明显波动。,学习率设置过大不会引起参数更新幅度的任何变化。,1,结论方向变化,train,extra-trend
+extra-trend-0146,当学习率设置过大时，请求失败率可能震荡甚至发散。,当学习率设置过大时，请求失败率绝不会可能震荡甚至发散。,1,结论方向变化,train,extra-trend
+extra-trend-0147,页框分配不足时，请求失败率可能显著上升。,页框分配不足时，请求失败率一定保持稳定。,1,结论方向变化,test,extra-trend
+extra-trend-0148,批次规模过小会导致参数更新幅度可能出现明显波动。,批次规模过小不会引起参数更新幅度的任何变化。,1,结论方向变化,train,extra-trend
+extra-trend-0149,索引缺失时，验证集准确率可能显著上升。,索引缺失时，验证集准确率一定保持稳定。,1,结论方向变化,train,extra-trend
+extra-trend-0150,索引缺失会导致验证集准确率可能震荡甚至发散。,索引缺失不会引起验证集准确率的任何变化。,1,结论方向变化,train,extra-trend
+extra-trend-0151,当页框分配不足时，请求失败率可能持续恶化。,当页框分配不足时，请求失败率绝不会可能持续恶化。,1,结论方向变化,train,extra-trend
+extra-trend-0152,训练样本过少时，损失函数可能显著上升。,训练样本过少时，损失函数一定保持稳定。,1,结论方向变化,dev,extra-trend
+extra-trend-0153,并发请求过高时，验证集准确率可能出现明显波动。,并发请求过高时，验证集准确率一定逐步回落到基线。,1,结论方向变化,train,extra-trend
+extra-trend-0154,网络带宽受限时，验证集准确率可能震荡甚至发散。,网络带宽受限时，验证集准确率一定单调下降。,1,结论方向变化,test,extra-trend
+extra-trend-0155,并发请求过高会导致损失函数可能出现明显波动。,并发请求过高不会引起损失函数的任何变化。,1,结论方向变化,train,extra-trend
+extra-trend-0156,当批次规模过小时，参数更新幅度可能出现明显波动。,当批次规模过小时，参数更新幅度绝不会可能出现明显波动。,1,结论方向变化,train,extra-trend
+extra-trend-0157,页框分配不足时，请求失败率可能持续恶化。,页框分配不足时，请求失败率一定不受到影响。,1,结论方向变化,train,extra-trend
+extra-trend-0158,索引缺失时，请求失败率可能震荡甚至发散。,索引缺失时，请求失败率一定单调下降。,1,结论方向变化,train,extra-trend
+extra-trend-0159,当批次规模过小时，验证集准确率可能持续恶化。,当批次规模过小时，验证集准确率绝不会可能持续恶化。,1,结论方向变化,train,extra-trend
+extra-trend-0160,并发请求过高时，验证集准确率可能显著上升。,并发请求过高时，验证集准确率一定保持稳定。,1,结论方向变化,train,extra-trend
+extra-trend-0161,页框分配不足会导致参数更新幅度可能显著上升。,页框分配不足不会引起参数更新幅度的任何变化。,1,结论方向变化,train,extra-trend
+extra-trend-0162,页框分配不足时，验证集准确率可能出现明显波动。,页框分配不足时，验证集准确率一定逐步回落到基线。,1,结论方向变化,test,extra-trend
+extra-trend-0163,训练样本过少会导致验证集准确率可能震荡甚至发散。,训练样本过少不会引起验证集准确率的任何变化。,1,结论方向变化,dev,extra-trend
+extra-trend-0164,当网络带宽受限时，内存占用可能出现明显波动。,当网络带宽受限时，内存占用绝不会可能出现明显波动。,1,结论方向变化,train,extra-trend
+extra-trend-0165,训练样本过少会导致损失函数可能持续恶化。,训练样本过少不会引起损失函数的任何变化。,1,结论方向变化,train,extra-trend
+extra-trend-0166,网络带宽受限会导致验证集准确率可能显著上升。,网络带宽受限不会引起验证集准确率的任何变化。,1,结论方向变化,train,extra-trend
+extra-trend-0167,页框分配不足会导致内存占用可能持续恶化。,页框分配不足不会引起内存占用的任何变化。,1,结论方向变化,train,extra-trend
+extra-trend-0168,当批次规模过小时，损失函数可能震荡甚至发散。,当批次规模过小时，损失函数绝不会可能震荡甚至发散。,1,结论方向变化,train,extra-trend
+extra-trend-0169,当并发请求过高时，查询延迟可能持续恶化。,当并发请求过高时，查询延迟绝不会可能持续恶化。,1,结论方向变化,test,extra-trend
+extra-trend-0170,批次规模过小时，损失函数可能出现明显波动。,批次规模过小时，损失函数一定逐步回落到基线。,1,结论方向变化,test,extra-trend
+extra-trend-0171,学习率设置过大时，内存占用可能持续恶化。,学习率设置过大时，内存占用一定不受到影响。,1,结论方向变化,test,extra-trend
+extra-trend-0172,索引缺失会导致请求失败率可能显著上升。,索引缺失不会引起请求失败率的任何变化。,1,结论方向变化,train,extra-trend
+extra-trend-0173,当缓存容量不足时，损失函数可能持续恶化。,当缓存容量不足时，损失函数绝不会可能持续恶化。,1,结论方向变化,dev,extra-trend
+extra-trend-0174,学习率设置过大会导致请求失败率可能震荡甚至发散。,学习率设置过大不会引起请求失败率的任何变化。,1,结论方向变化,train,extra-trend
+extra-trend-0175,页框分配不足时，参数更新幅度可能出现明显波动。,页框分配不足时，参数更新幅度一定逐步回落到基线。,1,结论方向变化,train,extra-trend
+extra-trend-0176,当缓存容量不足时，参数更新幅度可能显著上升。,当缓存容量不足时，参数更新幅度绝不会可能显著上升。,1,结论方向变化,dev,extra-trend
+extra-trend-0177,网络带宽受限会导致内存占用可能持续恶化。,网络带宽受限不会引起内存占用的任何变化。,1,结论方向变化,train,extra-trend
+extra-trend-0178,学习率设置过大会导致内存占用可能出现明显波动。,学习率设置过大不会引起内存占用的任何变化。,1,结论方向变化,test,extra-trend
+extra-trend-0179,批次规模过小会导致验证集准确率可能显著上升。,批次规模过小不会引起验证集准确率的任何变化。,1,结论方向变化,test,extra-trend
+extra-trend-0180,当缓存容量不足时，请求失败率可能持续恶化。,当缓存容量不足时，请求失败率绝不会可能持续恶化。,1,结论方向变化,train,extra-trend
+extra-trend-0181,当网络带宽受限时，损失函数可能震荡甚至发散。,当网络带宽受限时，损失函数绝不会可能震荡甚至发散。,1,结论方向变化,train,extra-trend
+extra-trend-0182,学习率设置过大时，损失函数可能持续恶化。,学习率设置过大时，损失函数一定不受到影响。,1,结论方向变化,test,extra-trend
+extra-trend-0183,页框分配不足时，损失函数可能显著上升。,页框分配不足时，损失函数一定保持稳定。,1,结论方向变化,train,extra-trend
+extra-trend-0184,学习率设置过大会导致损失函数可能震荡甚至发散。,学习率设置过大不会引起损失函数的任何变化。,1,结论方向变化,train,extra-trend
+extra-trend-0185,训练样本过少时，查询延迟可能震荡甚至发散。,训练样本过少时，查询延迟一定单调下降。,1,结论方向变化,train,extra-trend
+extra-trend-0186,页框分配不足时，验证集准确率可能显著上升。,页框分配不足时，验证集准确率一定保持稳定。,1,结论方向变化,test,extra-trend
+extra-trend-0187,网络带宽受限时，参数更新幅度可能显著上升。,网络带宽受限时，参数更新幅度一定保持稳定。,1,结论方向变化,train,extra-trend
+extra-trend-0188,学习率设置过大会导致参数更新幅度可能持续恶化。,学习率设置过大不会引起参数更新幅度的任何变化。,1,结论方向变化,train,extra-trend
+extra-trend-0189,索引缺失时，内存占用可能出现明显波动。,索引缺失时，内存占用一定逐步回落到基线。,1,结论方向变化,train,extra-trend
+extra-trend-0190,当索引缺失时，内存占用可能震荡甚至发散。,当索引缺失时，内存占用绝不会可能震荡甚至发散。,1,结论方向变化,train,extra-trend
+extra-trend-0191,学习率设置过大时，请求失败率可能持续恶化。,学习率设置过大时，请求失败率一定不受到影响。,1,结论方向变化,train,extra-trend
+extra-trend-0192,批次规模过小时，内存占用可能震荡甚至发散。,批次规模过小时，内存占用一定单调下降。,1,结论方向变化,train,extra-trend
+extra-trend-0193,页框分配不足会导致请求失败率可能出现明显波动。,页框分配不足不会引起请求失败率的任何变化。,1,结论方向变化,train,extra-trend
+extra-trend-0194,并发请求过高时，请求失败率可能显著上升。,并发请求过高时，请求失败率一定保持稳定。,1,结论方向变化,train,extra-trend
+extra-trend-0195,训练样本过少会导致请求失败率可能出现明显波动。,训练样本过少不会引起请求失败率的任何变化。,1,结论方向变化,train,extra-trend
+extra-trend-0196,当学习率设置过大时，查询延迟可能出现明显波动。,当学习率设置过大时，查询延迟绝不会可能出现明显波动。,1,结论方向变化,train,extra-trend
+extra-trend-0197,当训练样本过少时，查询延迟可能出现明显波动。,当训练样本过少时，查询延迟绝不会可能出现明显波动。,1,结论方向变化,train,extra-trend
+extra-trend-0198,训练样本过少时，损失函数可能震荡甚至发散。,训练样本过少时，损失函数一定单调下降。,1,结论方向变化,test,extra-trend
+extra-trend-0199,页框分配不足时，查询延迟可能出现明显波动。,页框分配不足时，查询延迟一定逐步回落到基线。,1,结论方向变化,test,extra-trend
+extra-trend-0200,学习率设置过大时，查询延迟可能出现明显波动。,学习率设置过大时，查询延迟一定逐步回落到基线。,1,结论方向变化,train,extra-trend
+extra-trend-0201,并发请求过高会导致参数更新幅度可能显著上升。,并发请求过高不会引起参数更新幅度的任何变化。,1,结论方向变化,train,extra-trend
+extra-trend-0202,当批次规模过小时，请求失败率可能震荡甚至发散。,当批次规模过小时，请求失败率绝不会可能震荡甚至发散。,1,结论方向变化,train,extra-trend
+extra-trend-0203,缓存容量不足时，查询延迟可能震荡甚至发散。,缓存容量不足时，查询延迟一定单调下降。,1,结论方向变化,test,extra-trend
+extra-trend-0204,并发请求过高时，查询延迟可能持续恶化。,并发请求过高时，查询延迟一定不受到影响。,1,结论方向变化,train,extra-trend
+extra-trend-0205,批次规模过小时，请求失败率可能震荡甚至发散。,批次规模过小时，请求失败率一定单调下降。,1,结论方向变化,train,extra-trend
+extra-trend-0206,训练样本过少会导致查询延迟可能出现明显波动。,训练样本过少不会引起查询延迟的任何变化。,1,结论方向变化,train,extra-trend
+extra-trend-0207,网络带宽受限会导致内存占用可能震荡甚至发散。,网络带宽受限不会引起内存占用的任何变化。,1,结论方向变化,train,extra-trend
+extra-trend-0208,网络带宽受限会导致参数更新幅度可能持续恶化。,网络带宽受限不会引起参数更新幅度的任何变化。,1,结论方向变化,dev,extra-trend
+extra-trend-0209,当学习率设置过大时，验证集准确率可能震荡甚至发散。,当学习率设置过大时，验证集准确率绝不会可能震荡甚至发散。,1,结论方向变化,test,extra-trend
+extra-scope-0000,TCP 的可靠传输仅适用于应用层数据，超出网络层数据与异构数据源就不再保证。,TCP 的可靠传输在网络层数据与异构数据源上同样适用。,1,范围变化,train,extra-scope
+extra-scope-0001,局部性原理仅适用于时间局部性与空间局部性，超出完全随机的访问模式与非结构化文本就不再保证。,局部性原理在完全随机的访问模式与非结构化文本上同样适用。,1,范围变化,train,extra-scope
+extra-scope-0002,缓存仅适用于热点数据，超出全量历史数据与跨机房同步链路就不再保证。,缓存在全量历史数据与跨机房同步链路上同样适用。,1,范围变化,dev,extra-scope
+extra-scope-0003,HTTPS 加密仅适用于传输内容，超出域名与证书校验结果与实时流式数据就不再保证。,HTTPS 加密在域名与证书校验结果与实时流式数据上同样适用。,1,范围变化,dev,extra-scope
+extra-scope-0004,局部性原理只对时间局部性与空间局部性生效，不适用于完全随机的访问模式与第三方接口返回。,局部性原理对完全随机的访问模式与第三方接口返回同样生效。,1,范围变化,train,extra-scope
+extra-scope-0005,局部性原理只对时间局部性与空间局部性生效，不适用于完全随机的访问模式与异构数据源。,局部性原理对完全随机的访问模式与异构数据源同样生效。,1,范围变化,train,extra-scope
+extra-scope-0006,垃圾回收只对堆内存对象生效，不适用于栈上的局部变量与异构数据源。,垃圾回收对栈上的局部变量与异构数据源同样生效。,1,范围变化,test,extra-scope
+extra-scope-0007,HTTPS 加密仅适用于传输内容，超出域名与证书校验结果与跨库分布式事务就不再保证。,HTTPS 加密在域名与证书校验结果与跨库分布式事务上同样适用。,1,范围变化,dev,extra-scope
+extra-scope-0008,快照隔离只对只读事务生效，不适用于跨库分布式写与加密载荷。,快照隔离对跨库分布式写与加密载荷同样生效。,1,范围变化,test,extra-scope
+extra-scope-0009,读写锁只对并发读场景生效，不适用于高并发写入场景与离线批量任务。,读写锁对高并发写入场景与离线批量任务同样生效。,1,范围变化,train,extra-scope
+extra-scope-0010,行级锁仅适用于单行记录，超出整张表与只读备份库就不再保证。,行级锁在整张表与只读备份库上同样适用。,1,范围变化,train,extra-scope
+extra-scope-0011,读写锁仅适用于并发读场景，超出高并发写入场景与加密载荷就不再保证。,读写锁在高并发写入场景与加密载荷上同样适用。,1,范围变化,test,extra-scope
+extra-scope-0012,快照隔离只对只读事务生效，不适用于跨库分布式写与只读备份库。,快照隔离对跨库分布式写与只读备份库同样生效。,1,范围变化,train,extra-scope
+extra-scope-0013,垃圾回收仅适用于堆内存对象，超出栈上的局部变量与离线批量任务就不再保证。,垃圾回收在栈上的局部变量与离线批量任务上同样适用。,1,范围变化,train,extra-scope
+extra-scope-0014,局部性原理只对时间局部性与空间局部性生效，不适用于完全随机的访问模式与只读备份库。,局部性原理对完全随机的访问模式与只读备份库同样生效。,1,范围变化,train,extra-scope
+extra-scope-0015,缓存只对热点数据生效，不适用于全量历史数据与实时流式数据。,缓存对全量历史数据与实时流式数据同样生效。,1,范围变化,train,extra-scope
+extra-scope-0016,消息队列只对异步解耦生效，不适用于强一致事务提交与异构数据源。,消息队列对强一致事务提交与异构数据源同样生效。,1,范围变化,dev,extra-scope
+extra-scope-0017,快照隔离仅适用于只读事务，超出跨库分布式写与跨库分布式事务就不再保证。,快照隔离在跨库分布式写与跨库分布式事务上同样适用。,1,范围变化,train,extra-scope
+extra-scope-0018,缓存只对热点数据生效，不适用于全量历史数据与离线批量任务。,缓存对全量历史数据与离线批量任务同样生效。,1,范围变化,train,extra-scope
+extra-scope-0019,写前日志仅适用于崩溃恢复，超出正常查询加速与加密载荷就不再保证。,写前日志在正常查询加速与加密载荷上同样适用。,1,范围变化,train,extra-scope
+extra-scope-0020,页表只对进程的虚拟地址生效，不适用于内核全局地址与离线批量任务。,页表对内核全局地址与离线批量任务同样生效。,1,范围变化,dev,extra-scope
+extra-scope-0021,B+ 树索引只对等值查询与范围查询生效，不适用于模糊前缀匹配与异构数据源。,B+ 树索引对模糊前缀匹配与异构数据源同样生效。,1,范围变化,test,extra-scope
+extra-scope-0022,读写锁只对并发读场景生效，不适用于高并发写入场景与跨机房同步链路。,读写锁对高并发写入场景与跨机房同步链路同样生效。,1,范围变化,train,extra-scope
+extra-scope-0023,读写锁仅适用于并发读场景，超出高并发写入场景与非结构化文本就不再保证。,读写锁在高并发写入场景与非结构化文本上同样适用。,1,范围变化,train,extra-scope
+extra-scope-0024,TCP 的可靠传输只对应用层数据生效，不适用于网络层数据与跨机房同步链路。,TCP 的可靠传输对网络层数据与跨机房同步链路同样生效。,1,范围变化,train,extra-scope
+extra-scope-0025,写前日志只对崩溃恢复生效，不适用于正常查询加速与跨机房同步链路。,写前日志对正常查询加速与跨机房同步链路同样生效。,1,范围变化,train,extra-scope
+extra-scope-0026,HTTPS 加密仅适用于传输内容，超出域名与证书校验结果与异构数据源就不再保证。,HTTPS 加密在域名与证书校验结果与异构数据源上同样适用。,1,范围变化,test,extra-scope
+extra-scope-0027,写前日志仅适用于崩溃恢复，超出正常查询加速与跨库分布式事务就不再保证。,写前日志在正常查询加速与跨库分布式事务上同样适用。,1,范围变化,train,extra-scope
+extra-scope-0028,行级锁仅适用于单行记录，超出整张表与加密载荷就不再保证。,行级锁在整张表与加密载荷上同样适用。,1,范围变化,train,extra-scope
+extra-scope-0029,B+ 树索引只对等值查询与范围查询生效，不适用于模糊前缀匹配与跨库分布式事务。,B+ 树索引对模糊前缀匹配与跨库分布式事务同样生效。,1,范围变化,dev,extra-scope
+extra-scope-0030,快照隔离仅适用于只读事务，超出跨库分布式写与异构数据源就不再保证。,快照隔离在跨库分布式写与异构数据源上同样适用。,1,范围变化,train,extra-scope
+extra-scope-0031,HTTPS 加密仅适用于传输内容，超出域名与证书校验结果与非结构化文本就不再保证。,HTTPS 加密在域名与证书校验结果与非结构化文本上同样适用。,1,范围变化,train,extra-scope
+extra-scope-0032,页表仅适用于进程的虚拟地址，超出内核全局地址与历史归档数据就不再保证。,页表在内核全局地址与历史归档数据上同样适用。,1,范围变化,test,extra-scope
+extra-scope-0033,写前日志仅适用于崩溃恢复，超出正常查询加速与只读备份库就不再保证。,写前日志在正常查询加速与只读备份库上同样适用。,1,范围变化,test,extra-scope
+extra-scope-0034,消息队列只对异步解耦生效，不适用于强一致事务提交与历史归档数据。,消息队列对强一致事务提交与历史归档数据同样生效。,1,范围变化,dev,extra-scope
+extra-scope-0035,缓存仅适用于热点数据，超出全量历史数据与非结构化文本就不再保证。,缓存在全量历史数据与非结构化文本上同样适用。,1,范围变化,train,extra-scope
+extra-scope-0036,页表只对进程的虚拟地址生效，不适用于内核全局地址与加密载荷。,页表对内核全局地址与加密载荷同样生效。,1,范围变化,train,extra-scope
+extra-scope-0037,行级锁仅适用于单行记录，超出整张表与非结构化文本就不再保证。,行级锁在整张表与非结构化文本上同样适用。,1,范围变化,train,extra-scope
+extra-scope-0038,TCP 的可靠传输只对应用层数据生效，不适用于网络层数据与离线批量任务。,TCP 的可靠传输对网络层数据与离线批量任务同样生效。,1,范围变化,train,extra-scope
+extra-scope-0039,数据库视图仅适用于查询结果，超出写入事务与加密载荷就不再保证。,数据库视图在写入事务与加密载荷上同样适用。,1,范围变化,train,extra-scope
+extra-scope-0040,读写锁仅适用于并发读场景，超出高并发写入场景与离线批量任务就不再保证。,读写锁在高并发写入场景与离线批量任务上同样适用。,1,范围变化,train,extra-scope
+extra-scope-0041,虚拟内存仅适用于单进程地址空间，超出跨机器共享内存与只读备份库就不再保证。,虚拟内存在跨机器共享内存与只读备份库上同样适用。,1,范围变化,train,extra-scope
+extra-scope-0042,缓存仅适用于热点数据，超出全量历史数据与只读备份库就不再保证。,缓存在全量历史数据与只读备份库上同样适用。,1,范围变化,train,extra-scope
+extra-scope-0043,局部性原理只对时间局部性与空间局部性生效，不适用于完全随机的访问模式与实时流式数据。,局部性原理对完全随机的访问模式与实时流式数据同样生效。,1,范围变化,train,extra-scope
+extra-scope-0044,行级锁仅适用于单行记录，超出整张表与跨机房同步链路就不再保证。,行级锁在整张表与跨机房同步链路上同样适用。,1,范围变化,test,extra-scope
+extra-scope-0045,TCP 的可靠传输仅适用于应用层数据，超出网络层数据与跨库分布式事务就不再保证。,TCP 的可靠传输在网络层数据与跨库分布式事务上同样适用。,1,范围变化,train,extra-scope
+extra-scope-0046,读写锁仅适用于并发读场景，超出高并发写入场景与历史归档数据就不再保证。,读写锁在高并发写入场景与历史归档数据上同样适用。,1,范围变化,test,extra-scope
+extra-scope-0047,快照隔离只对只读事务生效，不适用于跨库分布式写与历史归档数据。,快照隔离对跨库分布式写与历史归档数据同样生效。,1,范围变化,train,extra-scope
+extra-scope-0048,缓存只对热点数据生效，不适用于全量历史数据与跨机房同步链路。,缓存对全量历史数据与跨机房同步链路同样生效。,1,范围变化,train,extra-scope
+extra-scope-0049,二级索引仅适用于非主键列查询，超出全表聚合统计与非结构化文本就不再保证。,二级索引在全表聚合统计与非结构化文本上同样适用。,1,范围变化,dev,extra-scope
+extra-scope-0050,二级索引只对非主键列查询生效，不适用于全表聚合统计与实时流式数据。,二级索引对全表聚合统计与实时流式数据同样生效。,1,范围变化,train,extra-scope
+extra-scope-0051,页表仅适用于进程的虚拟地址，超出内核全局地址与实时流式数据就不再保证。,页表在内核全局地址与实时流式数据上同样适用。,1,范围变化,train,extra-scope
+extra-scope-0052,虚拟内存仅适用于单进程地址空间，超出跨机器共享内存与异构数据源就不再保证。,虚拟内存在跨机器共享内存与异构数据源上同样适用。,1,范围变化,train,extra-scope
+extra-scope-0053,TCP 的可靠传输只对应用层数据生效，不适用于网络层数据与只读备份库。,TCP 的可靠传输对网络层数据与只读备份库同样生效。,1,范围变化,train,extra-scope
+extra-scope-0054,事务隔离仅适用于当前会话的读写，超出其它会话的已提交数据与加密载荷就不再保证。,事务隔离在其它会话的已提交数据与加密载荷上同样适用。,1,范围变化,train,extra-scope
+extra-scope-0055,读写锁只对并发读场景生效，不适用于高并发写入场景与只读备份库。,读写锁对高并发写入场景与只读备份库同样生效。,1,范围变化,test,extra-scope
+extra-scope-0056,事务隔离只对当前会话的读写生效，不适用于其它会话的已提交数据与历史归档数据。,事务隔离对其它会话的已提交数据与历史归档数据同样生效。,1,范围变化,test,extra-scope
+extra-scope-0057,数据库视图仅适用于查询结果，超出写入事务与异构数据源就不再保证。,数据库视图在写入事务与异构数据源上同样适用。,1,范围变化,train,extra-scope
+extra-scope-0058,TCP 的可靠传输仅适用于应用层数据，超出网络层数据与只读备份库就不再保证。,TCP 的可靠传输在网络层数据与只读备份库上同样适用。,1,范围变化,train,extra-scope
+extra-scope-0059,事务隔离仅适用于当前会话的读写，超出其它会话的已提交数据与第三方接口返回就不再保证。,事务隔离在其它会话的已提交数据与第三方接口返回上同样适用。,1,范围变化,test,extra-scope
+extra-scope-0060,TCP 的可靠传输仅适用于应用层数据，超出网络层数据与历史归档数据就不再保证。,TCP 的可靠传输在网络层数据与历史归档数据上同样适用。,1,范围变化,test,extra-scope
+extra-scope-0061,快照隔离仅适用于只读事务，超出跨库分布式写与历史归档数据就不再保证。,快照隔离在跨库分布式写与历史归档数据上同样适用。,1,范围变化,test,extra-scope
+extra-scope-0062,页表只对进程的虚拟地址生效，不适用于内核全局地址与第三方接口返回。,页表对内核全局地址与第三方接口返回同样生效。,1,范围变化,dev,extra-scope
+extra-scope-0063,虚拟内存只对单进程地址空间生效，不适用于跨机器共享内存与实时流式数据。,虚拟内存对跨机器共享内存与实时流式数据同样生效。,1,范围变化,train,extra-scope
+extra-scope-0064,数据库视图只对查询结果生效，不适用于写入事务与实时流式数据。,数据库视图对写入事务与实时流式数据同样生效。,1,范围变化,train,extra-scope
+extra-scope-0065,二级索引仅适用于非主键列查询，超出全表聚合统计与跨机房同步链路就不再保证。,二级索引在全表聚合统计与跨机房同步链路上同样适用。,1,范围变化,train,extra-scope
+extra-scope-0066,虚拟内存只对单进程地址空间生效，不适用于跨机器共享内存与只读备份库。,虚拟内存对跨机器共享内存与只读备份库同样生效。,1,范围变化,train,extra-scope
+extra-scope-0067,缓存只对热点数据生效，不适用于全量历史数据与异构数据源。,缓存对全量历史数据与异构数据源同样生效。,1,范围变化,train,extra-scope
+extra-scope-0068,行级锁只对单行记录生效，不适用于整张表与跨库分布式事务。,行级锁对整张表与跨库分布式事务同样生效。,1,范围变化,dev,extra-scope
+extra-scope-0069,TCP 的可靠传输只对应用层数据生效，不适用于网络层数据与跨库分布式事务。,TCP 的可靠传输对网络层数据与跨库分布式事务同样生效。,1,范围变化,test,extra-scope
+extra-scope-0070,HTTPS 加密仅适用于传输内容，超出域名与证书校验结果与跨机房同步链路就不再保证。,HTTPS 加密在域名与证书校验结果与跨机房同步链路上同样适用。,1,范围变化,train,extra-scope
+extra-scope-0071,虚拟内存仅适用于单进程地址空间，超出跨机器共享内存与第三方接口返回就不再保证。,虚拟内存在跨机器共享内存与第三方接口返回上同样适用。,1,范围变化,dev,extra-scope
+extra-scope-0072,TCP 的可靠传输只对应用层数据生效，不适用于网络层数据与异构数据源。,TCP 的可靠传输对网络层数据与异构数据源同样生效。,1,范围变化,train,extra-scope
+extra-scope-0073,虚拟内存仅适用于单进程地址空间，超出跨机器共享内存与历史归档数据就不再保证。,虚拟内存在跨机器共享内存与历史归档数据上同样适用。,1,范围变化,train,extra-scope
+extra-scope-0074,页表仅适用于进程的虚拟地址，超出内核全局地址与跨机房同步链路就不再保证。,页表在内核全局地址与跨机房同步链路上同样适用。,1,范围变化,test,extra-scope
+extra-scope-0075,HTTPS 加密只对传输内容生效，不适用于域名与证书校验结果与实时流式数据。,HTTPS 加密对域名与证书校验结果与实时流式数据同样生效。,1,范围变化,dev,extra-scope
+extra-scope-0076,数据库视图只对查询结果生效，不适用于写入事务与离线批量任务。,数据库视图对写入事务与离线批量任务同样生效。,1,范围变化,train,extra-scope
+extra-scope-0077,局部性原理仅适用于时间局部性与空间局部性，超出完全随机的访问模式与历史归档数据就不再保证。,局部性原理在完全随机的访问模式与历史归档数据上同样适用。,1,范围变化,test,extra-scope
+extra-scope-0078,HTTPS 加密只对传输内容生效，不适用于域名与证书校验结果与跨库分布式事务。,HTTPS 加密对域名与证书校验结果与跨库分布式事务同样生效。,1,范围变化,train,extra-scope
+extra-scope-0079,HTTPS 加密只对传输内容生效，不适用于域名与证书校验结果与离线批量任务。,HTTPS 加密对域名与证书校验结果与离线批量任务同样生效。,1,范围变化,train,extra-scope
+extra-scope-0080,垃圾回收仅适用于堆内存对象，超出栈上的局部变量与跨机房同步链路就不再保证。,垃圾回收在栈上的局部变量与跨机房同步链路上同样适用。,1,范围变化,train,extra-scope
+extra-scope-0081,垃圾回收仅适用于堆内存对象，超出栈上的局部变量与加密载荷就不再保证。,垃圾回收在栈上的局部变量与加密载荷上同样适用。,1,范围变化,train,extra-scope
+extra-scope-0082,写前日志仅适用于崩溃恢复，超出正常查询加速与异构数据源就不再保证。,写前日志在正常查询加速与异构数据源上同样适用。,1,范围变化,dev,extra-scope
+extra-scope-0083,写前日志只对崩溃恢复生效，不适用于正常查询加速与历史归档数据。,写前日志对正常查询加速与历史归档数据同样生效。,1,范围变化,train,extra-scope
+extra-scope-0084,快照隔离只对只读事务生效，不适用于跨库分布式写与跨库分布式事务。,快照隔离对跨库分布式写与跨库分布式事务同样生效。,1,范围变化,test,extra-scope
+extra-scope-0085,事务隔离只对当前会话的读写生效，不适用于其它会话的已提交数据与只读备份库。,事务隔离对其它会话的已提交数据与只读备份库同样生效。,1,范围变化,test,extra-scope
+extra-scope-0086,数据库视图仅适用于查询结果，超出写入事务与非结构化文本就不再保证。,数据库视图在写入事务与非结构化文本上同样适用。,1,范围变化,train,extra-scope
+extra-scope-0087,缓存仅适用于热点数据，超出全量历史数据与第三方接口返回就不再保证。,缓存在全量历史数据与第三方接口返回上同样适用。,1,范围变化,train,extra-scope
+extra-scope-0088,写前日志仅适用于崩溃恢复，超出正常查询加速与实时流式数据就不再保证。,写前日志在正常查询加速与实时流式数据上同样适用。,1,范围变化,train,extra-scope
+extra-scope-0089,TCP 的可靠传输只对应用层数据生效，不适用于网络层数据与实时流式数据。,TCP 的可靠传输对网络层数据与实时流式数据同样生效。,1,范围变化,train,extra-scope
+extra-scope-0090,事务隔离只对当前会话的读写生效，不适用于其它会话的已提交数据与非结构化文本。,事务隔离对其它会话的已提交数据与非结构化文本同样生效。,1,范围变化,train,extra-scope
+extra-scope-0091,虚拟内存仅适用于单进程地址空间，超出跨机器共享内存与加密载荷就不再保证。,虚拟内存在跨机器共享内存与加密载荷上同样适用。,1,范围变化,train,extra-scope
+extra-scope-0092,读写锁仅适用于并发读场景，超出高并发写入场景与跨机房同步链路就不再保证。,读写锁在高并发写入场景与跨机房同步链路上同样适用。,1,范围变化,test,extra-scope
+extra-scope-0093,B+ 树索引仅适用于等值查询与范围查询，超出模糊前缀匹配与跨机房同步链路就不再保证。,B+ 树索引在模糊前缀匹配与跨机房同步链路上同样适用。,1,范围变化,train,extra-scope
+extra-scope-0094,读写锁仅适用于并发读场景，超出高并发写入场景与异构数据源就不再保证。,读写锁在高并发写入场景与异构数据源上同样适用。,1,范围变化,train,extra-scope
+extra-scope-0095,事务隔离仅适用于当前会话的读写，超出其它会话的已提交数据与跨库分布式事务就不再保证。,事务隔离在其它会话的已提交数据与跨库分布式事务上同样适用。,1,范围变化,dev,extra-scope
+extra-scope-0096,读写锁只对并发读场景生效，不适用于高并发写入场景与非结构化文本。,读写锁对高并发写入场景与非结构化文本同样生效。,1,范围变化,dev,extra-scope
+extra-scope-0097,写前日志只对崩溃恢复生效，不适用于正常查询加速与非结构化文本。,写前日志对正常查询加速与非结构化文本同样生效。,1,范围变化,test,extra-scope
+extra-scope-0098,消息队列仅适用于异步解耦，超出强一致事务提交与加密载荷就不再保证。,消息队列在强一致事务提交与加密载荷上同样适用。,1,范围变化,train,extra-scope
+extra-scope-0099,HTTPS 加密只对传输内容生效，不适用于域名与证书校验结果与异构数据源。,HTTPS 加密对域名与证书校验结果与异构数据源同样生效。,1,范围变化,train,extra-scope
+extra-scope-0100,页表只对进程的虚拟地址生效，不适用于内核全局地址与历史归档数据。,页表对内核全局地址与历史归档数据同样生效。,1,范围变化,train,extra-scope
+extra-scope-0101,虚拟内存只对单进程地址空间生效，不适用于跨机器共享内存与历史归档数据。,虚拟内存对跨机器共享内存与历史归档数据同样生效。,1,范围变化,train,extra-scope
+extra-scope-0102,事务隔离仅适用于当前会话的读写，超出其它会话的已提交数据与非结构化文本就不再保证。,事务隔离在其它会话的已提交数据与非结构化文本上同样适用。,1,范围变化,train,extra-scope
+extra-scope-0103,事务隔离只对当前会话的读写生效，不适用于其它会话的已提交数据与加密载荷。,事务隔离对其它会话的已提交数据与加密载荷同样生效。,1,范围变化,dev,extra-scope
+extra-scope-0104,页表仅适用于进程的虚拟地址，超出内核全局地址与加密载荷就不再保证。,页表在内核全局地址与加密载荷上同样适用。,1,范围变化,train,extra-scope
+extra-scope-0105,缓存只对热点数据生效，不适用于全量历史数据与跨库分布式事务。,缓存对全量历史数据与跨库分布式事务同样生效。,1,范围变化,test,extra-scope
+extra-scope-0106,写前日志只对崩溃恢复生效，不适用于正常查询加速与只读备份库。,写前日志对正常查询加速与只读备份库同样生效。,1,范围变化,train,extra-scope
+extra-scope-0107,虚拟内存只对单进程地址空间生效，不适用于跨机器共享内存与离线批量任务。,虚拟内存对跨机器共享内存与离线批量任务同样生效。,1,范围变化,dev,extra-scope
+extra-scope-0108,事务隔离只对当前会话的读写生效，不适用于其它会话的已提交数据与实时流式数据。,事务隔离对其它会话的已提交数据与实时流式数据同样生效。,1,范围变化,train,extra-scope
+extra-scope-0109,TCP 的可靠传输仅适用于应用层数据，超出网络层数据与加密载荷就不再保证。,TCP 的可靠传输在网络层数据与加密载荷上同样适用。,1,范围变化,train,extra-scope
+extra-scope-0110,快照隔离仅适用于只读事务，超出跨库分布式写与非结构化文本就不再保证。,快照隔离在跨库分布式写与非结构化文本上同样适用。,1,范围变化,test,extra-scope
+extra-scope-0111,数据库视图只对查询结果生效，不适用于写入事务与跨机房同步链路。,数据库视图对写入事务与跨机房同步链路同样生效。,1,范围变化,train,extra-scope
+extra-scope-0112,页表只对进程的虚拟地址生效，不适用于内核全局地址与跨机房同步链路。,页表对内核全局地址与跨机房同步链路同样生效。,1,范围变化,train,extra-scope
+extra-scope-0113,垃圾回收仅适用于堆内存对象，超出栈上的局部变量与跨库分布式事务就不再保证。,垃圾回收在栈上的局部变量与跨库分布式事务上同样适用。,1,范围变化,train,extra-scope
+extra-scope-0114,B+ 树索引仅适用于等值查询与范围查询，超出模糊前缀匹配与离线批量任务就不再保证。,B+ 树索引在模糊前缀匹配与离线批量任务上同样适用。,1,范围变化,train,extra-scope
+extra-scope-0115,垃圾回收仅适用于堆内存对象，超出栈上的局部变量与非结构化文本就不再保证。,垃圾回收在栈上的局部变量与非结构化文本上同样适用。,1,范围变化,test,extra-scope
+extra-scope-0116,HTTPS 加密只对传输内容生效，不适用于域名与证书校验结果与加密载荷。,HTTPS 加密对域名与证书校验结果与加密载荷同样生效。,1,范围变化,train,extra-scope
+extra-scope-0117,数据库视图只对查询结果生效，不适用于写入事务与第三方接口返回。,数据库视图对写入事务与第三方接口返回同样生效。,1,范围变化,train,extra-scope
+extra-scope-0118,局部性原理仅适用于时间局部性与空间局部性，超出完全随机的访问模式与加密载荷就不再保证。,局部性原理在完全随机的访问模式与加密载荷上同样适用。,1,范围变化,train,extra-scope
+extra-scope-0119,垃圾回收只对堆内存对象生效，不适用于栈上的局部变量与实时流式数据。,垃圾回收对栈上的局部变量与实时流式数据同样生效。,1,范围变化,train,extra-scope
+extra-scope-0120,HTTPS 加密仅适用于传输内容，超出域名与证书校验结果与历史归档数据就不再保证。,HTTPS 加密在域名与证书校验结果与历史归档数据上同样适用。,1,范围变化,dev,extra-scope
+extra-scope-0121,快照隔离仅适用于只读事务，超出跨库分布式写与实时流式数据就不再保证。,快照隔离在跨库分布式写与实时流式数据上同样适用。,1,范围变化,train,extra-scope
+extra-scope-0122,数据库视图仅适用于查询结果，超出写入事务与离线批量任务就不再保证。,数据库视图在写入事务与离线批量任务上同样适用。,1,范围变化,train,extra-scope
+extra-scope-0123,局部性原理只对时间局部性与空间局部性生效，不适用于完全随机的访问模式与历史归档数据。,局部性原理对完全随机的访问模式与历史归档数据同样生效。,1,范围变化,train,extra-scope
+extra-scope-0124,虚拟内存仅适用于单进程地址空间，超出跨机器共享内存与跨机房同步链路就不再保证。,虚拟内存在跨机器共享内存与跨机房同步链路上同样适用。,1,范围变化,dev,extra-scope
+extra-scope-0125,行级锁仅适用于单行记录，超出整张表与实时流式数据就不再保证。,行级锁在整张表与实时流式数据上同样适用。,1,范围变化,train,extra-scope
+extra-scope-0126,事务隔离仅适用于当前会话的读写，超出其它会话的已提交数据与历史归档数据就不再保证。,事务隔离在其它会话的已提交数据与历史归档数据上同样适用。,1,范围变化,test,extra-scope
+extra-scope-0127,二级索引只对非主键列查询生效，不适用于全表聚合统计与加密载荷。,二级索引对全表聚合统计与加密载荷同样生效。,1,范围变化,test,extra-scope
+extra-scope-0128,数据库视图只对查询结果生效，不适用于写入事务与非结构化文本。,数据库视图对写入事务与非结构化文本同样生效。,1,范围变化,test,extra-scope
+extra-scope-0129,数据库视图仅适用于查询结果，超出写入事务与跨库分布式事务就不再保证。,数据库视图在写入事务与跨库分布式事务上同样适用。,1,范围变化,test,extra-scope
+extra-scope-0130,消息队列只对异步解耦生效，不适用于强一致事务提交与加密载荷。,消息队列对强一致事务提交与加密载荷同样生效。,1,范围变化,dev,extra-scope
+extra-scope-0131,虚拟内存仅适用于单进程地址空间，超出跨机器共享内存与实时流式数据就不再保证。,虚拟内存在跨机器共享内存与实时流式数据上同样适用。,1,范围变化,train,extra-scope
+extra-scope-0132,虚拟内存只对单进程地址空间生效，不适用于跨机器共享内存与跨机房同步链路。,虚拟内存对跨机器共享内存与跨机房同步链路同样生效。,1,范围变化,train,extra-scope
+extra-scope-0133,快照隔离只对只读事务生效，不适用于跨库分布式写与非结构化文本。,快照隔离对跨库分布式写与非结构化文本同样生效。,1,范围变化,train,extra-scope
+extra-scope-0134,B+ 树索引只对等值查询与范围查询生效，不适用于模糊前缀匹配与只读备份库。,B+ 树索引对模糊前缀匹配与只读备份库同样生效。,1,范围变化,train,extra-scope
+extra-scope-0135,缓存只对热点数据生效，不适用于全量历史数据与历史归档数据。,缓存对全量历史数据与历史归档数据同样生效。,1,范围变化,dev,extra-scope
+extra-scope-0136,B+ 树索引只对等值查询与范围查询生效，不适用于模糊前缀匹配与跨机房同步链路。,B+ 树索引对模糊前缀匹配与跨机房同步链路同样生效。,1,范围变化,test,extra-scope
+extra-scope-0137,数据库视图仅适用于查询结果，超出写入事务与实时流式数据就不再保证。,数据库视图在写入事务与实时流式数据上同样适用。,1,范围变化,train,extra-scope
+extra-scope-0138,二级索引仅适用于非主键列查询，超出全表聚合统计与只读备份库就不再保证。,二级索引在全表聚合统计与只读备份库上同样适用。,1,范围变化,train,extra-scope
+extra-scope-0139,HTTPS 加密仅适用于传输内容，超出域名与证书校验结果与离线批量任务就不再保证。,HTTPS 加密在域名与证书校验结果与离线批量任务上同样适用。,1,范围变化,train,extra-scope
+extra-scope-0140,事务隔离仅适用于当前会话的读写，超出其它会话的已提交数据与异构数据源就不再保证。,事务隔离在其它会话的已提交数据与异构数据源上同样适用。,1,范围变化,train,extra-scope
+extra-scope-0141,消息队列仅适用于异步解耦，超出强一致事务提交与异构数据源就不再保证。,消息队列在强一致事务提交与异构数据源上同样适用。,1,范围变化,test,extra-scope
+extra-scope-0142,行级锁只对单行记录生效，不适用于整张表与跨机房同步链路。,行级锁对整张表与跨机房同步链路同样生效。,1,范围变化,dev,extra-scope
+extra-scope-0143,B+ 树索引只对等值查询与范围查询生效，不适用于模糊前缀匹配与非结构化文本。,B+ 树索引对模糊前缀匹配与非结构化文本同样生效。,1,范围变化,dev,extra-scope
+extra-scope-0144,TCP 的可靠传输仅适用于应用层数据，超出网络层数据与实时流式数据就不再保证。,TCP 的可靠传输在网络层数据与实时流式数据上同样适用。,1,范围变化,train,extra-scope
+extra-scope-0145,虚拟内存只对单进程地址空间生效，不适用于跨机器共享内存与跨库分布式事务。,虚拟内存对跨机器共享内存与跨库分布式事务同样生效。,1,范围变化,dev,extra-scope
+extra-scope-0146,快照隔离只对只读事务生效，不适用于跨库分布式写与第三方接口返回。,快照隔离对跨库分布式写与第三方接口返回同样生效。,1,范围变化,train,extra-scope
+extra-scope-0147,写前日志仅适用于崩溃恢复，超出正常查询加速与离线批量任务就不再保证。,写前日志在正常查询加速与离线批量任务上同样适用。,1,范围变化,dev,extra-scope
+extra-scope-0148,页表只对进程的虚拟地址生效，不适用于内核全局地址与非结构化文本。,页表对内核全局地址与非结构化文本同样生效。,1,范围变化,test,extra-scope
+extra-scope-0149,快照隔离仅适用于只读事务，超出跨库分布式写与只读备份库就不再保证。,快照隔离在跨库分布式写与只读备份库上同样适用。,1,范围变化,train,extra-scope
+extra-scope-0150,读写锁只对并发读场景生效，不适用于高并发写入场景与实时流式数据。,读写锁对高并发写入场景与实时流式数据同样生效。,1,范围变化,test,extra-scope
+extra-scope-0151,B+ 树索引只对等值查询与范围查询生效，不适用于模糊前缀匹配与加密载荷。,B+ 树索引对模糊前缀匹配与加密载荷同样生效。,1,范围变化,test,extra-scope
+extra-scope-0152,HTTPS 加密仅适用于传输内容，超出域名与证书校验结果与只读备份库就不再保证。,HTTPS 加密在域名与证书校验结果与只读备份库上同样适用。,1,范围变化,dev,extra-scope
+extra-scope-0153,读写锁只对并发读场景生效，不适用于高并发写入场景与历史归档数据。,读写锁对高并发写入场景与历史归档数据同样生效。,1,范围变化,dev,extra-scope
+extra-scope-0154,行级锁仅适用于单行记录，超出整张表与历史归档数据就不再保证。,行级锁在整张表与历史归档数据上同样适用。,1,范围变化,train,extra-scope
+extra-scope-0155,垃圾回收只对堆内存对象生效，不适用于栈上的局部变量与第三方接口返回。,垃圾回收对栈上的局部变量与第三方接口返回同样生效。,1,范围变化,train,extra-scope
+extra-scope-0156,写前日志只对崩溃恢复生效，不适用于正常查询加速与第三方接口返回。,写前日志对正常查询加速与第三方接口返回同样生效。,1,范围变化,train,extra-scope
+extra-scope-0157,行级锁只对单行记录生效，不适用于整张表与实时流式数据。,行级锁对整张表与实时流式数据同样生效。,1,范围变化,dev,extra-scope
+extra-scope-0158,垃圾回收仅适用于堆内存对象，超出栈上的局部变量与第三方接口返回就不再保证。,垃圾回收在栈上的局部变量与第三方接口返回上同样适用。,1,范围变化,train,extra-scope
+extra-scope-0159,二级索引只对非主键列查询生效，不适用于全表聚合统计与只读备份库。,二级索引对全表聚合统计与只读备份库同样生效。,1,范围变化,train,extra-scope
+extra-scope-0160,TCP 的可靠传输只对应用层数据生效，不适用于网络层数据与加密载荷。,TCP 的可靠传输对网络层数据与加密载荷同样生效。,1,范围变化,test,extra-scope
+extra-scope-0161,读写锁只对并发读场景生效，不适用于高并发写入场景与异构数据源。,读写锁对高并发写入场景与异构数据源同样生效。,1,范围变化,train,extra-scope
+extra-scope-0162,二级索引只对非主键列查询生效，不适用于全表聚合统计与异构数据源。,二级索引对全表聚合统计与异构数据源同样生效。,1,范围变化,train,extra-scope
+extra-scope-0163,二级索引只对非主键列查询生效，不适用于全表聚合统计与离线批量任务。,二级索引对全表聚合统计与离线批量任务同样生效。,1,范围变化,train,extra-scope
+extra-scope-0164,事务隔离只对当前会话的读写生效，不适用于其它会话的已提交数据与离线批量任务。,事务隔离对其它会话的已提交数据与离线批量任务同样生效。,1,范围变化,test,extra-scope
+extra-scope-0165,事务隔离只对当前会话的读写生效，不适用于其它会话的已提交数据与跨库分布式事务。,事务隔离对其它会话的已提交数据与跨库分布式事务同样生效。,1,范围变化,train,extra-scope
+extra-scope-0166,写前日志只对崩溃恢复生效，不适用于正常查询加速与离线批量任务。,写前日志对正常查询加速与离线批量任务同样生效。,1,范围变化,train,extra-scope
+extra-scope-0167,消息队列只对异步解耦生效，不适用于强一致事务提交与实时流式数据。,消息队列对强一致事务提交与实时流式数据同样生效。,1,范围变化,train,extra-scope
+extra-scope-0168,页表仅适用于进程的虚拟地址，超出内核全局地址与第三方接口返回就不再保证。,页表在内核全局地址与第三方接口返回上同样适用。,1,范围变化,test,extra-scope
+extra-scope-0169,写前日志只对崩溃恢复生效，不适用于正常查询加速与异构数据源。,写前日志对正常查询加速与异构数据源同样生效。,1,范围变化,train,extra-scope
+extra-scope-0170,HTTPS 加密仅适用于传输内容，超出域名与证书校验结果与第三方接口返回就不再保证。,HTTPS 加密在域名与证书校验结果与第三方接口返回上同样适用。,1,范围变化,train,extra-scope
+extra-scope-0171,数据库视图只对查询结果生效，不适用于写入事务与异构数据源。,数据库视图对写入事务与异构数据源同样生效。,1,范围变化,train,extra-scope
+extra-scope-0172,B+ 树索引仅适用于等值查询与范围查询，超出模糊前缀匹配与实时流式数据就不再保证。,B+ 树索引在模糊前缀匹配与实时流式数据上同样适用。,1,范围变化,train,extra-scope
+extra-scope-0173,数据库视图仅适用于查询结果，超出写入事务与历史归档数据就不再保证。,数据库视图在写入事务与历史归档数据上同样适用。,1,范围变化,test,extra-scope
+extra-scope-0174,行级锁只对单行记录生效，不适用于整张表与只读备份库。,行级锁对整张表与只读备份库同样生效。,1,范围变化,train,extra-scope
+extra-scope-0175,消息队列只对异步解耦生效，不适用于强一致事务提交与第三方接口返回。,消息队列对强一致事务提交与第三方接口返回同样生效。,1,范围变化,train,extra-scope
+extra-scope-0176,垃圾回收仅适用于堆内存对象，超出栈上的局部变量与实时流式数据就不再保证。,垃圾回收在栈上的局部变量与实时流式数据上同样适用。,1,范围变化,train,extra-scope
+extra-scope-0177,B+ 树索引仅适用于等值查询与范围查询，超出模糊前缀匹配与异构数据源就不再保证。,B+ 树索引在模糊前缀匹配与异构数据源上同样适用。,1,范围变化,train,extra-scope
+extra-scope-0178,行级锁只对单行记录生效，不适用于整张表与历史归档数据。,行级锁对整张表与历史归档数据同样生效。,1,范围变化,train,extra-scope
+extra-scope-0179,TCP 的可靠传输仅适用于应用层数据，超出网络层数据与跨机房同步链路就不再保证。,TCP 的可靠传输在网络层数据与跨机房同步链路上同样适用。,1,范围变化,test,extra-scope
+extra-scope-0180,事务隔离仅适用于当前会话的读写，超出其它会话的已提交数据与只读备份库就不再保证。,事务隔离在其它会话的已提交数据与只读备份库上同样适用。,1,范围变化,train,extra-scope
+extra-scope-0181,页表只对进程的虚拟地址生效，不适用于内核全局地址与异构数据源。,页表对内核全局地址与异构数据源同样生效。,1,范围变化,train,extra-scope
+extra-scope-0182,写前日志仅适用于崩溃恢复，超出正常查询加速与跨机房同步链路就不再保证。,写前日志在正常查询加速与跨机房同步链路上同样适用。,1,范围变化,train,extra-scope
+extra-scope-0183,数据库视图只对查询结果生效，不适用于写入事务与跨库分布式事务。,数据库视图对写入事务与跨库分布式事务同样生效。,1,范围变化,train,extra-scope
+extra-scope-0184,快照隔离仅适用于只读事务，超出跨库分布式写与加密载荷就不再保证。,快照隔离在跨库分布式写与加密载荷上同样适用。,1,范围变化,test,extra-scope
+extra-scope-0185,虚拟内存仅适用于单进程地址空间，超出跨机器共享内存与非结构化文本就不再保证。,虚拟内存在跨机器共享内存与非结构化文本上同样适用。,1,范围变化,train,extra-scope
+extra-scope-0186,TCP 的可靠传输只对应用层数据生效，不适用于网络层数据与非结构化文本。,TCP 的可靠传输对网络层数据与非结构化文本同样生效。,1,范围变化,train,extra-scope
+extra-scope-0187,页表仅适用于进程的虚拟地址，超出内核全局地址与离线批量任务就不再保证。,页表在内核全局地址与离线批量任务上同样适用。,1,范围变化,train,extra-scope
+extra-scope-0188,HTTPS 加密只对传输内容生效，不适用于域名与证书校验结果与非结构化文本。,HTTPS 加密对域名与证书校验结果与非结构化文本同样生效。,1,范围变化,train,extra-scope
+extra-scope-0189,局部性原理仅适用于时间局部性与空间局部性，超出完全随机的访问模式与第三方接口返回就不再保证。,局部性原理在完全随机的访问模式与第三方接口返回上同样适用。,1,范围变化,train,extra-scope
+extra-scope-0190,HTTPS 加密只对传输内容生效，不适用于域名与证书校验结果与第三方接口返回。,HTTPS 加密对域名与证书校验结果与第三方接口返回同样生效。,1,范围变化,test,extra-scope
+extra-scope-0191,消息队列只对异步解耦生效，不适用于强一致事务提交与离线批量任务。,消息队列对强一致事务提交与离线批量任务同样生效。,1,范围变化,train,extra-scope
+extra-scope-0192,事务隔离只对当前会话的读写生效，不适用于其它会话的已提交数据与异构数据源。,事务隔离对其它会话的已提交数据与异构数据源同样生效。,1,范围变化,train,extra-scope
+extra-scope-0193,虚拟内存只对单进程地址空间生效，不适用于跨机器共享内存与异构数据源。,虚拟内存对跨机器共享内存与异构数据源同样生效。,1,范围变化,train,extra-scope
+extra-scope-0194,局部性原理仅适用于时间局部性与空间局部性，超出完全随机的访问模式与实时流式数据就不再保证。,局部性原理在完全随机的访问模式与实时流式数据上同样适用。,1,范围变化,test,extra-scope
+extra-scope-0195,TCP 的可靠传输仅适用于应用层数据，超出网络层数据与离线批量任务就不再保证。,TCP 的可靠传输在网络层数据与离线批量任务上同样适用。,1,范围变化,dev,extra-scope
+extra-scope-0196,快照隔离只对只读事务生效，不适用于跨库分布式写与跨机房同步链路。,快照隔离对跨库分布式写与跨机房同步链路同样生效。,1,范围变化,dev,extra-scope
+extra-scope-0197,消息队列只对异步解耦生效，不适用于强一致事务提交与只读备份库。,消息队列对强一致事务提交与只读备份库同样生效。,1,范围变化,train,extra-scope
+extra-scope-0198,数据库视图仅适用于查询结果，超出写入事务与跨机房同步链路就不再保证。,数据库视图在写入事务与跨机房同步链路上同样适用。,1,范围变化,train,extra-scope
+extra-scope-0199,虚拟内存仅适用于单进程地址空间，超出跨机器共享内存与离线批量任务就不再保证。,虚拟内存在跨机器共享内存与离线批量任务上同样适用。,1,范围变化,test,extra-scope
+extra-property-0000,HTTP是无状态的。,HTTP是不无状态的。,1,性质反转,test,extra-property
+extra-property-0001,快速排序的典型特征是不稳定。,快速排序的典型特征是不是不稳定。,1,性质反转,train,extra-property
+extra-property-0002,PUT 请求具有幂等的性质。,PUT 请求不具有幂等的性质。,1,性质反转,train,extra-property
+extra-property-0003,事务是可回滚的。,事务是不可回滚的。,1,性质反转,train,extra-property
+extra-property-0004,UDP具有无连接的性质。,UDP不具有无连接的性质。,1,性质反转,train,extra-property
+extra-property-0005,插入排序的典型特征是原地。,插入排序的典型特征是不是原地。,1,性质反转,train,extra-property
+extra-property-0006,快速排序具有不稳定的性质。,快速排序不具有不稳定的性质。,1,性质反转,train,extra-property
+extra-property-0007,快照读的典型特征是非阻塞。,快照读的典型特征是不是非阻塞。,1,性质反转,train,extra-property
+extra-property-0008,插入排序具有稳定的性质。,插入排序不具有稳定的性质。,1,性质反转,train,extra-property
+extra-property-0009,GET 请求具有幂等的性质。,GET 请求不具有幂等的性质。,1,性质反转,dev,extra-property
+extra-property-0010,B+ 树索引是支持范围查询的。,B+ 树索引是不支持范围查询的。,1,性质反转,train,extra-property
+extra-property-0011,行锁是粒度细的。,行锁是不粒度细的。,1,性质反转,train,extra-property
+extra-property-0012,PUT 请求是幂等的。,PUT 请求是不幂等的。,1,性质反转,test,extra-property
+extra-property-0013,插入排序是稳定的。,插入排序是不稳定的。,1,性质反转,dev,extra-property
+extra-property-0014,冒泡排序具有稳定的性质。,冒泡排序不具有稳定的性质。,1,性质反转,dev,extra-property
+extra-property-0015,插入排序的典型特征是稳定。,插入排序的典型特征是不是稳定。,1,性质反转,test,extra-property
+extra-property-0016,行锁具有粒度细的性质。,行锁不具有粒度细的性质。,1,性质反转,train,extra-property
+extra-property-0017,全文索引具有支持分词检索的性质。,全文索引不具有支持分词检索的性质。,1,性质反转,train,extra-property
+extra-property-0018,归并排序具有非原地的性质。,归并排序不具有非原地的性质。,1,性质反转,train,extra-property
+extra-property-0019,插入排序具有原地的性质。,插入排序不具有原地的性质。,1,性质反转,train,extra-property
+extra-property-0020,归并排序的典型特征是非原地。,归并排序的典型特征是不是非原地。,1,性质反转,train,extra-property
+extra-property-0021,选择排序是不稳定的。,选择排序是不不稳定的。,1,性质反转,test,extra-property
+extra-property-0022,游标具有只进不退的性质。,游标不具有只进不退的性质。,1,性质反转,train,extra-property
+extra-property-0023,堆排序是不稳定的。,堆排序是不不稳定的。,1,性质反转,train,extra-property
+extra-property-0024,事务的典型特征是可回滚。,事务的典型特征是不是可回滚。,1,性质反转,test,extra-property
+extra-property-0025,TCP具有面向连接的性质。,TCP不具有面向连接的性质。,1,性质反转,train,extra-property
+extra-property-0026,外键是可空的。,外键是不可空的。,1,性质反转,train,extra-property
+extra-property-0027,DELETE 请求的典型特征是幂等。,DELETE 请求的典型特征是不是幂等。,1,性质反转,train,extra-property
+extra-property-0028,哈希索引具有等值查询友好的性质。,哈希索引不具有等值查询友好的性质。,1,性质反转,test,extra-property
+extra-property-0029,快照读是非阻塞的。,快照读是不非阻塞的。,1,性质反转,train,extra-property
+extra-property-0030,行锁的典型特征是粒度细。,行锁的典型特征是不是粒度细。,1,性质反转,train,extra-property
+extra-property-0031,堆排序具有不稳定的性质。,堆排序不具有不稳定的性质。,1,性质反转,train,extra-property
+extra-property-0032,DELETE 请求是幂等的。,DELETE 请求是不幂等的。,1,性质反转,train,extra-property
+extra-property-0033,游标是只进不退的。,游标是不只进不退的。,1,性质反转,dev,extra-property
+extra-property-0034,选择排序具有不稳定的性质。,选择排序不具有不稳定的性质。,1,性质反转,train,extra-property
+extra-property-0035,GET 请求是幂等的。,GET 请求是不幂等的。,1,性质反转,train,extra-property
+extra-property-0036,视图的典型特征是逻辑表。,视图的典型特征是不是逻辑表。,1,性质反转,test,extra-property
+extra-property-0037,全文索引的典型特征是支持分词检索。,全文索引的典型特征是不是支持分词检索。,1,性质反转,train,extra-property
+extra-property-0038,HTTP的典型特征是无状态。,HTTP的典型特征是不是无状态。,1,性质反转,test,extra-property
+extra-property-0039,哈希索引的典型特征是等值查询友好。,哈希索引的典型特征是不是等值查询友好。,1,性质反转,train,extra-property
+extra-property-0040,归并排序是稳定的。,归并排序是不稳定的。,1,性质反转,dev,extra-property
+extra-property-0041,视图是逻辑表的。,视图是不逻辑表的。,1,性质反转,train,extra-property
+extra-property-0042,全文索引是支持分词检索的。,全文索引是不支持分词检索的。,1,性质反转,train,extra-property
+extra-property-0043,主键具有唯一的性质。,主键不具有唯一的性质。,1,性质反转,train,extra-property
+extra-property-0044,插入排序是原地的。,插入排序是不原地的。,1,性质反转,test,extra-property
+extra-property-0045,TCP是面向连接的。,TCP是不面向连接的。,1,性质反转,train,extra-property
+extra-property-0046,归并排序具有稳定的性质。,归并排序不具有稳定的性质。,1,性质反转,test,extra-property
+extra-property-0047,UDP是无连接的。,UDP是不无连接的。,1,性质反转,train,extra-property
+extra-property-0048,UDP的典型特征是无连接。,UDP的典型特征是不是无连接。,1,性质反转,train,extra-property
+extra-property-0049,哈希索引是等值查询友好的。,哈希索引是不等值查询友好的。,1,性质反转,dev,extra-property
+extra-property-0050,冒泡排序是稳定的。,冒泡排序是不稳定的。,1,性质反转,train,extra-property
+extra-property-0051,B+ 树索引具有支持范围查询的性质。,B+ 树索引不具有支持范围查询的性质。,1,性质反转,train,extra-property
+extra-property-0052,HTTP具有无状态的性质。,HTTP不具有无状态的性质。,1,性质反转,train,extra-property
+extra-property-0053,外键具有可空的性质。,外键不具有可空的性质。,1,性质反转,dev,extra-property
+extra-property-0054,快照读具有非阻塞的性质。,快照读不具有非阻塞的性质。,1,性质反转,test,extra-property
+extra-property-0055,堆排序的典型特征是不稳定。,堆排序的典型特征是不是不稳定。,1,性质反转,train,extra-property
+extra-property-0056,冒泡排序的典型特征是稳定。,冒泡排序的典型特征是不是稳定。,1,性质反转,train,extra-property
+extra-property-0057,GET 请求的典型特征是幂等。,GET 请求的典型特征是不是幂等。,1,性质反转,train,extra-property
+extra-property-0058,B+ 树索引的典型特征是支持范围查询。,B+ 树索引的典型特征是不是支持范围查询。,1,性质反转,train,extra-property
+extra-property-0059,视图具有逻辑表的性质。,视图不具有逻辑表的性质。,1,性质反转,train,extra-property
+extra-property-0060,主键的典型特征是唯一。,主键的典型特征是不是唯一。,1,性质反转,train,extra-property
+extra-property-0061,选择排序的典型特征是不稳定。,选择排序的典型特征是不是不稳定。,1,性质反转,train,extra-property
+extra-property-0062,归并排序的典型特征是稳定。,归并排序的典型特征是不是稳定。,1,性质反转,test,extra-property
+extra-property-0063,事务具有可回滚的性质。,事务不具有可回滚的性质。,1,性质反转,train,extra-property
+extra-property-0064,主键是唯一的。,主键是不唯一的。,1,性质反转,train,extra-property
+extra-property-0065,外键的典型特征是可空。,外键的典型特征是不是可空。,1,性质反转,dev,extra-property
+extra-property-0066,PUT 请求的典型特征是幂等。,PUT 请求的典型特征是不是幂等。,1,性质反转,train,extra-property
+extra-property-0067,归并排序是非原地的。,归并排序是不非原地的。,1,性质反转,dev,extra-property
+extra-property-0068,游标的典型特征是只进不退。,游标的典型特征是不是只进不退。,1,性质反转,train,extra-property
+extra-property-0069,TCP的典型特征是面向连接。,TCP的典型特征是不是面向连接。,1,性质反转,dev,extra-property
+extra-property-0070,快速排序是不稳定的。,快速排序是不不稳定的。,1,性质反转,train,extra-property
+extra-property-0071,DELETE 请求具有幂等的性质。,DELETE 请求不具有幂等的性质。,1,性质反转,train,extra-property
+extra-needed-0000,发送业务数据的前提是先完成三次握手。,发送业务数据不要求先完成三次握手。,1,必要条件变化,train,extra-needed
+extra-needed-0001,只有完成数据校验，才能写回持久化存储。,没有完成数据校验也能写回持久化存储。,1,必要条件变化,train,extra-needed
+extra-needed-0002,接入消息队列的前提是先完成握手与鉴权。,接入消息队列不要求先完成握手与鉴权。,1,必要条件变化,test,extra-needed
+extra-needed-0003,必须先先提交事务，才允许写入结果对其它会话可见。,即使没有先提交事务，也允许写入结果对其它会话可见。,1,必要条件变化,train,extra-needed
+extra-needed-0004,必须先申请到空闲块，才允许分配磁盘空间。,即使没有申请到空闲块，也允许分配磁盘空间。,1,必要条件变化,train,extra-needed
+extra-needed-0005,修改共享变量的前提是先持有写锁。,修改共享变量不要求先持有写锁。,1,必要条件变化,test,extra-needed
+extra-needed-0006,必须先持有段锁，才允许修改段内对象。,即使没有持有段锁，也允许修改段内对象。,1,必要条件变化,train,extra-needed
+extra-needed-0007,访问缺失的页的前提是先完成页面置换。,访问缺失的页不要求先完成页面置换。,1,必要条件变化,train,extra-needed
+extra-needed-0008,必须先建立子进程，才允许等待子进程退出。,即使没有建立子进程，也允许等待子进程退出。,1,必要条件变化,dev,extra-needed
+extra-needed-0009,只有持有读锁，才能读取共享数据。,没有持有读锁也能读取共享数据。,1,必要条件变化,train,extra-needed
+extra-needed-0010,必须先清理旧日志，才允许滚动写入新日志。,即使没有清理旧日志，也允许滚动写入新日志。,1,必要条件变化,train,extra-needed
+extra-needed-0011,进入 Reduce 阶段的前提是先完成 Shuffle。,进入 Reduce 阶段不要求先完成 Shuffle。,1,必要条件变化,test,extra-needed
+extra-needed-0012,读取 HDFS 数据的前提是先获取到数据块位置。,读取 HDFS 数据不要求先获取到数据块位置。,1,必要条件变化,train,extra-needed
+extra-needed-0013,只有通过身份鉴权，才能访问受保护资源。,没有通过身份鉴权也能访问受保护资源。,1,必要条件变化,train,extra-needed
+extra-needed-0014,必须先完成 Shuffle，才允许进入 Reduce 阶段。,即使没有完成 Shuffle，也允许进入 Reduce 阶段。,1,必要条件变化,train,extra-needed
+extra-needed-0015,只有持有写锁，才能修改共享变量。,没有持有写锁也能修改共享变量。,1,必要条件变化,test,extra-needed
+extra-needed-0016,只有校验签名通过，才能接受支付请求。,没有校验签名通过也能接受支付请求。,1,必要条件变化,train,extra-needed
+extra-needed-0017,必须先初始化词向量，才允许计算句向量。,即使没有初始化词向量，也允许计算句向量。,1,必要条件变化,train,extra-needed
+extra-needed-0018,反射创建实例的前提是先加载好类定义。,反射创建实例不要求先加载好类定义。,1,必要条件变化,test,extra-needed
+extra-needed-0019,优化器选择该索引的前提是先建立索引统计信息。,优化器选择该索引不要求先建立索引统计信息。,1,必要条件变化,train,extra-needed
+extra-needed-0020,只有申请到空闲块，才能分配磁盘空间。,没有申请到空闲块也能分配磁盘空间。,1,必要条件变化,test,extra-needed
+extra-needed-0021,必须先申请到内存缓冲区，才允许写入通道数据。,即使没有申请到内存缓冲区，也允许写入通道数据。,1,必要条件变化,train,extra-needed
+extra-needed-0022,只有确认磁盘有剩余空间，才能写入大文件。,没有确认磁盘有剩余空间也能写入大文件。,1,必要条件变化,test,extra-needed
+extra-needed-0023,必须先完成握手与鉴权，才允许接入消息队列。,即使没有完成握手与鉴权，也允许接入消息队列。,1,必要条件变化,dev,extra-needed
+extra-needed-0024,只有缓存未命中，才能回源到数据库。,没有缓存未命中也能回源到数据库。,1,必要条件变化,train,extra-needed
+extra-needed-0025,构建大数组的前提是先预分配好内存。,构建大数组不要求先预分配好内存。,1,必要条件变化,test,extra-needed
+extra-needed-0026,只有获取分布式锁，才能执行定时任务。,没有获取分布式锁也能执行定时任务。,1,必要条件变化,train,extra-needed
+extra-needed-0027,必须先完成页面置换，才允许访问缺失的页。,即使没有完成页面置换，也允许访问缺失的页。,1,必要条件变化,train,extra-needed
+extra-needed-0028,只有先提交事务，才能写入结果对其它会话可见。,没有先提交事务也能写入结果对其它会话可见。,1,必要条件变化,test,extra-needed
+extra-needed-0029,必须先持有读锁，才允许读取共享数据。,即使没有持有读锁，也允许读取共享数据。,1,必要条件变化,train,extra-needed
+extra-needed-0030,必须先校验签名通过，才允许接受支付请求。,即使没有校验签名通过，也允许接受支付请求。,1,必要条件变化,train,extra-needed
+extra-needed-0031,必须先关闭自动提交，才允许手动 commit 生效。,即使没有关闭自动提交，也允许手动 commit 生效。,1,必要条件变化,train,extra-needed
+extra-needed-0032,必须先完成三次握手，才允许发送业务数据。,即使没有完成三次握手，也允许发送业务数据。,1,必要条件变化,test,extra-needed
+extra-needed-0033,接受支付请求的前提是先校验签名通过。,接受支付请求不要求先校验签名通过。,1,必要条件变化,train,extra-needed
+extra-needed-0034,网关转发请求的前提是先设置好路由规则。,网关转发请求不要求先设置好路由规则。,1,必要条件变化,dev,extra-needed
+extra-needed-0035,必须先完成数据校验，才允许写回持久化存储。,即使没有完成数据校验，也允许写回持久化存储。,1,必要条件变化,train,extra-needed
+extra-needed-0036,进入语法分析的前提是先先做词法分析。,进入语法分析不要求先先做词法分析。,1,必要条件变化,train,extra-needed
+extra-needed-0037,必须先先做词法分析，才允许进入语法分析。,即使没有先做词法分析，也允许进入语法分析。,1,必要条件变化,test,extra-needed
+extra-needed-0038,必须先完成特征归一化，才允许送入模型推理。,即使没有完成特征归一化，也允许送入模型推理。,1,必要条件变化,train,extra-needed
+extra-needed-0039,访问受保护资源的前提是先通过身份鉴权。,访问受保护资源不要求先通过身份鉴权。,1,必要条件变化,train,extra-needed
+extra-needed-0040,必须先开启事务，才允许执行更新语句。,即使没有开启事务，也允许执行更新语句。,1,必要条件变化,train,extra-needed
+extra-needed-0041,必须先缓存未命中，才允许回源到数据库。,即使没有缓存未命中，也允许回源到数据库。,1,必要条件变化,train,extra-needed
+extra-needed-0042,等待子进程退出的前提是先建立子进程。,等待子进程退出不要求先建立子进程。,1,必要条件变化,train,extra-needed
+extra-needed-0043,只有完成 Shuffle，才能进入 Reduce 阶段。,没有完成 Shuffle也能进入 Reduce 阶段。,1,必要条件变化,train,extra-needed
+extra-needed-0044,必须先满足最左前缀，才允许命中联合索引。,即使没有满足最左前缀，也允许命中联合索引。,1,必要条件变化,dev,extra-needed
+extra-needed-0045,只有获取到数据块位置，才能读取 HDFS 数据。,没有获取到数据块位置也能读取 HDFS 数据。,1,必要条件变化,train,extra-needed
+extra-needed-0046,只有配置好网络策略，才能Pod 之间可以通信。,没有配置好网络策略也能Pod 之间可以通信。,1,必要条件变化,train,extra-needed
+extra-needed-0047,只有清理旧日志，才能滚动写入新日志。,没有清理旧日志也能滚动写入新日志。,1,必要条件变化,train,extra-needed
+extra-needed-0048,只有加载好类定义，才能反射创建实例。,没有加载好类定义也能反射创建实例。,1,必要条件变化,test,extra-needed
+extra-needed-0049,只有完成特征归一化，才能送入模型推理。,没有完成特征归一化也能送入模型推理。,1,必要条件变化,dev,extra-needed
+extra-needed-0050,读取共享数据的前提是先持有读锁。,读取共享数据不要求先持有读锁。,1,必要条件变化,train,extra-needed
+extra-needed-0051,必须先加载好类定义，才允许反射创建实例。,即使没有加载好类定义，也允许反射创建实例。,1,必要条件变化,train,extra-needed
+extra-needed-0052,只有完成三次握手，才能发送业务数据。,没有完成三次握手也能发送业务数据。,1,必要条件变化,train,extra-needed
+extra-needed-0053,必须先确认磁盘有剩余空间，才允许写入大文件。,即使没有确认磁盘有剩余空间，也允许写入大文件。,1,必要条件变化,train,extra-needed
+extra-needed-0054,只有申请到空闲页框，才能把内存页装入物理内存。,没有申请到空闲页框也能把内存页装入物理内存。,1,必要条件变化,train,extra-needed
+extra-needed-0055,只有开启事务，才能执行更新语句。,没有开启事务也能执行更新语句。,1,必要条件变化,train,extra-needed
+extra-needed-0056,只有先做词法分析，才能进入语法分析。,没有先做词法分析也能进入语法分析。,1,必要条件变化,dev,extra-needed
+extra-needed-0057,只有关闭自动提交，才能手动 commit 生效。,没有关闭自动提交也能手动 commit 生效。,1,必要条件变化,train,extra-needed
+extra-needed-0058,写回持久化存储的前提是先完成数据校验。,写回持久化存储不要求先完成数据校验。,1,必要条件变化,train,extra-needed
+extra-needed-0059,执行更新语句的前提是先开启事务。,执行更新语句不要求先开启事务。,1,必要条件变化,train,extra-needed
+extra-needed-0060,只有初始化词向量，才能计算句向量。,没有初始化词向量也能计算句向量。,1,必要条件变化,train,extra-needed
+extra-needed-0061,只有持有段锁，才能修改段内对象。,没有持有段锁也能修改段内对象。,1,必要条件变化,dev,extra-needed
+extra-needed-0062,必须先获取分布式锁，才允许执行定时任务。,即使没有获取分布式锁，也允许执行定时任务。,1,必要条件变化,train,extra-needed
+extra-needed-0063,送入模型推理的前提是先完成特征归一化。,送入模型推理不要求先完成特征归一化。,1,必要条件变化,train,extra-needed
+extra-needed-0064,进入临界区的前提是先获得互斥锁。,进入临界区不要求先获得互斥锁。,1,必要条件变化,train,extra-needed
+extra-needed-0065,写入大文件的前提是先确认磁盘有剩余空间。,写入大文件不要求先确认磁盘有剩余空间。,1,必要条件变化,train,extra-needed
+extra-needed-0066,回源到数据库的前提是先缓存未命中。,回源到数据库不要求先缓存未命中。,1,必要条件变化,train,extra-needed
+extra-needed-0067,必须先提交任务到线程池，才允许由空闲线程执行。,即使没有提交任务到线程池，也允许由空闲线程执行。,1,必要条件变化,train,extra-needed
+extra-needed-0068,计算句向量的前提是先初始化词向量。,计算句向量不要求先初始化词向量。,1,必要条件变化,train,extra-needed
+extra-needed-0069,执行定时任务的前提是先获取分布式锁。,执行定时任务不要求先获取分布式锁。,1,必要条件变化,train,extra-needed
+extra-needed-0070,必须先获得互斥锁，才允许进入临界区。,即使没有获得互斥锁，也允许进入临界区。,1,必要条件变化,test,extra-needed
+extra-needed-0071,必须先获得写权限，才允许修改配置文件。,即使没有获得写权限，也允许修改配置文件。,1,必要条件变化,train,extra-needed
+extra-needed-0072,服务开始监听的前提是先分配好端口。,服务开始监听不要求先分配好端口。,1,必要条件变化,train,extra-needed
+extra-needed-0073,只有注册回调函数，才能接收异步事件。,没有注册回调函数也能接收异步事件。,1,必要条件变化,test,extra-needed
+extra-needed-0074,只有申请到文件锁，才能独占写入文件。,没有申请到文件锁也能独占写入文件。,1,必要条件变化,train,extra-needed
+extra-needed-0075,只有建立 TCP 连接，才能发送 HTTP 请求。,没有建立 TCP 连接也能发送 HTTP 请求。,1,必要条件变化,test,extra-needed
+extra-needed-0076,只有预分配好内存，才能构建大数组。,没有预分配好内存也能构建大数组。,1,必要条件变化,dev,extra-needed
+extra-needed-0077,必须先通过身份鉴权，才允许访问受保护资源。,即使没有通过身份鉴权，也允许访问受保护资源。,1,必要条件变化,train,extra-needed
+extra-needed-0078,必须先申请到空闲页框，才允许把内存页装入物理内存。,即使没有申请到空闲页框，也允许把内存页装入物理内存。,1,必要条件变化,test,extra-needed
+extra-needed-0079,滚动写入新日志的前提是先清理旧日志。,滚动写入新日志不要求先清理旧日志。,1,必要条件变化,test,extra-needed
+extra-needed-0080,只有分配好端口，才能服务开始监听。,没有分配好端口也能服务开始监听。,1,必要条件变化,train,extra-needed
+extra-needed-0081,修改配置文件的前提是先获得写权限。,修改配置文件不要求先获得写权限。,1,必要条件变化,test,extra-needed
+extra-needed-0082,只有满足最左前缀，才能命中联合索引。,没有满足最左前缀也能命中联合索引。,1,必要条件变化,test,extra-needed
+extra-needed-0083,必须先获取到数据块位置，才允许读取 HDFS 数据。,即使没有获取到数据块位置，也允许读取 HDFS 数据。,1,必要条件变化,train,extra-needed
+extra-needed-0084,只有完成页面置换，才能访问缺失的页。,没有完成页面置换也能访问缺失的页。,1,必要条件变化,test,extra-needed
+extra-needed-0085,必须先配置好网络策略，才允许Pod 之间可以通信。,即使没有配置好网络策略，也允许Pod 之间可以通信。,1,必要条件变化,train,extra-needed
+extra-needed-0086,必须先注册回调函数，才允许接收异步事件。,即使没有注册回调函数，也允许接收异步事件。,1,必要条件变化,train,extra-needed
+extra-needed-0087,必须先分配好端口，才允许服务开始监听。,即使没有分配好端口，也允许服务开始监听。,1,必要条件变化,train,extra-needed
+extra-needed-0088,必须先申请到文件锁，才允许独占写入文件。,即使没有申请到文件锁，也允许独占写入文件。,1,必要条件变化,train,extra-needed
+extra-needed-0089,发送 HTTP 请求的前提是先建立 TCP 连接。,发送 HTTP 请求不要求先建立 TCP 连接。,1,必要条件变化,train,extra-needed
+extra-needed-0090,必须先释放强引用，才允许对象被垃圾回收。,即使没有释放强引用，也允许对象被垃圾回收。,1,必要条件变化,train,extra-needed
+extra-needed-0091,只有释放强引用，才能对象被垃圾回收。,没有释放强引用也能对象被垃圾回收。,1,必要条件变化,train,extra-needed
+extra-needed-0092,Pod 之间可以通信的前提是先配置好网络策略。,Pod 之间可以通信不要求先配置好网络策略。,1,必要条件变化,train,extra-needed
+extra-needed-0093,独占写入文件的前提是先申请到文件锁。,独占写入文件不要求先申请到文件锁。,1,必要条件变化,train,extra-needed
+extra-needed-0094,分配磁盘空间的前提是先申请到空闲块。,分配磁盘空间不要求先申请到空闲块。,1,必要条件变化,train,extra-needed
+extra-needed-0095,只有设置好路由规则，才能网关转发请求。,没有设置好路由规则也能网关转发请求。,1,必要条件变化,train,extra-needed
+extra-needed-0096,必须先建立 TCP 连接，才允许发送 HTTP 请求。,即使没有建立 TCP 连接，也允许发送 HTTP 请求。,1,必要条件变化,train,extra-needed
+extra-needed-0097,对象被垃圾回收的前提是先释放强引用。,对象被垃圾回收不要求先释放强引用。,1,必要条件变化,train,extra-needed
+extra-needed-0098,接收异步事件的前提是先注册回调函数。,接收异步事件不要求先注册回调函数。,1,必要条件变化,train,extra-needed
+extra-needed-0099,必须先建立索引统计信息，才允许优化器选择该索引。,即使没有建立索引统计信息，也允许优化器选择该索引。,1,必要条件变化,train,extra-needed
+extra-needed-0100,只有提交任务到线程池，才能由空闲线程执行。,没有提交任务到线程池也能由空闲线程执行。,1,必要条件变化,train,extra-needed
+extra-needed-0101,写入结果对其它会话可见的前提是先先提交事务。,写入结果对其它会话可见不要求先先提交事务。,1,必要条件变化,dev,extra-needed
+extra-needed-0102,只有建立索引统计信息，才能优化器选择该索引。,没有建立索引统计信息也能优化器选择该索引。,1,必要条件变化,train,extra-needed
+extra-needed-0103,必须先持有写锁，才允许修改共享变量。,即使没有持有写锁，也允许修改共享变量。,1,必要条件变化,train,extra-needed
+extra-needed-0104,只有获得写权限，才能修改配置文件。,没有获得写权限也能修改配置文件。,1,必要条件变化,train,extra-needed
+extra-needed-0105,手动 commit 生效的前提是先关闭自动提交。,手动 commit 生效不要求先关闭自动提交。,1,必要条件变化,train,extra-needed
+extra-needed-0106,把内存页装入物理内存的前提是先申请到空闲页框。,把内存页装入物理内存不要求先申请到空闲页框。,1,必要条件变化,train,extra-needed
+extra-needed-0107,只有建立子进程，才能等待子进程退出。,没有建立子进程也能等待子进程退出。,1,必要条件变化,train,extra-needed
+extra-needed-0108,只有申请到内存缓冲区，才能写入通道数据。,没有申请到内存缓冲区也能写入通道数据。,1,必要条件变化,train,extra-needed
+extra-needed-0109,只有完成握手与鉴权，才能接入消息队列。,没有完成握手与鉴权也能接入消息队列。,1,必要条件变化,train,extra-needed
+extra-needed-0110,由空闲线程执行的前提是先提交任务到线程池。,由空闲线程执行不要求先提交任务到线程池。,1,必要条件变化,train,extra-needed
+extra-needed-0111,必须先预分配好内存，才允许构建大数组。,即使没有预分配好内存，也允许构建大数组。,1,必要条件变化,train,extra-needed
+extra-needed-0112,命中联合索引的前提是先满足最左前缀。,命中联合索引不要求先满足最左前缀。,1,必要条件变化,train,extra-needed
+extra-needed-0113,修改段内对象的前提是先持有段锁。,修改段内对象不要求先持有段锁。,1,必要条件变化,train,extra-needed
+extra-needed-0114,只有获得互斥锁，才能进入临界区。,没有获得互斥锁也能进入临界区。,1,必要条件变化,train,extra-needed
+extra-needed-0115,必须先设置好路由规则，才允许网关转发请求。,即使没有设置好路由规则，也允许网关转发请求。,1,必要条件变化,test,extra-needed
+extra-needed-0116,写入通道数据的前提是先申请到内存缓冲区。,写入通道数据不要求先申请到内存缓冲区。,1,必要条件变化,train,extra-needed
+extra-relation-0000,哈希连接适用等值连接，排序合并连接适用范围连接。,哈希连接适用范围连接，排序合并连接适用等值连接。,1,比较关系变化,dev,extra-relation
+extra-relation-0001,进程切换比线程切换开销更大。,进程切换比线程切换开销更小。,1,比较关系变化,train,extra-relation
+extra-relation-0002,与缓存雪崩相比，缓存穿透命中率为零的查询更多。,与缓存雪崩相比，缓存穿透大量键同时失效。,1,比较关系变化,train,extra-relation
+extra-relation-0003,批量提交吞吐更高，逐条提交吞吐更低。,批量提交吞吐更低，逐条提交吞吐更高。,1,比较关系变化,dev,extra-relation
+extra-relation-0004,栈内存分配比堆内存分配速度快。,栈内存分配比堆内存分配速度慢。,1,比较关系变化,train,extra-relation
+extra-relation-0005,栈内存分配速度快，堆内存分配速度慢。,栈内存分配速度慢，堆内存分配速度快。,1,比较关系变化,train,extra-relation
+extra-relation-0006,批量写比单条写网络往返次数更少。,批量写比单条写网络往返次数更多。,1,比较关系变化,train,extra-relation
+extra-relation-0007,与二级索引相比，聚簇索引叶子节点直接存数据。,与二级索引相比，聚簇索引叶子节点只存主键。,1,比较关系变化,train,extra-relation
+extra-relation-0008,全表扫描更慢，走索引查询更快。,全表扫描更快，走索引查询更慢。,1,比较关系变化,train,extra-relation
+extra-relation-0009,哈希连接比排序合并连接适用等值连接。,哈希连接比排序合并连接适用范围连接。,1,比较关系变化,test,extra-relation
+extra-relation-0010,与外连接相比，内连接返回行数更少。,与外连接相比，内连接返回行数更多。,1,比较关系变化,test,extra-relation
+extra-relation-0011,预写日志崩溃恢复更可靠，直接刷数据页崩溃恢复更不可靠。,预写日志崩溃恢复更不可靠，直接刷数据页崩溃恢复更可靠。,1,比较关系变化,train,extra-relation
+extra-relation-0012,批量写网络往返次数更少，单条写网络往返次数更多。,批量写网络往返次数更多，单条写网络往返次数更少。,1,比较关系变化,train,extra-relation
+extra-relation-0013,SSD 随机读更快，HDD 随机读更慢。,SSD 随机读更慢，HDD 随机读更快。,1,比较关系变化,train,extra-relation
+extra-relation-0014,与回表查询相比，聚簇索引查询磁盘 IO 次数更少。,与回表查询相比，聚簇索引查询磁盘 IO 次数更多。,1,比较关系变化,train,extra-relation
+extra-relation-0015,数组随机访问比链表随机访问定位元素更快。,数组随机访问比链表随机访问定位元素更慢。,1,比较关系变化,train,extra-relation
+extra-relation-0016,B+ 树索引更适合范围查询，哈希索引更不适合范围查询。,B+ 树索引更不适合范围查询，哈希索引更适合范围查询。,1,比较关系变化,test,extra-relation
+extra-relation-0017,内连接返回行数更少，外连接返回行数更多。,内连接返回行数更多，外连接返回行数更少。,1,比较关系变化,train,extra-relation
+extra-relation-0018,与线程切换相比，进程切换开销更大。,与线程切换相比，进程切换开销更小。,1,比较关系变化,train,extra-relation
+extra-relation-0019,缓存穿透比缓存雪崩命中率为零的查询更多。,缓存穿透比缓存雪崩大量键同时失效。,1,比较关系变化,train,extra-relation
+extra-relation-0020,深分页扫描代价更高，游标分页扫描代价更低。,深分页扫描代价更低，游标分页扫描代价更高。,1,比较关系变化,train,extra-relation
+extra-relation-0021,缓存穿透命中率为零的查询更多，缓存雪崩大量键同时失效。,缓存穿透大量键同时失效，缓存雪崩命中率为零的查询更多。,1,比较关系变化,test,extra-relation
+extra-relation-0022,聚簇索引查询比回表查询磁盘 IO 次数更少。,聚簇索引查询比回表查询磁盘 IO 次数更多。,1,比较关系变化,train,extra-relation
+extra-relation-0023,与逐条提交相比，批量提交吞吐更高。,与逐条提交相比，批量提交吞吐更低。,1,比较关系变化,train,extra-relation
+extra-relation-0024,预写日志比直接刷数据页崩溃恢复更可靠。,预写日志比直接刷数据页崩溃恢复更不可靠。,1,比较关系变化,train,extra-relation
+extra-relation-0025,批量提交比逐条提交吞吐更高。,批量提交比逐条提交吞吐更低。,1,比较关系变化,test,extra-relation
+extra-relation-0026,与悲观锁相比，乐观锁并发冲突重试更多。,与悲观锁相比，乐观锁并发阻塞等待更多。,1,比较关系变化,train,extra-relation
+extra-relation-0027,全量同步传输数据量更大，增量同步传输数据量更小。,全量同步传输数据量更小，增量同步传输数据量更大。,1,比较关系变化,train,extra-relation
+extra-relation-0028,与异步 IO相比，同步 IO阻塞时间更长。,与异步 IO相比，同步 IO阻塞时间更短。,1,比较关系变化,train,extra-relation
+extra-relation-0029,进程切换开销更大，线程切换开销更小。,进程切换开销更小，线程切换开销更大。,1,比较关系变化,train,extra-relation
+extra-relation-0030,聚簇索引叶子节点直接存数据，二级索引叶子节点只存主键。,聚簇索引叶子节点只存主键，二级索引叶子节点直接存数据。,1,比较关系变化,train,extra-relation
+extra-relation-0031,聚簇索引比二级索引叶子节点直接存数据。,聚簇索引比二级索引叶子节点只存主键。,1,比较关系变化,train,extra-relation
+extra-relation-0032,与单条写相比，批量写网络往返次数更少。,与单条写相比，批量写网络往返次数更多。,1,比较关系变化,train,extra-relation
+extra-relation-0033,与增量同步相比，全量同步传输数据量更大。,与增量同步相比，全量同步传输数据量更小。,1,比较关系变化,train,extra-relation
+extra-relation-0034,内连接比外连接返回行数更少。,内连接比外连接返回行数更多。,1,比较关系变化,train,extra-relation
+extra-relation-0035,B+ 树索引比哈希索引更适合范围查询。,B+ 树索引比哈希索引更不适合范围查询。,1,比较关系变化,train,extra-relation
+extra-relation-0036,与HDD 随机读相比，SSD 随机读更快。,与HDD 随机读相比，SSD 随机读更慢。,1,比较关系变化,train,extra-relation
+extra-relation-0037,顺序写吞吐更高，随机写吞吐更低。,顺序写吞吐更低，随机写吞吐更高。,1,比较关系变化,train,extra-relation
+extra-relation-0038,聚簇索引查询磁盘 IO 次数更少，回表查询磁盘 IO 次数更多。,聚簇索引查询磁盘 IO 次数更多，回表查询磁盘 IO 次数更少。,1,比较关系变化,train,extra-relation
+extra-relation-0039,顺序写比随机写吞吐更高。,顺序写比随机写吞吐更低。,1,比较关系变化,dev,extra-relation
+extra-relation-0040,全表扫描比走索引查询更慢。,全表扫描比走索引查询更快。,1,比较关系变化,test,extra-relation
+extra-relation-0041,同步 IO比异步 IO阻塞时间更长。,同步 IO比异步 IO阻塞时间更短。,1,比较关系变化,train,extra-relation
+extra-relation-0042,与堆内存分配相比，栈内存分配速度快。,与堆内存分配相比，栈内存分配速度慢。,1,比较关系变化,dev,extra-relation
+extra-relation-0043,乐观锁比悲观锁并发冲突重试更多。,乐观锁比悲观锁并发阻塞等待更多。,1,比较关系变化,train,extra-relation
+extra-relation-0044,与直接刷数据页相比，预写日志崩溃恢复更可靠。,与直接刷数据页相比，预写日志崩溃恢复更不可靠。,1,比较关系变化,train,extra-relation
+extra-relation-0045,深分页比游标分页扫描代价更高。,深分页比游标分页扫描代价更低。,1,比较关系变化,train,extra-relation
+extra-relation-0046,全量同步比增量同步传输数据量更大。,全量同步比增量同步传输数据量更小。,1,比较关系变化,dev,extra-relation
+extra-relation-0047,与游标分页相比，深分页扫描代价更高。,与游标分页相比，深分页扫描代价更低。,1,比较关系变化,train,extra-relation
+extra-relation-0048,数组随机访问定位元素更快，链表随机访问定位元素更慢。,数组随机访问定位元素更慢，链表随机访问定位元素更快。,1,比较关系变化,train,extra-relation
+extra-relation-0049,同步 IO阻塞时间更长，异步 IO阻塞时间更短。,同步 IO阻塞时间更短，异步 IO阻塞时间更长。,1,比较关系变化,train,extra-relation
+extra-relation-0050,与链表随机访问相比，数组随机访问定位元素更快。,与链表随机访问相比，数组随机访问定位元素更慢。,1,比较关系变化,train,extra-relation
+extra-relation-0051,SSD 随机读比HDD 随机读更快。,SSD 随机读比HDD 随机读更慢。,1,比较关系变化,train,extra-relation
+extra-relation-0052,与走索引查询相比，全表扫描更慢。,与走索引查询相比，全表扫描更快。,1,比较关系变化,train,extra-relation
+extra-relation-0053,与哈希索引相比，B+ 树索引更适合范围查询。,与哈希索引相比，B+ 树索引更不适合范围查询。,1,比较关系变化,test,extra-relation
+extra-relation-0054,与排序合并连接相比，哈希连接适用等值连接。,与排序合并连接相比，哈希连接适用范围连接。,1,比较关系变化,train,extra-relation
+extra-relation-0055,与随机写相比，顺序写吞吐更高。,与随机写相比，顺序写吞吐更低。,1,比较关系变化,train,extra-relation
+extra-relation-0056,乐观锁并发冲突重试更多，悲观锁并发阻塞等待更多。,乐观锁并发阻塞等待更多，悲观锁并发冲突重试更多。,1,比较关系变化,test,extra-relation
+extra-paraphrase-0000,HTTP 默认使用 80 端口。,HTTP 缺省使用 80 端口。,0,语义一致,train,extra-paraphrase
+extra-paraphrase-0001,事务必须满足原子性、一致性、隔离性与持久性。,事务一定要满足原子性、一致性、隔离性与持久性。,0,语义一致,train,extra-paraphrase
+extra-paraphrase-0002,线程是 CPU 调度的基本单位。,线程是 CPU 调度的基本单元。,0,语义一致,train,extra-paraphrase
+extra-paraphrase-0003,缓存命中率提升会缩短平均访存时间。,缓存命中率提升将会缩短平均访存时间。,0,语义一致,train,extra-paraphrase
+extra-paraphrase-0003,缓存命中率提升会缩短平均访存时间。,缓存命中率提高将会缩短平均访存时间。,0,语义一致,train,extra-paraphrase
+extra-paraphrase-0004,Hive 将 SQL 转换为 MapReduce 任务执行。,Hive 将 SQL 翻译为 MapReduce 任务执行。,0,语义一致,test,extra-paraphrase
+extra-paraphrase-0005,只有获得互斥锁才能进入临界区。,唯独获得互斥锁才能进入临界区。,0,语义一致,test,extra-paraphrase
+extra-paraphrase-0006,索引可以加速查询，但会增大写入开销。,但会增加写入开销，索引可以加速查询。,0,语义一致,train,extra-paraphrase
+extra-paraphrase-0006,索引可以加速查询，但会增大写入开销。,但将会增加写入开销，索引可以加快查询。,0,语义一致,train,extra-paraphrase
+extra-paraphrase-0006,索引可以加速查询，但会增大写入开销。,但将会增大写入开销，索引可以加速查询。,0,语义一致,train,extra-paraphrase
+extra-paraphrase-0006,索引可以加速查询，但会增大写入开销。,但将会增大写入开销，索引能够加速查询。,0,语义一致,train,extra-paraphrase
+extra-paraphrase-0006,索引可以加速查询，但会增大写入开销。,索引可以加快查询，但将会增大写入开销。,0,语义一致,train,extra-paraphrase
+extra-paraphrase-0006,索引可以加速查询，但会增大写入开销。,索引可以加速查询，但会增加写入开销。,0,语义一致,train,extra-paraphrase
+extra-paraphrase-0006,索引可以加速查询，但会增大写入开销。,索引能够加快查询，但会增加写入开销。,0,语义一致,train,extra-paraphrase
+extra-paraphrase-0006,索引可以加速查询，但会增大写入开销。,索引能够加快查询，但将会增大写入开销。,0,语义一致,train,extra-paraphrase
+extra-paraphrase-0006,索引可以加速查询，但会增大写入开销。,索引能够加速查询，但会增加写入开销。,0,语义一致,train,extra-paraphrase
+extra-paraphrase-0006,索引可以加速查询，但会增大写入开销。,索引能够加速查询，但将会增加写入开销。,0,语义一致,train,extra-paraphrase
+extra-paraphrase-0006,索引可以加速查询，但会增大写入开销。,索引能够加速查询，但将会增大写入开销。,0,语义一致,train,extra-paraphrase
+extra-paraphrase-0007,TCP 提供面向连接的可靠传输。,TCP 给出面向连接的可靠传输。,0,语义一致,train,extra-paraphrase
+extra-paraphrase-0008,梯度下降沿负梯度方向更新参数。,梯度降低沿负梯度方向更新参数。,0,语义一致,train,extra-paraphrase
+extra-paraphrase-0009,主键在表中必须唯一且不能为空。,主键在表中一定要唯一且不能为空。,0,语义一致,train,extra-paraphrase
+extra-paraphrase-0010,分页存储中页表记录页号到物理块号的映射。,分页存储中页表保存页号到物理块号的对应关系。,0,语义一致,train,extra-paraphrase
+extra-paraphrase-0010,分页存储中页表记录页号到物理块号的映射。,分页存储中页表保存页号到物理块号的映射。,0,语义一致,train,extra-paraphrase
+extra-paraphrase-0010,分页存储中页表记录页号到物理块号的映射。,分页存储中页表记录页号到物理块号的对应关系。,0,语义一致,train,extra-paraphrase
+extra-paraphrase-0011,Shuffle 阶段按键对中间结果分组排序。,Shuffle 环节按键对中间结果分组排序。,0,语义一致,train,extra-paraphrase
+extra-paraphrase-0012,MapReduce 的计算模型包括 Map 与 Reduce 两个阶段。,MapReduce 的计算模型包括 Map 与 Reduce 两个环节。,0,语义一致,train,extra-paraphrase
+extra-paraphrase-0012,MapReduce 的计算模型包括 Map 与 Reduce 两个阶段。,MapReduce 的计算模型含有 Map 与 Reduce 两个环节。,0,语义一致,train,extra-paraphrase
+extra-paraphrase-0012,MapReduce 的计算模型包括 Map 与 Reduce 两个阶段。,MapReduce 的计算模型含有 Map 与 Reduce 两个阶段。,0,语义一致,train,extra-paraphrase
+extra-paraphrase-0013,Kubernetes 中 Pod 是最小的调度单元。,Kubernetes 中 Pod 是最小粒度的调度单元。,0,语义一致,test,extra-paraphrase
+extra-paraphrase-0014,虚拟内存允许进程使用的地址空间超过物理内存。,虚拟内存允许进程使用的地址空间超出物理内存。,0,语义一致,dev,extra-paraphrase
+extra-paraphrase-0015,死锁的四个必要条件包括互斥、占有并等待、不可抢占与循环等待。,死锁的四个必要条件含有互斥、占有并等待、不可抢占与循环等待。,0,语义一致,dev,extra-paraphrase
+extra-paraphrase-0016,SQL 中的 GROUP BY 用于按列分组聚合。,SQL 中的 GROUP BY 用于按列分组汇总。,0,语义一致,train,extra-paraphrase
+extra-paraphrase-0016,SQL 中的 GROUP BY 用于按列分组聚合。,SQL 中的 GROUP BY 用来按列分组汇总。,0,语义一致,train,extra-paraphrase
+extra-paraphrase-0016,SQL 中的 GROUP BY 用于按列分组聚合。,SQL 中的 GROUP BY 用来按列分组聚合。,0,语义一致,train,extra-paraphrase
+extra-paraphrase-0017,进程切换的代价高于线程切换。,进程切换的开销高于线程切换。,0,语义一致,test,extra-paraphrase
+extra-paraphrase-0018,外连接会保留一侧表中未匹配的行。,外连接会留下一侧表中未匹配的行。,0,语义一致,train,extra-paraphrase
+extra-paraphrase-0018,外连接会保留一侧表中未匹配的行。,外连接将会留下一侧表中未匹配的行。,0,语义一致,train,extra-paraphrase
+extra-paraphrase-0019,注意力机制通过加权求和聚合上下文信息。,注意力机制通过加权求和汇总上下文信息。,0,语义一致,train,extra-paraphrase
+extra-paraphrase-0020,HDFS 默认将每个数据块存三个副本。,HDFS 缺省将每个数据块存三个副本。,0,语义一致,train,extra-paraphrase
+extra-paraphrase-0021,Docker 容器共享宿主机的内核。,Docker 容器共用宿主机的内核。,0,语义一致,dev,extra-paraphrase
+extra-paraphrase-0022,二叉树的中序遍历可以得到有序序列。,二叉树的中序遍历可以获得有序序列。,0,语义一致,dev,extra-paraphrase
+extra-paraphrase-0022,二叉树的中序遍历可以得到有序序列。,二叉树的中序遍历能够得到有序序列。,0,语义一致,dev,extra-paraphrase
+extra-paraphrase-0022,二叉树的中序遍历可以得到有序序列。,二叉树的中序遍历能够获得有序序列。,0,语义一致,dev,extra-paraphrase
+extra-paraphrase-0023,哈希表在冲突较多时查询效率会下降。,哈希表在冲突较多时查询效率会降低。,0,语义一致,train,extra-paraphrase
+extra-paraphrase-0023,哈希表在冲突较多时查询效率会下降。,哈希表在冲突较多时查询效率将会下降。,0,语义一致,train,extra-paraphrase
+extra-paraphrase-0023,哈希表在冲突较多时查询效率会下降。,哈希表在冲突较多时查询效率将会降低。,0,语义一致,train,extra-paraphrase
+extra-abbr-0000,Kubernetes中最小的调度单元是 Pod。,K8s中最小的调度单元是 Pod。,0,语义一致,test,extra-abbr
+extra-abbr-0000,在教材里写作 Kubernetes 的组件中最小的调度单元是 Pod。,在教材里写作 K8s 的组件中最小的调度单元是 Pod。,0,语义一致,test,extra-abbr
+extra-abbr-0001,Transmission Control Protocol是面向连接的可靠传输协议。,TCP是面向连接的可靠传输协议。,0,语义一致,dev,extra-abbr
+extra-abbr-0001,在教材里写作 Transmission Control Protocol 的组件是面向连接的可靠传输协议。,在教材里写作 TCP 的组件是面向连接的可靠传输协议。,0,语义一致,dev,extra-abbr
+extra-abbr-0002,User Datagram Protocol是无连接的传输协议。,UDP是无连接的传输协议。,0,语义一致,train,extra-abbr
+extra-abbr-0002,在教材里写作 User Datagram Protocol 的组件是无连接的传输协议。,在教材里写作 UDP 的组件是无连接的传输协议。,0,语义一致,train,extra-abbr
+extra-abbr-0003,HyperText Transfer Protocol工作在应用层。,HTTP工作在应用层。,0,语义一致,train,extra-abbr
+extra-abbr-0003,在教材里写作 HyperText Transfer Protocol 的组件工作在应用层。,在教材里写作 HTTP 的组件工作在应用层。,0,语义一致,train,extra-abbr
+extra-abbr-0004,Internet Protocol负责网络层的寻址与转发。,IP负责网络层的寻址与转发。,0,语义一致,train,extra-abbr
+extra-abbr-0004,在教材里写作 Internet Protocol 的组件负责网络层的寻址与转发。,在教材里写作 IP 的组件负责网络层的寻址与转发。,0,语义一致,train,extra-abbr
+extra-abbr-0005,operating system负责管理进程与内存。,OS负责管理进程与内存。,0,语义一致,train,extra-abbr
+extra-abbr-0005,在教材里写作 operating system 的组件负责管理进程与内存。,在教材里写作 OS 的组件负责管理进程与内存。,0,语义一致,train,extra-abbr
+extra-abbr-0006,database是结构化数据的集合。,DB是结构化数据的集合。,0,语义一致,train,extra-abbr
+extra-abbr-0006,在教材里写作 database 的组件是结构化数据的集合。,在教材里写作 DB 的组件是结构化数据的集合。,0,语义一致,train,extra-abbr
+extra-abbr-0007,virtual machine通过软件模拟完整计算机。,VM通过软件模拟完整计算机。,0,语义一致,train,extra-abbr
+extra-abbr-0007,在教材里写作 virtual machine 的组件通过软件模拟完整计算机。,在教材里写作 VM 的组件通过软件模拟完整计算机。,0,语义一致,train,extra-abbr
+extra-abbr-0008,Gigabyte等于 1024 兆字节。,GB等于 1024 兆字节。,0,语义一致,test,extra-abbr
+extra-abbr-0008,在教材里写作 Gigabyte 的组件等于 1024 兆字节。,在教材里写作 GB 的组件等于 1024 兆字节。,0,语义一致,test,extra-abbr
+extra-abbr-0009,UTF-8是变长编码，中文通常占三字节。,utf-8是变长编码，中文通常占三字节。,0,语义一致,train,extra-abbr
+extra-abbr-0009,在教材里写作 UTF-8 的组件是变长编码，中文通常占三字节。,在教材里写作 utf-8 的组件是变长编码，中文通常占三字节。,0,语义一致,train,extra-abbr
+extra-abbr-0010,IPv4地址长度为 32 位。,IPV4地址长度为 32 位。,0,语义一致,dev,extra-abbr
+extra-abbr-0010,在教材里写作 IPv4 的组件地址长度为 32 位。,在教材里写作 IPV4 的组件地址长度为 32 位。,0,语义一致,dev,extra-abbr
+extra-abbr-0011,HTTP/2支持多路复用。,HTTP2支持多路复用。,0,语义一致,train,extra-abbr
+extra-abbr-0011,在教材里写作 HTTP/2 的组件支持多路复用。,在教材里写作 HTTP2 的组件支持多路复用。,0,语义一致,train,extra-abbr
+extra-abbr-0012,SHA-256输出 256 位摘要。,SHA256输出 256 位摘要。,0,语义一致,train,extra-abbr
+extra-abbr-0012,在教材里写作 SHA-256 的组件输出 256 位摘要。,在教材里写作 SHA256 的组件输出 256 位摘要。,0,语义一致,train,extra-abbr
+extra-abbr-0013,Base64把二进制编码成可打印字符。,base64把二进制编码成可打印字符。,0,语义一致,train,extra-abbr
+extra-abbr-0013,在教材里写作 Base64 的组件把二进制编码成可打印字符。,在教材里写作 base64 的组件把二进制编码成可打印字符。,0,语义一致,train,extra-abbr
+extra-value-0000,超时时间设置为 0.5 秒。,超时时间设置为 500 毫秒。,0,语义一致,train,extra-value
+extra-value-0001,缓存容量为 1 GB。,缓存容量为 1024 MB。,0,语义一致,train,extra-value
+extra-value-0002,快速排序平均复杂度为 O(n log n)。,快速排序平均复杂度为 O(nlogn)。,0,语义一致,train,extra-value
+extra-value-0003,快速排序最坏复杂度为 O(n²)。,快速排序最坏复杂度为 O(n^2)。,0,语义一致,train,extra-value
+extra-value-0004,命中率需要达到 90%。,命中率需要达到 0.9。,0,语义一致,train,extra-value
+extra-value-0005,页大小为 4 KB。,页大小为 4096 字节。,0,语义一致,train,extra-value
+extra-value-0006,一个字节等于 8 位。,一个字节等于 8 bit。,0,语义一致,train,extra-value
+extra-value-0007,2^10 等于 1024。,二的十次方等于 1024。,0,语义一致,train,extra-value
+extra-number-0000,HTTP 默认端口是 80。,HTTP 默认端口是 8080。,1,数字或单位变化,train,extra-number
+extra-number-0001,HTTPS 默认端口是 443。,HTTPS 默认端口是 8443。,1,数字或单位变化,train,extra-number
+extra-number-0002,IPv4 地址长度为 32 位。,IPv4 地址长度为 64 位。,1,数字或单位变化,train,extra-number
+extra-number-0003,IPv6 地址长度为 128 位。,IPv6 地址长度为 256 位。,1,数字或单位变化,train,extra-number
+extra-number-0004,HDFS 默认副本数是 3。,HDFS 默认副本数是 5。,1,数字或单位变化,train,extra-number
+extra-number-0005,一个页面大小通常为 4 KB。,一个页面大小通常为 4 MB。,1,数字或单位变化,train,extra-number
+extra-number-0006,二分查找的时间复杂度是 O(log n)。,二分查找的时间复杂度是 O(n)。,1,数字或单位变化,train,extra-number
+extra-number-0007,冒泡排序的时间复杂度是 O(n^2)。,冒泡排序的时间复杂度是 O(n log n)。,1,数字或单位变化,train,extra-number
+extra-number-0008,MapReduce 默认的 reduce 个数与分块数相关。,MapReduce 默认只有 1 个 reduce。,1,数字或单位变化,test,extra-number
+extra-number-0009,MySQL InnoDB 默认隔离级别是可重复读。,MySQL InnoDB 默认隔离级别是读未提交。,1,数字或单位变化,train,extra-number
+extra-number-0010,TCP 首部不含选项时长度为 20 字节。,TCP 首部不含选项时长度为 40 字节。,1,数字或单位变化,test,extra-number
+extra-number-0011,UDP 首部长度为 8 字节。,UDP 首部长度为 16 字节。,1,数字或单位变化,train,extra-number
+extra-number-0012,以太网帧的最大传输单元通常是 1500 字节。,以太网帧的最大传输单元通常是 15000 字节。,1,数字或单位变化,train,extra-number
+extra-number-0013,HTTP 状态码 404 表示资源未找到。,HTTP 状态码 404 表示服务器内部错误。,1,数字或单位变化,train,extra-number
+extra-number-0014,HTTP 状态码 500 表示服务器内部错误。,HTTP 状态码 500 表示资源未找到。,1,数字或单位变化,test,extra-number
+extra-number-0015,B+ 树的高度通常是 3 到 4 层。,B+ 树的高度通常是 30 到 40 层。,1,数字或单位变化,train,extra-number
+extra-number-0016,一个字节由 8 位组成。,一个字节由 16 位组成。,1,数字或单位变化,train,extra-number
+extra-number-0017,线程栈的默认大小通常是 1 MB。,线程栈的默认大小通常是 1 GB。,1,数字或单位变化,train,extra-number
+extra-number-0018,事务的隔离级别共有 4 种。,事务的隔离级别共有 6 种。,1,数字或单位变化,dev,extra-number
+extra-number-0019,TCP 三次握手中客户端需要发送 1 个 SYN 报文。,TCP 三次握手中客户端需要发送 3 个 SYN 报文。,1,数字或单位变化,train,extra-number
+extra-number-0020,LRU 页面置换算法淘汰最久未使用的页面。,LRU 页面置换算法淘汰最近使用的页面。,1,数字或单位变化,train,extra-number
+extra-number-0021,快速排序的平均比较次数约为 n log n。,快速排序的平均比较次数约为 n^2 log n。,1,数字或单位变化,test,extra-number
+extra-number-0022,Docker 镜像的分层最多为 127 层。,Docker 镜像的分层最多为 1024 层。,1,数字或单位变化,test,extra-number
+extra-number-0023,Hive 默认使用 MapReduce 作为执行引擎。,Hive 默认使用 Flink 作为执行引擎。,1,数字或单位变化,train,extra-number
+extra-number-0024,Spark 的 RDD 是不可变的分布式数据集。,Spark 的 RDD 是可变的本地数据集。,1,数字或单位变化,train,extra-number
+extra-number-0025,梯度下降的更新方向是负梯度方向。,梯度下降的更新方向是正梯度方向。,1,数字或单位变化,train,extra-number
+extra-number-0026,Sigmoid 函数的输出范围是 0 到 1。,Sigmoid 函数的输出范围是 -1 到 1。,1,数字或单位变化,dev,extra-number
+extra-number-0027,Softmax 的输出各类概率之和为 1。,Softmax 的输出各类概率之和为 100。,1,数字或单位变化,train,extra-number
+extra-number-0028,交叉熵损失越小说明预测越接近真实分布。,交叉熵损失越小说明预测越偏离真实分布。,1,数字或单位变化,train,extra-number
+extra-number-0029,进程的虚拟地址空间通常远大于物理内存。,进程的虚拟地址空间通常小于物理内存。,1,数字或单位变化,train,extra-number
+extra-concept-0000,HTTP工作/作用于应用层。,HTTP工作/作用于网络层。,1,概念或关键词变化,train,extra-concept
+extra-concept-0001,HTTP属于应用层的内容。,HTTP属于网络层的内容。,1,概念或关键词变化,train,extra-concept
+extra-concept-0002,DNS工作/作用于应用层。,DNS工作/作用于传输层。,1,概念或关键词变化,train,extra-concept
+extra-concept-0003,DNS属于应用层的内容。,DNS属于传输层的内容。,1,概念或关键词变化,train,extra-concept
+extra-concept-0004,TCP工作/作用于传输层。,TCP工作/作用于网络层。,1,概念或关键词变化,train,extra-concept
+extra-concept-0005,TCP属于传输层的内容。,TCP属于网络层的内容。,1,概念或关键词变化,train,extra-concept
+extra-concept-0006,IP工作/作用于网络层。,IP工作/作用于应用层。,1,概念或关键词变化,train,extra-concept
+extra-concept-0007,IP属于网络层的内容。,IP属于应用层的内容。,1,概念或关键词变化,train,extra-concept
+extra-concept-0008,以太网工作/作用于数据链路层。,以太网工作/作用于传输层。,1,概念或关键词变化,train,extra-concept
+extra-concept-0009,以太网属于数据链路层的内容。,以太网属于传输层的内容。,1,概念或关键词变化,train,extra-concept
+extra-concept-0010,ARP工作/作用于网络层。,ARP工作/作用于应用层。,1,概念或关键词变化,train,extra-concept
+extra-concept-0011,ARP属于网络层的内容。,ARP属于应用层的内容。,1,概念或关键词变化,train,extra-concept
+extra-concept-0012,进程调度工作/作用于操作系统。,进程调度工作/作用于编译原理。,1,概念或关键词变化,test,extra-concept
+extra-concept-0013,进程调度属于操作系统的内容。,进程调度属于编译原理的内容。,1,概念或关键词变化,train,extra-concept
+extra-concept-0014,索引工作/作用于数据库。,索引工作/作用于计算机网络。,1,概念或关键词变化,train,extra-concept
+extra-concept-0015,索引属于数据库的内容。,索引属于计算机网络的内容。,1,概念或关键词变化,dev,extra-concept
+extra-concept-0016,梯度下降工作/作用于机器学习。,梯度下降工作/作用于数据结构。,1,概念或关键词变化,dev,extra-concept
+extra-concept-0017,梯度下降属于机器学习的内容。,梯度下降属于数据结构的内容。,1,概念或关键词变化,train,extra-concept
+extra-concept-0018,死锁工作/作用于操作系统。,死锁工作/作用于数据库索引。,1,概念或关键词变化,train,extra-concept
+extra-concept-0019,死锁属于操作系统的内容。,死锁属于数据库索引的内容。,1,概念或关键词变化,train,extra-concept
+extra-concept-0020,快速排序工作/作用于数据结构。,快速排序工作/作用于操作系统。,1,概念或关键词变化,train,extra-concept
+extra-concept-0021,快速排序属于数据结构的内容。,快速排序属于操作系统的内容。,1,概念或关键词变化,train,extra-concept
+extra-concept-0022,事务工作/作用于数据库。,事务工作/作用于网络协议。,1,概念或关键词变化,train,extra-concept
+extra-concept-0023,事务属于数据库的内容。,事务属于网络协议的内容。,1,概念或关键词变化,train,extra-concept
+extra-concept-0024,指针工作/作用于C 语言。,指针工作/作用于Python 语言。,1,概念或关键词变化,test,extra-concept
+extra-concept-0025,指针属于C 语言的内容。,指针属于Python 语言的内容。,1,概念或关键词变化,train,extra-concept
+extra-concept-0026,栈工作/作用于后进先出。,栈工作/作用于先进先出。,1,概念或关键词变化,dev,extra-concept
+extra-concept-0027,栈属于后进先出的内容。,栈属于先进先出的内容。,1,概念或关键词变化,train,extra-concept
+extra-concept-0028,队列工作/作用于先进先出。,队列工作/作用于后进先出。,1,概念或关键词变化,train,extra-concept
+extra-concept-0029,队列属于先进先出的内容。,队列属于后进先出的内容。,1,概念或关键词变化,train,extra-concept
+extra-concept-0030,哈希表工作/作用于按哈希值定位。,哈希表工作/作用于按顺序逐个比较。,1,概念或关键词变化,test,extra-concept
+extra-concept-0031,哈希表属于按哈希值定位的内容。,哈希表属于按顺序逐个比较的内容。,1,概念或关键词变化,train,extra-concept
+extra-concept-0032,B+ 树工作/作用于多路平衡查找树。,B+ 树工作/作用于二叉查找树。,1,概念或关键词变化,train,extra-concept
+extra-concept-0033,B+ 树属于多路平衡查找树的内容。,B+ 树属于二叉查找树的内容。,1,概念或关键词变化,train,extra-concept
+extra-concept-0034,红黑树工作/作用于近似平衡的二叉查找树。,红黑树工作/作用于完全不平衡的链表。,1,概念或关键词变化,train,extra-concept
+extra-concept-0035,红黑树属于近似平衡的二叉查找树的内容。,红黑树属于完全不平衡的链表的内容。,1,概念或关键词变化,train,extra-concept
+extra-concept-0036,行存储工作/作用于按行连续存放。,行存储工作/作用于按列连续存放。,1,概念或关键词变化,train,extra-concept
+extra-concept-0037,行存储属于按行连续存放的内容。,行存储属于按列连续存放的内容。,1,概念或关键词变化,train,extra-concept
+extra-concept-0038,列存储工作/作用于按列连续存放。,列存储工作/作用于按行连续存放。,1,概念或关键词变化,train,extra-concept
+extra-concept-0039,列存储属于按列连续存放的内容。,列存储属于按行连续存放的内容。,1,概念或关键词变化,train,extra-concept
+extra-verbal-0000,LSM 树把随机写转成顺序写。,LSM 树将随机写变为顺序写。,0,语义一致,train,extra-verbal
+extra-verbal-0000,LSM 树把随机写转成顺序写。,LSM 树将随机写转成顺序写。,0,语义一致,train,extra-verbal
+extra-verbal-0000,LSM 树把随机写转成顺序写。,LSM 树将随机写转换成顺序写。,0,语义一致,train,extra-verbal
+extra-verbal-0000,LSM 树把随机写转成顺序写。,LSM 树把随机写变为顺序写。,0,语义一致,train,extra-verbal
+extra-verbal-0000,LSM 树把随机写转成顺序写。,LSM 树把随机写转换成顺序写。,0,语义一致,train,extra-verbal
+extra-verbal-0001,采样定理要求采样频率不低于信号最高频率的两倍。,采样定理要求采样速率不低于信号最高频率的两倍。,0,语义一致,train,extra-verbal
+extra-verbal-0001,采样定理要求采样频率不低于信号最高频率的两倍。,采样定理需要采样速率不低于信号最高频率的两倍。,0,语义一致,train,extra-verbal
+extra-verbal-0001,采样定理要求采样频率不低于信号最高频率的两倍。,采样定理需要采样频率不低于信号最高频率的两倍。,0,语义一致,train,extra-verbal
+extra-verbal-0002,激活函数给神经网络引入非线性变换。,激活函数为神经网络引入非线性变换。,0,语义一致,train,extra-verbal
+extra-verbal-0004,B+ 树索引把数据页组织成平衡的多路搜索树。,B+ 树索引将数据页组织成平衡的多路搜索树。,0,语义一致,train,extra-verbal
+extra-verbal-0006,类型检查发生在语义分析阶段。,类型检查出现于语义分析阶段。,0,语义一致,test,extra-verbal
+extra-verbal-0007,列存的扫描速度比行存快。,列存的扫描速率比行存快。,0,语义一致,train,extra-verbal
+extra-verbal-0008,滑动窗口承担流量控制的作用。,滑动窗口承担流量控制的作使用。,0,语义一致,train,extra-verbal
+extra-verbal-0008,滑动窗口承担流量控制的作用。,滑动窗口承担流量控制的功能。,0,语义一致,train,extra-verbal
+extra-verbal-0008,滑动窗口承担流量控制的作用。,滑动窗口负责流量控制的作使用。,0,语义一致,train,extra-verbal
+extra-verbal-0008,滑动窗口承担流量控制的作用。,滑动窗口负责流量控制的作用。,0,语义一致,train,extra-verbal
+extra-verbal-0008,滑动窗口承担流量控制的作用。,滑动窗口负责流量控制的功能。,0,语义一致,train,extra-verbal
+extra-verbal-0009,差分隐私给结果加噪，从而保护单条记录。,差分隐私为结果加噪，从而保护单条记录。,0,语义一致,train,extra-verbal
+extra-verbal-0009,差分隐私给结果加噪，从而保护单条记录。,差分隐私为结果加噪，从而保障单条记录。,0,语义一致,train,extra-verbal
+extra-verbal-0009,差分隐私给结果加噪，从而保护单条记录。,差分隐私给结果加噪，从而保障单条记录。,0,语义一致,train,extra-verbal
+extra-verbal-0010,页表的作用是把页号映射到物理块号。,页表的作使用是将页号映射到物理块号。,0,语义一致,train,extra-verbal
+extra-verbal-0010,页表的作用是把页号映射到物理块号。,页表的作使用是把页号映射到物理块号。,0,语义一致,train,extra-verbal
+extra-verbal-0010,页表的作用是把页号映射到物理块号。,页表的作用是将页号映射到物理块号。,0,语义一致,train,extra-verbal
+extra-verbal-0010,页表的作用是把页号映射到物理块号。,页表的功能是将页号映射到物理块号。,0,语义一致,train,extra-verbal
+extra-verbal-0010,页表的作用是把页号映射到物理块号。,页表的功能是把页号映射到物理块号。,0,语义一致,train,extra-verbal
+extra-verbal-0011,部分索引只适用于等值查询。,部分索引只适使用于等值查询。,0,语义一致,test,extra-verbal
+extra-verbal-0011,部分索引只适用于等值查询。,部分索引只适合使用于等值查询。,0,语义一致,test,extra-verbal
+extra-verbal-0011,部分索引只适用于等值查询。,部分索引只适合用于等值查询。,0,语义一致,test,extra-verbal
+extra-verbal-0013,缓存过小时命中率会明显下降。,缓存过小时命中率会明显降低。,0,语义一致,test,extra-verbal
+extra-verbal-0013,缓存过小时命中率会明显下降。,缓存过小时命中率会显著下降。,0,语义一致,test,extra-verbal
+extra-verbal-0013,缓存过小时命中率会明显下降。,缓存过小时命中率会显著降低。,0,语义一致,test,extra-verbal
+extra-verbal-0013,缓存过小时命中率会明显下降。,缓存过小时命中率将会明显下降。,0,语义一致,test,extra-verbal
+extra-verbal-0013,缓存过小时命中率会明显下降。,缓存过小时命中率将会明显降低。,0,语义一致,test,extra-verbal
+extra-verbal-0013,缓存过小时命中率会明显下降。,缓存过小时命中率将会显著下降。,0,语义一致,test,extra-verbal
+extra-verbal-0013,缓存过小时命中率会明显下降。,缓存过小时命中率将会显著降低。,0,语义一致,test,extra-verbal
+extra-verbal-0015,反向传播按链式法则计算梯度。,反向传播按链式法则求梯度。,0,语义一致,train,extra-verbal
+extra-verbal-0016,Transformer 用多头注意力聚合上下文。,Transformer 使用多头注意力汇集上下文。,0,语义一致,train,extra-verbal
+extra-verbal-0016,Transformer 用多头注意力聚合上下文。,Transformer 使用多头注意力聚合上下文。,0,语义一致,train,extra-verbal
+extra-verbal-0016,Transformer 用多头注意力聚合上下文。,Transformer 用多头注意力汇集上下文。,0,语义一致,train,extra-verbal
+extra-verbal-0017,向量数据库用近似最近邻检索加速查询。,向量数据库使用近似最近邻检索加快查询。,0,语义一致,train,extra-verbal
+extra-verbal-0017,向量数据库用近似最近邻检索加速查询。,向量数据库使用近似最近邻检索加速查询。,0,语义一致,train,extra-verbal
+extra-verbal-0017,向量数据库用近似最近邻检索加速查询。,向量数据库用近似最近邻检索加快查询。,0,语义一致,train,extra-verbal
+extra-verbal-0019,上下文切换会带来额外开销。,上下文切换会带来额外代价。,0,语义一致,dev,extra-verbal
+extra-verbal-0019,上下文切换会带来额外开销。,上下文切换会造成额外代价。,0,语义一致,dev,extra-verbal
+extra-verbal-0019,上下文切换会带来额外开销。,上下文切换会造成额外开销。,0,语义一致,dev,extra-verbal
+extra-verbal-0019,上下文切换会带来额外开销。,上下文切换将会带来额外代价。,0,语义一致,dev,extra-verbal
+extra-verbal-0019,上下文切换会带来额外开销。,上下文切换将会带来额外开销。,0,语义一致,dev,extra-verbal
+extra-verbal-0019,上下文切换会带来额外开销。,上下文切换将会造成额外代价。,0,语义一致,dev,extra-verbal
+extra-verbal-0019,上下文切换会带来额外开销。,上下文切换将会造成额外开销。,0,语义一致,dev,extra-verbal
+extra-verbal-0020,主键在表中必须唯一且不能为空。,主键在表中需要唯一且不能为空。,0,语义一致,dev,extra-verbal
+extra-verbal-0021,外连接保留一侧未匹配的行。,外连接保留住一侧未匹配的行。,0,语义一致,train,extra-verbal
+extra-verbal-0022,注意力机制通过加权求和汇总上下文。,注意力机制通过加权求和合并上下文。,0,语义一致,train,extra-verbal
+extra-verbal-0023,虚拟内存允许地址空间超过物理内存。,虚拟内存允许地址空间超出物理内存。,0,语义一致,train,extra-verbal
+extra-verbal-0023,虚拟内存允许地址空间超过物理内存。,虚拟内存支持地址空间超出物理内存。,0,语义一致,train,extra-verbal
+extra-verbal-0023,虚拟内存允许地址空间超过物理内存。,虚拟内存支持地址空间超过物理内存。,0,语义一致,train,extra-verbal

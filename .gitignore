@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.idea/
+.vscode/
+runtime/
+.streamlit/secrets.toml
+.DS_Store
+*.log
+artifacts/nli_structbert/pytorch_model.bin
+artifacts/roberta_semantic/model.safetensors
+data/handwritten_notes/raw/

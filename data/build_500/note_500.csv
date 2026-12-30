@@ -1,0 +1,501 @@
+﻿text,label,group,split
+可运行在低廉商用硬件集群上,知识点,db:第03章 HDFS入门(1):25:可运行在低,train
+1省略连接条件,知识点,db:第9章 Hive（上）(1):23:（1）省略连,test
+酶具有高效性专一性的作用是什么？,问题,synthetic:question:酶具有高效性,train
+hive> show tables,知识点,db:第9章 Hive（上）(1):23:hive> ,train
+68/100,噪声,synthetic:noise:68 / 1,train
+[词汇] considerable | /kənˈsɪdərəbl/ | adj. | 相当大的可观的 | 搭配considerable progress | 例句They have made considerable progress.,知识点,material:cet46_reference:[词汇] c,train
+端口映射,知识点,db:笔记2:19:端口映射,dev
+1写类NewKeyWritable implements WritableComparable<NewKeyWritable>,知识点,db:第9章 Hive（上）(1):23:1，写类Ne,train
+若两个三角形全等，则它们的对应边相等。,知识点,material:textbook:若两个三角形,train
+L2正则化会鼓励参数变得尽可能大,知识点,seed:g54:L2正则化会,dev
+Value,知识点,db:第01章 大数据概论(1):24:Value,train
+2/100,噪声,synthetic:noise:2 / 10,train
+0000000,噪声,db:第01章 大数据概论(1):24:000000,train
+（5）into tabe:表示加载到哪张表,知识点,db:第9章 Hive（上）(1):23:（5）int,train
+日期：202.05.20,噪声,db:笔记1:18:日期：202,train
+SQL主键的值必须唯一的作用是什么？,问题,synthetic:question:SQL主键的,train
+HTTP为什么被称为,噪声,db:笔记1:18:HTTP为什,train
+【】,噪声,synthetic:noise:【】,train
+两个奇数的和一是偶数是什么？,问题,synthetic:question:两个奇数的和,train
+DELETE,知识点,db:笔记1:18:DELETE,train
+这些海量数据一般存储在Hadoop分布式文件系统之上，Hive可以将其上的数据文件映射为一张数据库表，赋予数据一种表结构。,知识点,db:第9章 Hive（上）(1):23:这些海量数据,test
+hive -f /usr/local/Cellar/hive/datas/hive.sql,知识点,db:第9章 Hive（上）(1):23:hive -,train
+如果相同名字的表已经存在，则抛出异常；,知识点,db:第9章 Hive（上）(1):23:如果相同名字,train
+distribute by 类似 MR 中 partitin （自定义分区），进行分区，结合 sort by 使用。,知识点,db:第9章 Hive（上）(1):23:distri,train
+1.HTTP是什么,知识点,db:笔记1:18:1.HTTP,test
+Python列表是可变的是什么？,问题,synthetic:question:Python,test
+首先，要注意使用这种复制的方式创建的表只复制表结构，不复制表中的数据，比如参照dajiangtai数据库中的student_manager表的结构创建表名为student_copy的数据表，具体命令为create table if not exists student_copy LIKE dajiangtai.student_manager; 命令执行结果如下所示。,知识点,db:第9章 Hive（上）(1):23:首先，要注意,train
+处理速度快Velocity,知识点,db:第01章 大数据概论(1):24:处理速度快(,train
+Dijkstra算法的适用前是各条边的权重都大于等于零。,知识点,seed:g36:Dijkst,train
+HTTP的作用是什么？,问题,db:笔记1:18:HTTP的作,dev
+两个三角形全等是什么？,问题,synthetic:question:两个三角形全,train
+广度优先搜索通常借助列实现的作用是什么？,问题,synthetic:question:广度优先搜索,dev
+表示……的数量作主语时谓语动词用单数,知识点,template:cet_dictionary_template:表示“……的,dev
+UDP是无连接的传输层协议有哪些特点？,问题,synthetic:question:UDP是无连,train
+数据格式|用户定义|系统决定,知识点,db:第9章 Hive（上）(1):23:数据格式 |,train
+-68-,噪声,synthetic:noise:- 68 -,train
+7:7,噪声,synthetic:noise:7:7,test
+每一个数据块又保存有多个副本,知识点,db:第03章 HDFS入门(1):25:每一个数据,train
+两个事件互斥有哪些特点？,问题,synthetic:question:两个事件互斥,train
+小文件会给Hadoop的扩展性和性能带来严重问题,知识点,db:第03章 HDFS入门(1):25:小文件会给,dev
+502 Bad Gateway,知识点,db:笔记1:18:502 Ba,train
+物体做匀速直线运时的作用是什么？,问题,synthetic:question:物体做匀速直,train
+若函数f在区间I上可导且f'(x>0，则f在区间I上单调递增。,知识点,material:notes:若函数f在区,train
+队列是一种先进先出的线性表的作用是什么？,问题,synthetic:question:队列是一种先,train
+3)另启动一个窗口开启hive,知识点,db:第9章 Hive（上）(1):23:3) 另启动,train
+一个分布式文件系统，由很多服务器联合起来实现其功能。,知识点,db:第03章 HDFS入门(1):25:一个分布式,train
+的中人型他,知识点,db:2:20:的中人型他,train
+精确率衡量所有被预测为正例的样本中实际为正例的比例,知识点,seed:g45:精确率衡量所,train
+块设置多大最合适？,问题,db:第03章 HDFS入门(1):25:块设置多大最,train
+三角形的内角和等于180°有哪些特点？,问题,synthetic:question:三角形的内角,train
+68 / 100,噪声,synthetic:noise:68 / 1,train
+课题内网穿透,噪声,db:笔记2:19:课题：内网穿,dev
+哈希表在理想情况下的作用是什么？,问题,synthetic:question:哈希表在理想,train
+function hive_stop(),知识点,db:第9章 Hive（上）(1):23:functi,test
+总体方差计算中有哪些特点？,问题,synthetic:question:总体方差计算,train
+第 12 页,噪声,synthetic:noise:第 12 页,train
+计数排序在最坏情况下至少需要Ω(nlogn)次比较。,知识点,seed:g38:计数排序在最,test
+TCP不提供可靠传输，也不保证数据按序到达。,知识点,seed:g30:TCP不提供,train
+（1）where后面不能写分组函数，而having后面可以使用分组函数。,知识点,db:第9章 Hive（上）(1):23:（1）whe,train
+§DataNode在本地文件系统存储文件块数据以及块数据的校验,知识点,db:第03章 HDFS入门(1):25:§DataN,train
+第 7 页,噪声,synthetic:noise:第 7 页,train
+（2）local:表示从本加载数据到 hive 表；,知识点,db:第9章 Hive（上）(1):23:（2）loc,train
+常用的存储文件类型：SEQUENCEFILE（二进制序列文件）、TEXTFILE（文本）、RCFLE（列 式存储格式文件）如果文件数据是纯文本，可以使用 STORED AS TEXTFILE。,知识点,db:第9章 Hive（上）(1):23:常用的存储文,train
+9,噪声,ocr:19:9,train
+（4）反映历史变化：指通过这些信息，对企业的发展历程和未来趋势做出定量分析预测。,知识点,db:第9章 Hive（上）(1):23:（4）反映历,train
+大数据应用场景,知识点,db:第01章 大数据概论(1):24:大数据应用场,dev
+"15,000",噪声,"db:第01章 大数据概论(1):24:15,000",train
+牛顿第一定律出是什么？,问题,synthetic:question:牛顿第一定律,dev
+哈希表发生冲时是什么？,问题,synthetic:question:哈希表发生冲,test
+frp,噪声,ocr:19:frp,train
+4在 hive cli 命令窗口中如何查看 hdfs 文件系统 hivedefault>dfs -ls /,知识点,db:第9章 Hive（上）(1):23:4）在 hi,train
+数据仓库（Data Warehouse）是一个面向主题的（Subject Oriented）、集成的（Integrate）、相对稳定的（Non-Volatile）、反映历史变化（Time Variant）的数据集合，用于支持管理决策。,知识点,db:第9章 Hive（上）(1):23:数据仓库（D,train
+hive dashuju> truncate table student,知识点,db:第9章 Hive（上）(1):23:hive (,dev
+为存储和处理超大件的需求而开发的,知识点,db:第03章 HDFS入门(1):25:为存储和处,train
+2）所有的数据都是存储在 Haoop 分布式文件系统中 。,知识点,db:第9章 Hive（上）(1):23:2）所有的数,train
+二叉搜索树中有哪些特点？,问题,synthetic:question:二叉搜索树中,train
+STRUCT | 一组命名的字段字段类型可以不同 | Structa110,知识点,db:第9章 Hive（上）(1):23:STRUCT,dev
+- 45 -,噪声,synthetic:noise:- 45 -,train
+无论学术界商界还是政府所,知识点,db:第01章 大数据概论(1):24:无论学术界、,train
+二叉搜索树中，左子树所有节点的值都不小于根节点的值。,知识点,seed:g18:二叉搜索树中,train
+递归通常实现广度优先搜索，队列实现深度优先搜索。,知识点,seed:g35:递归通常实现,dev
+LOCATION ‘表管理的数据的路径’;,知识点,db:第9章 Hive（上）(1):23:LOCATI,test
+§ 如果Linux系统用户zhangsan使用hadoop命令创建一个文件那么这个文件在HDFS中owner是,知识点,db:第03章 HDFS入门(1):25:§ 如果Li,train
+setmapreduce.job.reduces=3;,知识点,db:第9章 Hive（上）(1):23:set ma,train
+目前，大部分数据仓库还是用关系数据库管理系统来管理的。,知识点,db:第9章 Hive（上）(1):23:目前，大部分,train
+大数据是不可逆的浪潮,知识点,db:第01章 大数据概论(1):24:大数据是不可,train
+distributeby类似MR中partition（自定义分区），进行分区，结合sortby使用。,知识点,db:第9章 Hive（上）(1):23:distri,train
+23,噪声,ocr:20:23,train
+第三章课堂笔记,知识点,material:notes:第三章课堂笔,train
+即查找到目标bock的时间为,知识点,db:第03章 HDFS入门(1):25:即查找到目标,dev
+Python字典中的值须可哈希且不能重复。,知识点,seed:g22:Python,train
+2均提供统一管理能力,知识点,db:2:20:2均提供统一,train
+哈希表发生冲突的作用是什么？,问题,synthetic:question:哈希表发生冲,test
+root,知识点,db:第03章 HDFS入门(1):25:root,train
+零售： 分析用户消费习惯，为户购买商品提供方便，从而提,知识点,db:第01章 大数据概论(1):24:零售： 分析,train
+1对id字段列重命名添加注释修改字段在表中的位置,知识点,db:第9章 Hive（上）(1):23:1）对id字,dev
+[搭配]beaccustomedtodoingsth.|-|phrase|习惯于做某事|结构：beaccustomedto+动词原形|例句：Sheisaccustomedtogetupearly.,知识点,material:cet46_notes:[搭配] b,train
+client,知识点,db:第03章 HDFS入门(1):25:client,dev
+上云/#移,噪声,ocr:20:上云/#移,train
+副本存放在那些DataNode上由NamNode来控制，根据全局情况做出块放置决,知识点,db:第03章 HDFS入门(1):25:副本存放在,train
+将如下代码复制进去：,知识点,db:第9章 Hive（上）(1):23:将如下代码复,test
+Python列表是可变的的作用是什么？,问题,synthetic:question:Python,test
+利用一台具有公网IP的服务器作为中转，将外网请求,知识点,db:笔记2:19:利用一台具有,train
+BigDataLandscapeversionZ.u,知识点,db:第01章 大数据概论(1):24:BigDat,train
+8,噪声,ocr:19:8,train
+刘文正18674835968,知识点,db:第01章 大数据概论(1):24:刘文正 18,test
+字段名2 INT COMMENT ‘字段注释’）,知识点,db:第9章 Hive（上）(1):23:字段名2 I,train
+队列是一种先进先出线性表有哪些特点？,问题,synthetic:question:队列是一种先,train
+pid=$ps -ef 2>/dev/null | grep -v grep | grep -i $1 | awk {print $2},知识点,db:第9章 Hive（上）(1):23:pid=$(,train
+HTTP默认使用80端口有哪些特点？,问题,synthetic:question:HTTP默认,train
+物体做匀速直线运动时加速度不一定等于0,知识点,seed:g23:物体做匀速直,dev
+深度优先搜索既不能使栈，也不能使用递归。,知识点,seed:g35:深度优先搜索,dev
+create table 500w(,知识点,db:第9章 Hive（上）(1):23:create,test
+价值密度低商业价值高,知识点,db:第01章 大数据概论(1):24:价值密度低，,train
+2）“-f”执行脚中 sql 语句,知识点,db:第9章 Hive（上）(1):23:2）“-f”,train
+两个事件互斥作用是什么？,问题,synthetic:question:两个事件互斥,train
+SQL中的主键可以为空，但必须唯一。,知识点,material:notes:SQL中的主,train
+1）“-e”不进入 hive 的交互窗口执行 sql 语句,知识点,db:第9章 Hive（上）(1):23:1）“-e”,train
+故宫博物院,知识点,db:第01章 大数据概论(1):24:故宫博物院,test
+在二次函数y=kx+b中，当>0时，y随x的增大而增大。,知识点,seed:g15:在二次函数y,train
+abandon的词性和主要含义是（）,知识点,template:cet_exam_template:abando,train
+ReLU只有在输入全部为正数时才保留输入,知识点,seed:g44:ReLU只有,train
+二叉搜索树中，左子树所有节的值都小于等于根节点的值。,知识点,material:notes:二叉搜索树中,train
+直接映射,知识点,db:笔记2:19:直接映射,train
+Match,知识点,db:第01章 大数据概论(1):24:Match,train
+东晓景村,知识点,db:第01章 大数据概论(1):24:东晓景村,train
+1，国家在2017年才开设大数据课,知识点,db:第01章 大数据概论(1):24:1，国家在2,dev
+当物体保持匀速直线运动时其加速度为0,知识点,seed:g23:当物体保持匀,train
+2查询工资在 500 到 1000 的员工信息,知识点,db:第9章 Hive（上）(1):23:（2）查询工,train
+hive(dashuju)>selectsum(sal)sum_salfromemp;,知识点,db:第9章 Hive（上）(1):23:hive (,dev
+哈希表在理想情况下是什么？,问题,synthetic:question:哈希表在理想,train
+RecordeFuture,知识点,db:第01章 大数据概论(1):24:Record,train
+"rankint,",知识点,db:第9章 Hive（上）(1):23:rank i,dev
+若事件A和事件B相互独立，则P(AB)>P(A)P(B)。,知识点,seed:g19:若事件A和事,train
+10.71%,噪声,db:第01章 大数据概论(1):24:10.71%,train
+Order By：全局排序，只有一个 Reducer,知识点,db:第9章 Hive（上）(1):23:Order ,test
+DNS固定使用端口123完成域名解析,知识点,seed:g32:DNS固定使,test
+（3）相对稳定：指一旦某个数据进入据仓库以后只需要定期的加载、刷新。,知识点,db:第9章 Hive（上）(1):23:（3）相对稳,dev
+笔记栏（记录）,噪声,db:笔记2:19:笔记栏（记录,train
+Python中的列表是可变的有哪些特点？,问题,synthetic:question:Python,test
+（如：Web）,知识点,db:笔记2:19:（如：eb）,test
+DNS的主要作用是把IP地址解析为域名而不是解析域名,知识点,seed:g32:DNS的主要,train
+"hive (dashuju)> select e.empno, e.ename, d.deptno rom emp e left join dept d on e.deptno = d.deptno;",知识点,db:第9章 Hive（上）(1):23:hive (,dev
+沟通的共同语言负责,噪声,db:笔记1:18:沟通的“共同,train
+对块进行抽象会带来的好处,知识点,db:第03章 HDFS入门(1):25:对块进行抽,train
+不一定,噪声,ocr:19:不一定,train
+隔离性要求所有并发事务必须同时读写同一份未提交数据。,知识点,seed:g27:隔离性要求所,dev
+HTTP默认使用8080端口，TTPS默认使用8443端口。,知识点,seed:g33:HTTP默认,train
+安全,噪声,ocr:18:安全,train
+第二块：不同Rack(机架)的某个DataNode上存储一个,知识点,db:第03章 HDFS入门(1):25:第二块：不同,test
+多分类模型常用Softmax将输出分数转换成各类别概率,知识点,seed:g60:多分类模型常,train
+隔离性要求所有并发事务必须同时读写同一份未提交数据,知识点,seed:g27:隔离性要求所,dev
+load data local inpath '/Users/liuwenzheng/shiyan_map/hive/chaxun/yuangong.txt' into table emp;,知识点,db:第9章 Hive（上）(1):23:load d,train
+22,噪声,ocr:20:22,train
+NewSQLDatabases,知识点,db:第01章 大数据概论(1):24:NewSQL,train
+Softmax通常用于把多个类别的得分转换为概率分布,知识点,seed:g60:Softma,train
+RIRSONING,知识点,db:第01章 大数据概论(1):24:RIRSON,train
+Python元组不可变的是什么？,问题,synthetic:question:Python,test
+任意三角形的三个内相加都是180度。,知识点,material:notes:任意三角形的,train
+17.66%,噪声,db:第01章 大数据概论(1):24:17.66%,train
+酶具有高效性、专一性是什么？,问题,synthetic:question:酶具有高效性,train
+4#1.传统堪础架构人改绝做与数据中心,知识点,db:2:20:4#1.传统,train
+二叉搜索树中右子树所有节点的值都小于根节点的值,知识点,seed:g18:二叉搜索树中,train
+酶具有高效性和专一性，并且以在高温高压下保持活性。,知识点,seed:g17:酶具有高效性,train
+"[ ""$server2pid"" ] && kill $server2pid || echo ""HiveServer2 服务未启动""",知识点,"db:第9章 Hive（上）(1):23:[ ""$se",train
+哈希表发生冲突时有哪些特点？,问题,synthetic:question:哈希表发生冲,test
+§如果计算后的checksum，与block创建时值不一样，说明该block已经损坏。,知识点,db:第03章 HDFS入门(1):25:§如果计算后,train
+（每个Block占元据150byte）,知识点,db:第03章 HDFS入门(1):25:（每个Blo,train
+load data local inpath '/Users/liuwenzheng/shiyn_map/hive/chaxun/bumen.txt' into table bumen;,知识点,db:第9章 Hive（上）(1):23:load d,train
+只有树结构才能使用栈或递归实现深度优先搜索,知识点,seed:g35:只有树结构才,dev
+由哪些,噪声,synthetic:noise:由哪些,train
+[词汇] economic | /ˌiːkəˈnɒmɪk/ | adj. | 节约的；经济实惠的 | 搭配：economic development | 例句：The country has achieved economic growth.,知识点,material:cet46_notes:[词汇] e,train
+§SecondaryNameNode,知识点,db:第03章 HDFS入门(1):25:§Secon,test
+HTTP状态码有哪些？,问题,db:笔记1:18:HTTP状态,train
+flushprivileges;,知识点,db:第9章 Hive（上）(1):23:flush ,train
+打车约46元途径京承高速公路三环,知识点,db:第01章 大数据概论(1):24:打车约46元,train
+自古不变的真：先入行者,知识点,db:第01章 大数据概论(1):24:自古不变的真,train
+Export导到HDFS上,知识点,db:第9章 Hive（上）(1):23:Export,train
+<name>hive.cli.print.header</name>,知识点,db:第9章 Hive（上）(1):23:<name>,test
+3,噪声,ocr:19:3,train
+重视数据吞吐量而不是数据访问的反应速度,知识点,db:第03章 HDFS入门(1):25:重视数据吞,train
+欠拟合表现为训练集误差较低，而在未见数据上表现较差。,知识点,seed:g48:欠拟合表现为,train
+be accustomed to + V-ing,知识点,template:cet_dictionary_template:be acc,test
+栈是一种后进先出的性表的作用是什么？,问题,synthetic:question:栈是一种后进,test
+牛顿第一定律指的作用是什么？,问题,synthetic:question:牛顿第一定律,dev
+Kitenga,知识点,db:第01章 大数据概论(1):24:Kiteng,train
+HDFS为了做到可靠性（reliability）创建了多份数据块（计算节,知识点,db:第03章 HDFS入门(1):25: HDFS,train
+3secondarynamenode从namenode获得fsimage和edits通过http,知识点,db:第03章 HDFS入门(1):25:(3seco,train
+n根据IDC作出的估测数据一直都在以每年50%的速度增长也,知识点,db:第01章 大数据概论(1):24:n根据IDC,dev
+HAVING只能在语句没有GROUP BY时使用,知识点,seed:g28:HAVING,train
+比如通过ADD COLUMNS命令为student01表添加grade和class两个列，具体命令为ALTER TABLEstudent01 ADD COLUMNS(grade STRING，class STRING);命令执行结果如下所示。,知识点,db:第9章 Hive（上）(1):23:比如通过AD,train
+§Web界面,知识点,db:第03章 HDFS入门(1):25:§eb界面,train
+NameNode注册,知识点,db:第03章 HDFS入门(1):25:NameNo,train
+A. adj. 放弃；抛弃|B. v. 放弃；抛弃|C. n. 影响；结果|D. v. 提高；筹集,知识点,template:cet_exam_template:A. adj,dev
+"10,000",噪声,"db:第01章 大数据概论(1):24:10,000",test
+所有线性表都按照先先出的方式操作。,知识点,seed:g06:所有线性表都,train
+牛顿第一定律指出的作用是什么？,问题,synthetic:question:牛顿第一定律,dev
+（1）HQL语言大小写不敏感。,知识点,db:第9章 Hive（上）(1):23:（1）HQL,train
+editlog.new,知识点,db:第03章 HDFS入门(1):25:editlo,train
+无论样本方差还是总体方差分母都必须使用n-1。,知识点,seed:g16:无论样本方差,train
+函数f在区间I上可导且f有哪些特点？,问题,synthetic:question:函数f在区间,train
+2集成指对原有分散的数据库数据经过系统加工整理消除源数据中的不一致性,知识点,db:第9章 Hive（上）(1):23:（2）集成：,train
+数据存储位置 | HDFS | Raw Device或者本地FS,知识点,db:第9章 Hive（上）(1):23:数据存储位置,train
+利用一台具有公网IP的服务器作为中转将外网请求,知识点,db:笔记2:19:利用一台具有,train
+Python列表是不可变象，而元组可以原地修改。,知识点,seed:g40:Python,train
+hive> sho tables;,知识点,db:第9章 Hive（上）(1):23:hive> ,train
+第75页,知识点,db:第9章 Hive（上）(1):23:第75页,train
+答案：略,噪声,synthetic:noise:答案：略,train
+（此处省略）,噪声,synthetic:noise:（此处省略）,train
+是怎样的？,问题,db:笔记2:19:是怎样的？,test
+ppid=$(netstat -nltp 2>/dev/null | grep 2 | awk '{print $7}' | cut -d '/' -f 1),知识点,db:第9章 Hive（上）(1):23:ppid=$,train
+三角形的内角和大于等于180°,知识点,seed:g02:三角形的内角,train
+"hiredate string,sal double,comm double,deptno int)",知识点,db:第9章 Hive（上）(1):23:hireda,train
+Python元组是不可变的有哪些特点？,问题,synthetic:question:Python,test
+uSciDB,知识点,db:第01章 大数据概论(1):24:uSciDB,train
+三角形的内角和等180°是什么？,问题,synthetic:question:三角形的内角,train
+[ $metapid ] && kill $metapid || echo Metastore 服务未启动,知识点,"db:第9章 Hive（上）(1):23:[ ""$me",train
+§HDFS的权限目的：阻止好人做错事，而不是阻止坏人做坏事。,知识点,db:第03章 HDFS入门(1):25:§ HDFS,train
+物体做匀速直线运动时的作用是什么？,问题,synthetic:question:物体做匀速直,train
+n 非结构化信息正在以15倍于结构化信息的速率增长,知识点,db:第01章 大数据概论(1):24:n 非结构化,dev
+DNS固定使用端口23完成域名解析。,知识点,seed:g32:DNS固定使,test
+14.“云化“转型的要点人从资源孤岛到真已资源池化,知识点,db:2:20:14.“云化,train
+第7页,噪声,synthetic:noise:第 7 页,train
+"50,000",噪声,"db:第01章 大数据概论(1):24:50,000",train
+Softmax会把所有类别得分变成彼此相等且总和为2的数值。,知识点,seed:g60:Softma,train
+5.HTTP 响应Response）,知识点,db:笔记1:18:5.HTTP,test
+Content-Typ:text/html,知识点,db:笔记1:18:Conten,dev
+HTTP是Web世界最基础的通信协议，负责浏览器与服务器之间的数据交换。,知识点,db:笔记1:18:HTTP是e,test
+你正在风口,知识点,db:第01章 大数据概论(1):24:你正在风口,train
+副本存放在那些DataNode上由NameNode来控制根据全局情况做出块放置决,知识点,db:第03章 HDFS入门(1):25:副本存放在,train
+"hive(dashuju)>select*fromempwheresalIN(1500,5000);",知识点,db:第9章 Hive（上）(1):23:hive (,dev
+两个奇数的和一定是数的作用是什么？,问题,synthetic:question:两个奇数的和,train
+√灵活,噪声,ocr:18:√灵活,train
+"STRING | 字符串 ‘djt',""djt""",知识点,db:第9章 Hive（上）(1):23:STRING,train
+P.68,噪声,synthetic:noise:P.68,train
+237,噪声,ocr:20:237,test
+"[ ""$metapid"" ] && kill $metapid || echo ""Metastore 服务未启动""",知识点,"db:第9章 Hive（上）(1):23:[ ""$me",train
+n 数据量已经达到PB-＞EB级-＞ZB级,知识点,db:第01章 大数据概论(1):24:n 数据量已,train
+若两个事件互斥，则它们的交集为空集。,知识点,material:textbook:若两个事件互,train
+类别极不平衡的数据集上有哪些特点？,问题,synthetic:question:类别极不平衡,test
+光在真空中的传播速度约3×10^7米每秒。,知识点,seed:g10:光在真空中的,train
+在一次函数y=kx+b中当k>0时y随x的增大而增大,知识点,seed:g15:在一次函数y,test
+[词汇] abandon | /əˈbændən/ | adj. | 放弃；抛弃 | 搭配：abandon a plan | 例句：He abandoned the plan.,知识点,material:cet46_notes:[词汇] a,dev
+<!-- 指定 hiveservr2 连接的 host -->,知识点,db:第9章 Hive（上）(1):23:<!-- 指,train
+④浏览器发送HTTP请求,知识点,db:笔记1:18:④浏览器发送,train
+如果两个整数都是奇数那么它们的和是偶数,知识点,seed:g04:如果两个整数,test
+见下页,噪声,synthetic:noise:见下页,train
+Block,知识点,db:第03章 HDFS入门(1):25:Block,dev
+一个文件的大小可以大于网络中任意一个磁盘的容量,知识点,db:第03章 HDFS入门(1):25:一个文件的,dev
+提交数据,知识点,db:笔记1:18:提交数据,train
+26,噪声,ocr:20:26,train
+展现出5年前的超计算机的能力。,知识点,db:第01章 大数据概论(1):24:展现出5年前,dev
+③空行,噪声,ocr:18:③空行,train
+Python列表可变的是什么？,问题,synthetic:question:Python,test
+梯度下降的更新方向与梯度方向相反即沿着负梯度移动,知识点,seed:g51:梯度下降的更,train
+总体方差计算中作用是什么？,问题,synthetic:question:总体方差计算,train
+Python中的列表不是可的，元组也不是不可变的。,知识点,seed:g08:Python,dev
+酶具有高效性、专性有哪些特点？,问题,synthetic:question:酶具有高效性,train
+TCP提供面向连接的可靠字节流传输服务,知识点,seed:g30:TCP提供面,train
+√可扩展,噪声,ocr:18:√可扩展,train
+"150,000",噪声,"db:第01章 大数据概论(1):24:150,00",dev
+<>,噪声,ocr:19:<>,test
+"<?xml verson=""1.0""?>",知识点,db:第9章 Hive（上）(1):23:<?xml ,train
+学习率过大时是什么？,问题,synthetic:question:学习率过大时,train
+0NameNode在启动时会自进入安全模式，也可以手动进入。,知识点,db:第03章 HDFS入门(1):25:0NameN,train
+CREATE [EXTERNAL] TABLE [F NOT EXISTS] table_name,知识点,db:第9章 Hive（上）(1):23:CREATE,train
+-23-,噪声,synthetic:noise:- 23 -,train
+样本方差计算中是什么？,问题,synthetic:question:样本方差计算,test
+在类别完全均衡的数据集上准确率一定产生误导,知识点,seed:g56:在类别完全均,test
+1．Hive的优点,知识点,db:第9章 Hive（上）(1):23:1．Hive,train
+1)根据查询结果创建表（查询的结果会添加到新创建的表中）,知识点,db:第9章 Hive（上）(1):23:1) 根据查,train
+CET-4/6高频词汇与语法参考示例,知识点,material:cet46_reference:CET-4/,train
+只要堆叠多层线性变换不加入激活函数也一定能学习非线性关系,知识点,seed:g43:只要堆叠多层,train
+精确率的计算公式是TP/(TP+FN)。,知识点,seed:g45:精确率的计算,train
+sleep2,知识点,db:第9章 Hive（上）(1):23:sleep ,test
+48分钟|18.6公里12个红绿灯,知识点,db:第01章 大数据概论(1):24:48分钟|1,train
+HTTP工作在哪一层？,问题,db:笔记1:18:HTTP工作,train
+load data local inpath /Users/liuwenzheng/shiyan_map/hive/chaxun/bumen.txt into table bumen,知识点,db:第9章 Hive（上）(1):23:load d,train
+§检测和快速恢复硬件故障,知识点,db:第03章 HDFS入门(1):25:§检测和快速,train
+1）对id字段（列）重命名，添加注释、修改字段在表中的位置,知识点,db:第9章 Hive（上）(1):23:1）对id字,dev
+总体方差计算中的作用是什么？,问题,synthetic:question:总体方差计算,train
+第三块：在该机器的同一个Rck下的某台机器上存储最后,知识点,db:第03章 HDFS入门(1):25:第三块：在该,train
+HDFS块默大小为128M,知识点,db:第03章 HDFS入门(1):25:HDFS块,train
+"然后通过命令实现将id字段重命名为uid，修改id字段的注释为“the unique id”,把id字段的位置放在name字段之后。",知识点,db:第9章 Hive（上）(1):23:然后通过命令,train
+解决方式：在hadoop的配置文件core-site.xml增加如下配置重启hdfs，其中“liuwenzheng”是连接beeline的用户。,知识点,db:第9章 Hive（上）(1):23:解决方式：在,train
+"hive (default)> insert overwrite table student select id, name from student;",知识点,db:第9章 Hive（上）(1):23:hive (,dev
+如何选择合适的内网,知识点,db:笔记2:19:如何选择合适,train
+4Value低价值密度,知识点,db:第01章 大数据概论(1):24:4，Valu,train
+若物体不受外力，它将维静止或匀速直线运动。,知识点,seed:g11:若物体不受外,train
+日期：202.05.1,噪声,synthetic:noise:日期：202,train
+分类模型的精确率等于真正例数以真正例数与假负例数之和。,知识点,seed:g46:分类模型的精,test
+splunk>,知识点,db:第01章 大数据概论(1):24:splunk,test
+经过池化以后特征图的高度和宽度一般会变小,知识点,seed:g53:经过池化以后,train
+模型在训练数据上表现很好，但泛化到样本时效果明显下降，就是过拟合。,知识点,seed:g48:模型在训练数,train
+5. No sooner had he arrived ________ the meeting began.,知识点,material:cet46_exam:5. No ,dev
+1先切换到要查看的那个数据库比如use dajiangtai然后再使用show tables,知识点,db:第9章 Hive（上）(1):23:1）先切换到,train
+"[(col_namedata_type[COMMENTcol_comment],...)]",知识点,db:第9章 Hive（上）(1):23:[(coln,dev
+参数共享与局部连接是卷积神经网络降低参数数量的重要机制。,知识点,seed:g52:参数共享与局,train
+14.云化转型的要点人从资源孤岛到真已资源池化,知识点,db:2:20:14.“云化,train
+1.件为云Stack交付核式运用于数据要求本地化存确,知识点,db:2:20:1.件为云S,train
+HDFS将每个文件存储成块（Block）序列,知识点,db:第03章 HDFS入门(1):25: HDFS,train
+而方法一需要重启HDFS系统才能生效。,知识点,db:第03章 HDFS入门(1):25:而方法一需要,train
+资深码农眼中大数据技术,知识点,db:第01章 大数据概论(1):24:资深码农眼中,train
+手机QQ购物,知识点,db:第01章 大数据概论(1):24:手机QQ购物,train
+[句型] It is + adj. + for sb. + to do sth. | - | sentence pattern | 表示“对某人来说做某事是……的” | 结构：Itis important for students to take notes. | 例句：It is important for students to take notes.,知识点,material:cet46_reference:[句型] I,train
+2基本模式插入根据单张表查询结果,知识点,db:第9章 Hive（上）(1):23:2）基本模式,test
+两个三角形全等的作用是什么？,问题,synthetic:question:两个三角形全,train
+2. She is accustomed to ________ get up early.,知识点,material:cet46_exam:2. She,dev
+日期2024.05.1,噪声,synthetic:noise:日期：202,train
+17.04%,噪声,db:第01章 大数据概论(1):24:17.04%,dev
+RecordedFuture,知识点,db:第01章 大数据概论(1):24:Record,train
+hiveservices.sh status,知识点,db:第9章 Hive（上）(1):23:hivese,train
+满外连接将会返回所有表中符合 WHERE 语句条件的所有记录,知识点,db:第9章 Hive（上）(1):23:满外连接：将,test
+第91页,知识点,db:第9章 Hive（上）(1):23:第91页,train
+两个事件互斥哪些特点？,问题,synthetic:question:两个事件互斥,train
+ApplicationServiceProviders,知识点,db:第01章 大数据概论(1):24:Applic,train
+无论学术界、商还是政府，所,知识点,db:第01章 大数据概论(1):24:无论学术界、,train
+datasporal,知识点,db:第01章 大数据概论(1):24:datasp,train
+无状态协议？,问题,db:笔记1:18:无状态协议？,train
+hive(dashuju)>selectcount(*)cntfromemp;,知识点,db:第9章 Hive（上）(1):23:hive (,dev
+HTTP默认使用8端口的作用是什么？,问题,synthetic:question:HTTP默认,train
+类别极不平衡的数据集上的作用是什么？,问题,synthetic:question:类别极不平衡,test
+分类模型的召回率等于真正例数乘真正例与假负例之和,知识点,seed:g46:分类模型的召,train
+多分类模型常用Softmax将输出分数转换成各类别概率。,知识点,seed:g60:多分类模型常,train
+数据仓库的出现，并是要取代数据库。,知识点,db:第9章 Hive（上）(1):23:数据仓库的出,train
+Dataxu,知识点,db:第01章 大数据概论(1):24:Dataxu,train
+房产：大数据全面助力房地产行业，打造精准投策与营销，选出更合适,知识点,db:第01章 大数据概论(1):24:房产：大数据,train
+P.45,噪声,synthetic:noise:P.45,train
+一个Block,知识点,db:第03章 HDFS入门(1):25:一个Bloc,train
+主要组件功能,噪声,db:第03章 HDFS入门(1):25:主要组件功能,train
+云原生,噪声,ocr:20:云原生,train
+准确率是精确率和召率的调和平均数。,知识点,seed:g47:准确率是精确,train
+133.65%,噪声,db:第01章 大数据概论(1):24:133.65,train
+3DBS对象<存下.,知识点,db:2:20:3、DBS(,train
+b) 创建表，并指定 hdfs 上的位置,知识点,db:第9章 Hive（上）(1):23:b) 创建表,train
+Python列表中的元素不能重复。,知识点,seed:g42:Python,test
+Precision的计算公式是TP/TP+FP,知识点,seed:g45:Precis,train
+人三大使能：AI/据/应用使能,知识点,db:2:20:人三大使能：,train
+- 2 -,噪声,synthetic:noise:- 2 -,train
+2.Hive产生的背景,知识点,db:第9章 Hive（上）(1):23:2. Hiv,train
+酶具有高效性、专一性的作用是什么？,问题,synthetic:question:酶具有高效性,train
+哈希表发生冲突时的作用是什么？,问题,synthetic:question:哈希表发生冲,test
+4求工资的总和sum,知识点,db:第9章 Hive（上）(1):23:4）求工资的,train
+较高,噪声,ocr:19:较高,train
+HTTP属于：应用层,知识点,db:笔记1:18:HTTP属于,train
+ReLU激活函数会负数输入变为1。,知识点,seed:g44:ReLU激活,train
+酶具有高效性、专性的作用是什么？,问题,synthetic:question:酶具有高效性,train
+只有英文文本需要词元化，文文本不能进行词元化。,知识点,seed:g64:只有英文文本,train
+哈希表在理想情况下有哪些特点？,问题,synthetic:question:哈希表在理想,train
+打车约46元途径：京承高速公路、三环,知识点,db:第01章 大数据概论(1):24:打车约46元,train
+打车约43元途径：北苑路、三环,知识点,db:第01章 大数据概论(1):24:打车约43元,train
+InfiniDB,知识点,db:第01章 大数据概论(1):24:Infini,dev
+①,噪声,synthetic:noise:①,train
+事件A和事件B相互独立是什么？,问题,synthetic:question:事件A和事件,train
+D. v. 提高,知识点,material:cet46_exam:D. v. ,train
+[词汇]considerable|/kənˈsɪdərəbl/|adj.|相当大的；可观的|搭配：considerableprogress|例句：Theyhavemadeconsiderableprogress.,知识点,material:cet46_reference:[词汇] c,train
+两个奇数的和一定是偶数有哪些特点？,问题,synthetic:question:两个奇数的和,train
+如果数据需要压缩，使用STOREDASSEQUENCEFILE。,知识点,db:第9章 Hive（上）(1):23:如果数据需要,train
+解析be accustomed to后接动词-ing形式,知识点,material:cet46_exam:解析：be ,train
+学习率过大不会导致参数更新振荡或发散。,知识点,seed:g62:学习率过大不,train
+第 68 页,噪声,synthetic:noise:第 68 页,dev
+隔离性要求所有并发事务必须时读写同一份未提交数据。,知识点,seed:g27:隔离性要求所,dev
+8. Hive整个创建表的过程,知识点,db:第9章 Hive（上）(1):23:8. Hiv,train
+正则化通常通过限制模型复杂度来降低过拟合风险,知识点,seed:g49:正则化通常通,train
+bin/beeline -u jdbchive2//master10000 -n liuwenzheng此时若连接不上请看下一页,知识点,db:第9章 Hive（上）(1):23:bin/be,test
+1.常见数据表类型,知识点,db:第9章 Hive（上）(1):23:1.常见数据,test
+GREENPLUM.,知识点,db:第01章 大数据概论(1):24:GREENP,train
+MAPR,知识点,db:第01章 大数据概论(1):24:MAPR,train
+若两个三角形全等则它们的对应边不一定相等,知识点,seed:g03:若两个三角形,train
+ETL工程师（数据,知识点,db:第01章 大数据概论(1):24:ETL工程师,train
+沟通的“共同言”，负责,噪声,db:笔记1:18:沟通的“共同,train
+23/100,噪声,synthetic:noise:23 / 1,train
+（3）所有表中所有行互相连接,知识点,db:第9章 Hive（上）(1):23:（3）所有表,train
+类别极不平衡的数据集上是什么？,问题,synthetic:question:类别极不平衡,test
+2直接使用命令show tables in dajiangtai //即在命令中指定你要查看的数据库名称,知识点,db:第9章 Hive（上）(1):23:2）直接使用,train
+UDP是无连接的传输层协议是什么？,问题,synthetic:question:UDP是无连,train
+文件操作，NameNode负责文件数据的操作，DataNode负责处理,知识点,db:第03章 HDFS入门(1):25:文件操作，,test
+哈希表在理想情况下平均查找时间复杂度不是O1,知识点,seed:g21:哈希表在理想,dev
+（2）计算 emp 每个门中每个岗位的最高薪水,知识点,db:第9章 Hive（上）(1):23:（2）计算 ,dev
+SQL主键的值必须唯一并且不能为NULL。,知识点,seed:g29:SQL主键的,train
+B.v.放弃；,知识点,material:cet46_exam:B. v. ,train
+"hive (dashuju)> select * from emp where deptno not IN(30, 20);",知识点,db:第9章 Hive（上）(1):23:hive (,dev
+2017.03-2020.06 国防科技大学 计算机学院,知识点,db:第01章 大数据概论(1):24:2017.0,test
+3. Hive安装mysql 5.0,知识点,db:第9章 Hive（上）(1):23:3. Hiv,dev
+科目：计算机网络,噪声,db:笔记2:19:科目：计算机,train
+SCIENCE,知识点,db:第01章 大数据概论(1):24:SCIENC,dev
+6,噪声,ocr:18:6,train
+配置复杂度,知识点,db:笔记2:19:配置复杂度,train
+在类别完全均衡的数据集，准确率一定产生误导。,知识点,seed:g56:在类别完全均,test
+解析主键用于唯一标识表中的每一行记录,知识点,material:exam:解析：主键用,train
+7．切换到Hive安装目录下的bin目录初始化元数据库到derby,知识点,db:第9章 Hive（上）(1):23:7．切换到H,train
+feedzai,知识点,db:第01章 大数据概论(1):24:feedza,train
+<name>javax.jdo.option.ConnectionURL</name>,知识点,db:第9章 Hive（上）(1):23:<name>,test
+8.Hive整个创建表的过程,知识点,db:第9章 Hive（上）(1):23:8. Hiv,train
+Hash(1123124)不等于Hash(1123224),知识点,db:第03章 HDFS入门(1):25:Hash(1,train
+另一台机器或删除某个数据块,知识点,db:第03章 HDFS入门(1):25:另一台机器，,train
+二分查找不要求查找序列有序。,知识点,seed:g39:二分查找不要,train
+SQL主键的值必须一的作用是什么？,问题,synthetic:question:SQL主键的,train
+时间：14:14,噪声,synthetic:noise:时间：14:,train
+分类模型的召回率等于真正例数除以真正例数与假负例数之和,知识点,seed:g46:分类模型的召,train
+端口,噪声,ocr:18:端口,dev
+知识点be accustomed to doing sth.,知识点,material:cet46_exam:知识点：be,train
+事务的原子性要求事务中的操作要么全部完成，要么全部不生效。,知识点,seed:g26:事务的原子性,test
+具体操作命令及结果如下所示,知识点,db:第9章 Hive（上）(1):23:具体操作命令,train
+样本方差计算中分母使用n。,知识点,seed:g20:样本方差计算,train
+栈是一种后进先出的线性表是什么？,问题,synthetic:question:栈是一种后进,test
+若两个事件互斥则它们的交集为空集,知识点,material:textbook:若两个事件互,train
+学习率越大，梯度下降就稳定并必然快速收敛。,知识点,seed:g62:学习率越大，,train
+牛顿第一定律指有哪些特点？,问题,synthetic:question:牛顿第一定律,dev
+mv$HIVE_HOME/lib/log4j-slf4j-impl-2.10.0.jar$HIVE_HOME/lib/log4j-slf4j-impl-2.10.0.bak,知识点,db:第9章 Hive（上）(1):23:mv $HI,train
+第25页,知识点,db:第9章 Hive（上）(1):23:第25页,train
+112.33%,噪声,db:第01章 大数据概论(1):24:112.33,train
+若两个三角形全等，它们的对应边相等。,知识点,material:textbook:若两个三角形,train
+<value>/user/hivewarehouse</value>,知识点,db:第9章 Hive（上）(1):23:<value,train
+2,噪声,ocr:18:2,train
+[语法]anumberof+复数名词|-|grammar|表示“许多……”，作主语时谓语动词用复数|规则：Anumberofstudentsarewaitingoutside.|例句：Anumberofstudentsarewaitingoutside.,知识点,material:cet46_reference:[语法] a,test
+tstramp string,知识点,db:第9章 Hive（上）(1):23:tstram,train
+（3）数据库设计是尽量避免冗余数据仓库在设计是有意引入冗余。,知识点,db:第9章 Hive（上）(1):23:（3）数据库,dev
+86.68%,噪声,db:第01章 大数据概论(1):24:86.68%,train
+在二次函数y=kx+b中当k>0时y随x的增大而增大,知识点,seed:g15:在二次函数y,train
+Python列表是变的的作用是什么？,问题,synthetic:question:Python,test
+#检查进程是否运行正常，参数1为进程名，参数2为进程端口,知识点,db:第9章 Hive（上）(1):23:#检查进程是,train
+用mysql存储元数据,知识点,db:第9章 Hive（上）(1):23:用mysql,train
+过拟合表现为训练集误差较低是什么？,问题,synthetic:question:过拟合表现为,train
+结果带有,噪声,db:第03章 HDFS入门(1):25:结果带有,train
+函数f在区间I上可导且f'的作用是什么？,问题,synthetic:question:函数f在区间,train
+UDP是无连接的输层协议是什么？,问题,synthetic:question:UDP是无连,train
+3，利用成员量进行排序,知识点,db:第9章 Hive（上）(1):23:3，利用成员,train
+不支持多用户写及任意修改文件,知识点,db:第03章 HDFS入门(1):25:不支持多用,train
+心跳时间间隔默认为3秒,知识点,db:第03章 HDFS入门(1):25:心跳时间间隔,train
+无证书,噪声,ocr:18:无证书,train
+开源的MySQL数据库,知识点,db:第01章 大数据概论(1):24:开源的MyS,train
+10,噪声,ocr:19:10,dev
+"The default block size for new files, in bytes.",知识点,db:第03章 HDFS入门(1):25:The de,train
+§NameNode,知识点,db:第03章 HDFS入门(1):25:§NameN,train
+二叉搜索树发生冲突时需要通过链地址法或开放定址法处理,知识点,seed:g37:二叉搜索树发,train
+create table if not exists bumenbmnumber intbmname stringbmloc int,知识点,db:第9章 Hive（上）(1):23:create,test
+样本方差计算中，分母通常使用n。,知识点,seed:g16:样本方差计算,dev
+短视频推荐,知识点,db:第01章 大数据概论(1):24:短视频推荐,test
+在真空环境中，光速约为每秒3×10^8米。,知识点,seed:g10:在真空环境中,train
+执行|MapReduce，Spark|Executor,知识点,db:第9章 Hive（上）(1):23:执行 | M,train
+1,噪声,ocr:19:1,train
+1加载本地文件到 hive,知识点,db:第9章 Hive（上）(1):23:（1）加载本,train
+Python元组是可变的有哪些特点？,问题,synthetic:question:Python,test
+任意事件A的用是什么？,问题,synthetic:question:任意事件A的,test
+梯度下降沿负梯度方向更新参数的作用是什么？,问题,synthetic:question:梯度下降沿负,train
+55分钟|15.6里|19个红绿灯,知识点,db:第01章 大数据概论(1):24:55分钟|1,train
+样本均值计算中，分通常使用n-1。,知识点,seed:g16:样本均值计算,test
+2:2,噪声,synthetic:noise:2:2,train
+1，Volume(大量化),知识点,db:第01章 大数据概论(1):24:1，Volu,train
+PUT,噪声,ocr:18:PUT,train
+<value>com.mysql.jdbc.Driver</value>,知识点,db:第9章 Hive（上）(1):23:<value,train
+浏览器向服务器发送请求（Request，服务器返回数据（Response)。,知识点,db:笔记1:18:浏览器向服务,dev
+在计算机存储容量表示中，KB一般是1024字节。,知识点,seed:g09:在计算机存储,test
+业务云化与云原生,知识点,db:2:20:业务云化与云,train
+数据分析、数据,知识点,db:第01章 大数据概论(1):24:数据分析、 ,train
+深度优先搜索既不能使用栈，也不能使用递归。,知识点,seed:g35:深度优先搜索,dev
+——3——,噪声,synthetic:noise:—— 3 —,dev
+1Hive 构建在 Hadoop 之上,知识点,db:第9章 Hive（上）(1):23:1）Hive,train
+日期2024.05.20,噪声,db:笔记1:18:日期：202,train
+"[(col_name data_type [COMMENT col_comment], ...)]",知识点,db:第9章 Hive（上）(1):23:[(coln,dev
+DataNode 接收数据,知识点,db:第03章 HDFS入门(1):25:DataNo,train
+4反映历史变化指通过这些信息对企业的发展历程和未来趋势做出定量分析预测,知识点,db:第9章 Hive（上）(1):23:（4）反映历,train
+优点,噪声,ocr:19:优点,train
+DataNode 的心跳信息，则NameNode认为该DataNode节点已死亡不可用。,知识点,db:第03章 HDFS入门(1):25:DataNo,train
+作为SQL主键其取值既不能重复也不能是NULL,知识点,seed:g29:作为SQL主,dev
+二分查找要求待查找序按关键字有序排列。,知识点,seed:g39:二分查找要求,train
+bin/hadoop fs setrep -R 1 /,知识点,db:第03章 HDFS入门(1):25:bin/ha,train
+hive(dashuju)>select*fromempwheresal>1000ordeptno=30;,知识点,db:第9章 Hive（上）(1):23:hive (,dev
+–Twitter/Blog/SNS,知识点,db:第01章 大数据概论(1):24:–Twitt,train
+P.23,噪声,synthetic:noise:P.23,train
+F1分数是精确率和召回率之积再除以3,知识点,seed:g47:F1分数是精,train
+数据库索引只会降低查询与写入两种操作的效率,知识点,seed:g25:数据库索引只,train
+总体方差计算中分母使用n-1,知识点,seed:g20:总体方差计算,train
+从csv导入数中文乱码问题,知识点,db:第9章 Hive（上）(1):23:从csv导入,train
+召回率不需要考虑假负例的数量。,知识点,seed:g46:召回率不需要,train
+"（8）STORED AS 指定存储文件类型,hive 使用 Serde 进行行对象的序列与反序列化。",知识点,db:第9章 Hive（上）(1):23:（8）STO,train
+N,噪声,ocr:19:N,dev
+为什么需要内网穿透？,问题,db:笔记2:19:为什么需要内,train
+一次函数y=kxb中有哪些特点？,问题,synthetic:question:一次函数y=,train
+100000,噪声,"db:第01章 大数据概论(1):24:100,00",test
+CheckPoint,知识点,db:第03章 HDFS入门(1):25:CheckP,train
+[词汇]abandon|/əˈbændən/|adj.|放弃；抛弃|搭配：abandonaplan|例句：Heabandonedtheplan.,知识点,material:cet46_notes:[词汇] a,dev
+牛顿第一定律指出有哪些特点？,问题,synthetic:question:牛顿第一定律,dev
+姚家园路,知识点,db:第01章 大数据概论(1):24:姚家园路,train
+export HIVE_HOME=/usr/local/hive,知识点,db:第9章 Hive（上）(1):23:export,train
+物体做匀速直线运时有哪些特点？,问题,synthetic:question:物体做匀速直,train
+只有输入数据全部为零时，活函数才具有非线性作用。,知识点,seed:g43:只有输入数据,train
+SQL中的主键不能为空且必须唯一,知识点,material:textbook:SQL中的主,train
+视频、ppt等非结构化数据）,知识点,db:第01章 大数据概论(1):24:视频、ppt,train
+风险及注意事项？,问题,db:笔记2:19:风险及注意事,train
+块非常适合用于数据备份进而提供数据容错能力和可用性,知识点,db:第03章 HDFS入门(1):25:块非常适合,train
+使用IDEA实现Hive的可视化https://blog.csdn.net/dlc_996/article/details/104274566,知识点,db:第9章 Hive（上）(1):23:使用IDEA,train
+DNA复制具有半保留复制的特点。,知识点,seed:g12:DNA复制具,train
+三角形的内角和等于180°是什么？,问题,synthetic:question:三角形的内角,train
+<!-- Hive 默认在 DFS 的工作目录 -->,知识点,db:第9章 Hive（上）(1):23:<!-- H,train
+Rack2,知识点,db:第03章 HDFS入门(1):25:Rack2,train
+工人体育场,知识点,db:第01章 大数据概论(1):24:工人体育场,train
+insertoverwrite：会覆盖表中已存在的数据,知识点,db:第9章 Hive（上）(1):23:insert,test
+主键列上的每个值都要保持唯一，同时不允许出现空值。,知识点,seed:g29:主键列上的每,train

@@ -1,0 +1,9 @@
+{
+  "sentences": 2006,
+  "vocab": 4271,
+  "vector_size": 96,
+  "epochs": 12,
+  "window": 5,
+  "sg": 1,
+  "train_units": 63933
+}

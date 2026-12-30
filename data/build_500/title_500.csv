@@ -1,0 +1,501 @@
+﻿text,label,group,split
+oop集群的一种保护模式,碎片,m25:Toop集,train
+CLUSTERED BY 创建分桶表,标题,m23:CLUSTE,train
+部门中每个岗位的最高薪水,碎片,m23:T部门中每,train
+Hive整个创建表的过程,标题,m23:Hive整个,dev
+ing'='GBK');,碎片,m23:TingG,train
+课题：什么是HTTP,标题,m18:课题什么是H,train
+网络拓扑-节点距离计算,标题,k:网络拓扑,train
+Match,标题,m24:Match,dev
+数据类型繁多(Variety),标题,k:数据类型,dev
+（6）student,碎片,m23:6stu,train
+实时数据分析,标题,m24:实时数据分析,train
+astore 9083),碎片,m23:Tasto,dev
+个HTTP请送通常包括：,碎片,m18:T个HTT,test
+配置Hive环境变量,标题,m23:配置Hive,test
+师范大学 数学与信息学院,碎片,m24:T师范大学,train
+-> f. oobar,碎片,m25:Tfoob,train
+privileges;,碎片,m23:Tpriv,train
+，则f在区间I上单调不减,碎片,f:textbook:T则f在区,train
+钟16.5公里6个红绿灯,碎片,m24:T钟165,train
+据（as select）,碎片,m23:T据ass,train
+拷贝到 Hive 的 lib 目录下,标题,m23:拷贝到Hiv,train
+INT,标题,k:INT,dev
+文件系统中，比如HDFS,碎片,m23:T文件系统,test
+今日头条,标题,m24:今日头条,test
+创建一张表,标题,m23:创建一张表,train
+t_statement],碎片,m23:Ttsta,train
+Coopel,标题,m24:Coopel,train
+随道技术,标题,m19:随道技术,train
+txt,标题,k:txt,train
+会计算checksum；,碎片,m25:T会计算c,train
+我选了一英雄皮肤，又推荐了8种,碎片,m24:我选了一,train
+，负责管理文件系统的名字,碎片,m25:T负责管理,train
+<property>,标题,k:prop,train
+etrep -R 1 /,碎片,m25:Tetre,train
+多表连接,标题,m23:多表连接,train
+至master的文件目录,碎片,m23:T至mas,train
+3456</value>,碎片,m23:T3456,train
+将如下代码复制进去：,标题,m23:将如下代码复,train
+打通内网与外网的通信路径,碎片,m19:T打通内网,train
+GPU,标题,m25:GPU,train
+THDUGNT,标题,m24:THDUGN,train
+）Edits中的数据满了,碎片,m25:TEdit,train
+§数据块（Block）,标题,k:数据块B,train
+Applications,碎片,m24:TAppl,train
+而不会修改表中实际的数据,碎片,m23:T而不会修,train
+北京东站,标题,k:北京东站,train
+take notes.,碎片,f:cet46_notes:Ttake,train
+HTTP是什么？,标题,m11:HTTP是什,test
+* from test;,碎片,m23:Tfrom,train
+"k1,blk3,blk4",碎片,m25:Tk1bl,test
+ve的数据操作语言DML,碎片,m23:Tve的数,test
+• 90%的非结构化数据,碎片,m24:90的非,dev
+同时,碎片,m23:同时,train
+互斥，则它们的交集为空集,碎片,f:textbook:T互斥则它,dev
+安全模式，也可以手动进入,碎片,m25:T安全模式,dev
+er of + 复数名词,碎片,f:cet46_exam:Terof,train
+§批量数据访问,标题,m25:批量数据访问,train
+1;命令执行结果如下所示,碎片,m23:T1命令执,train
+内网穿透的原理,标题,k:内网穿透,train
+大数据分析,标题,m20:大数据分析,train
+p by deptno;,碎片,m23:Tpbyd,train
+Security,标题,m24:Securi,dev
+sterServices,碎片,m24:Tster,train
+数据仓库Hive（上）,碎片,m23:T数据仓库,dev
+HDFS特性,标题,k:HDFS,train
+§高容错,碎片,m25:高容错,train
+ue的值是一个脚本-->,碎片,m25:Tue的值,train
+周验证其checksum,碎片,m25:T周验证其,train
+和 Hadoop 的关系,碎片,m23:T和Had,test
+emp limit 5;,碎片,m23:Templ,train
+rver2 10000),碎片,m23:Trver,train
+Hive学习使用成本低,标题,k:Hive,test
+§什么时候checkpiont,标题,k:什么时候,train
+夹表示是否允许访问其内容,碎片,m25:T夹表示是,train
+连接语句,标题,m23:连接语句,train
+群是以机架的形式来组织的,碎片,m25:T群是以机,dev
+MAPR,标题,m24:MAPR,test
+大数据背景下待解决的难题,碎片,m24:T大数据背,train
+大数据的特点,标题,m24:大数据的特点,train
+.auth</name>,碎片,m23:Tauth,train
+BILLS,标题,m24:BILLS,train
+③空行,标题,m18:③空行,train
+在信息应用过程中管理信息,碎片,m23:T在信息应,train
+HDFS体系结构,标题,k:HDFS,train
+esac,标题,m23:esac,test
+金盏乡,标题,m24:金盏乡,train
+第18页,标题,m23:第18页,train
+默认情况下,碎片,m25:默认情况,train
+求工资的总和（sum）,标题,k:求工资的,dev
+WHERE 子句紧随 FROM 子句,标题,m23:WHERE子,train
+时候checkpiont,碎片,m25:T时候ch,train
+HDFS目标,标题,m25:HDFS目标,train
+物流仓储：京东物流,碎片,m24:物流仓储,train
+工作流程,标题,k:工作流程,train
+用mysql存储元数据,标题,k:用mys,train
+Block,标题,m25:Block,train
+多个列排序,标题,m23:多个列排序,train
+DESC（descend）: 降序,标题,m23:DESCde,train
+写入者，只能执行追加操作,碎片,m25:T写入者只,train
+若函数f在区间I上可导且f'(x,标题,k:若函数f,train
+卡尔集会在下面条件下产生,碎片,m23:T卡尔集会,train
+80%的信息是非结构化的,碎片,m24:T80的信,train
+数据来源层,标题,m24:数据来源层,train
+§NameNode,标题,k:Name,train
+始化元数据库到derby,碎片,m23:T始化元数,train
+执行脚本中 sql 语句,碎片,m23:T执行脚本,train
+省略连接条件,标题,m23:省略连接条件,train
+的词性和主要含义是（ ）,碎片,f:cet46_exam:T的词性和,test
+Accept:text/html,标题,m18:Accept,train
+omm is null;,碎片,m23:Tommi,train
+二二二,标题,m24:二二二,train
+逻辑运算符,标题,m23:逻辑运算符,train
+custora,标题,m24:custor,train
+b.reduces=3;,碎片,m23:Tbred,dev
+1)创建部门表,标题,m23:1创建部门表,train
+ve的运行效率低、延迟高,碎片,m23:Tve的运,train
+Flink,标题,m24:Flink,train
+集群中的block,标题,k:集群中的,train
+√可扩展,标题,m18:可扩展,train
+第3页,标题,m23:第3页,train
+2)创建员工表,标题,m23:2创建员工表,train
+A)满足0≤P(A)≤1,碎片,f:textbook:TA满足0,train
+设置mysql root用户密码,标题,m23:设置mysq,train
+第二块,碎片,m25:第二块,train
+启动一个窗口开启hive,碎片,m23:T启动一个,train
+子句的所有记录将会被返回,碎片,m23:T子句的所,train
+DN5,标题,m25:DN5,dev
+SciP,标题,k:SciP,train
+定时时间到,标题,m25:定时时间到,train
+Kafka消息队列,标题,m24:Kafka消,dev
+当系统处于安全模式时,碎片,m25:当系统处,train
+默认443,标题,m18:默认443,train
+数据仓库建设是一个工程,碎片,m23:数据仓库,test
+京东PC客户端,标题,m24:京东PC客户,test
+具有frp、ngrok等,碎片,m19:T具有fr,train
+Hive的优缺点,标题,m23:Hive的优,test
+HTTP属于：应用层,标题,m18:HTTP属于,dev
+元数据操作,标题,m25:元数据操作,train
+e LIKE 'A%';,碎片,m23:TeLIK,test
+insert into,碎片,m23:inse,train
+可运行在低廉的商用硬件集群上,标题,m25:可运行在低廉,train
+e sal >1500;,碎片,m23:Tesal,train
+常用的存储文件类型,标题,k:常用的存,train
+"m emp, bumen",碎片,m23:Tmemp,dev
+修改hive配置hive-site.xml,标题,m23:修改hive,test
+到高的数据吞吐量而设计的,碎片,m25:T到高的数,train
+Crowdsourced,碎片,m24:TCrow,train
+Having 语句,标题,m23:Having,train
+4位）有符号整数 | 1,碎片,m23:T4位有符,train
+统则隐藏了这些具体的ID,碎片,m23:T统则隐藏,train
+（3）数据库设计是尽量避免冗余,碎片,m23:3数据库,dev
+，状态码用于表示请求结果,碎片,m18:T状态码用,train
+，每个块有多个副本存储在,碎片,m25:T每个块有,train
+k(kilo),碎片,m25:kkil,dev
+第12页,标题,m23:第12页,train
+海量数据的计算（处理）,标题,k:海量数据,train
+5xx服务器错误,标题,m18:5xx服务器,train
+在TCP/IP协议之上的,碎片,m25:T在TCP,train
+eting began.,碎片,f:cet46_exam:Tetin,train
+数据挖掘技术有着本质的不,碎片,m24:T数据挖掘,train
+ATED BY ‘\t’,碎片,m23:TATED,test
+L'='FALSE');,碎片,m23:TLFAL,test
+速度要求快,标题,m24:速度要求快,train
+面得到了快速的发展和普及,碎片,m23:T面得到了,train
+VERTICA,标题,m24:VERTIC,train
+非常小，可用于生成决策的,碎片,m24:T非常小可,train
+数据仓库的出现,标题,k:数据仓库,train
+核心：建立反向连接或随道,碎片,m19:核心建立,train
+（1）面向主题,碎片,m23:1面向主,test
+3 导入数据,标题,m23:3导入数据,train
+ksize</name>,碎片,m25:Tksiz,train
+... than ...,碎片,f:cet46_exam:Tthan,test
+rk Streaming,碎片,m24:TrkSt,train
+不让用户察觉到明显的中断,碎片,m25:T不让用户,train
+SMALLINT,标题,k:SMAL,test
+酶具有高效性、专一性,碎片,f:textbook:酶具有高,train
+外部表,标题,m23:外部表,train
+SQLServer,标题,m24:SQLSer,train
+①状态行,标题,m18:①状态行,train
+据仓库是为分析数据而设计,碎片,m23:T据仓库是,test
+HQL的表达能力依然有限,标题,m23:HQL的表达,train
+DN4,标题,m25:DN4,train
+HTTP 响应（Response）,标题,k:HTTP,train
+for 128 MB).,碎片,m25:Tfor1,dev
+改，而元组创建后不能修改,碎片,f:notes:T改而元组,train
+Acunu,标题,m24:Acunu,train
+资深码农眼中的大数据技术,标题,k:资深码农,train
+Python中的列表,标题,k:Pyth,train
+RED BY 创建分桶表,碎片,m23:TREDB,dev
+第23页,标题,m23:第23页,train
+Real-,标题,m24:Real,train
+点然人均体现资源池化特征,碎片,m20:T点然人均,test
+企业数据处理方式,标题,k:企业数据,test
+写compareTo方法,碎片,m23:T写com,train
+"• 保存文件,block",碎片,m25:保存文件,train
+TINYINT,标题,k:TINY,train
+大数据（Big Data）,碎片,m24:大数据B,train
+Hive安装（mysql 5.0）,标题,m23:Hive安装,test
+基本插入数据,标题,k:基本插入,train
+24Serve,标题,m20:24Serv,dev
+FS 的工作目录 -->,碎片,m23:TFS的工,train
+第63页,标题,m23:第63页,dev
+第40页,标题,m23:第40页,train
+GET,标题,m11:GET,train
+加密传输,标题,m18:加密传输,dev
+案例实操,标题,m23:案例实操,train
+如何选择合适方案？,标题,m19:如何选择合适,train
+肤，又推荐了8种，太棒了,碎片,m24:T肤又推荐,train
+首先安装MySQL数据库,碎片,m23:T首先安装,train
+增长率和多样化的信息资产,碎片,m24:T增长率和,train
+hopunsg,标题,m24:hopuns,train
+hive (default)>,标题,k:hive,train
+一性，并且作用条件较温和,碎片,f:textbook:T一性并且,train
+liuwenzheng,碎片,m23:Tliuw,test
+3）紧跟列名,碎片,m23:3紧跟列,test
+目前,碎片,m23:目前,train
+微信购物,标题,m24:微信购物,train
+查询员工信息按工资升序排列,标题,m23:查询员工信息,train
+e解析查询并制定查询计划,碎片,m23:Te解析查,train
+09-2016.06 浙江大学 数学科学学院,标题,m24:092016,test
+答案：可变,标题,f:exam:答案可变,train
+"sion=""1.0""?>",碎片,m23:Tsion,train
+"3, select tstramp",碎片,m23:3sel,train
+een 7 and 9;,碎片,m23:Teen7,train
+文件内容保存在磁盘,标题,k:文件内容,train
+Hive的缺点,标题,m23:Hive的缺,test
+Rack2,标题,m25:Rack2,train
+Hive的优点,标题,k:Hive,test
+康奈尔笔记,标题,m18:康奈尔笔记,train
+而不是一种可以购买的产品,碎片,m23:T而不是一,train
+开源的MySQL数据库,标题,m24:开源的MyS,train
+es.sh status,碎片,m23:Tessh,test
+e就可以在它们所在的节点,碎片,m25:Te就可以,train
+查看其它数据库中的表,标题,m23:查看其它数据,test
+（4）数据库是为捕获数据而设计,碎片,m23:4数据库,train
+1．创建外部表实例,碎片,m23:1创建外,train
+常见请求方法,标题,k:常见请求,train
+刘文正 18674835968,标题,k:刘文正1,test
+第30页,标题,m23:第30页,train
+ls/104274566,碎片,m23:Tls10,train
+FALSE | TRUE,碎片,m23:TFALS,train
+选择特定列查询,标题,m23:选择特定列查,dev
+Insert导出,标题,m23:Insert,dev
+数据量大(Volume),标题,k:数据量大,train
+我的四六级英语笔记,标题,f:cet46_notes:我的四六级英,dev
+增加1.txt,标题,m25:增加1txt,train
+说明该block已经损坏,碎片,m25:T说明该b,train
+认为你是谁,标题,m25:认为你是谁,train
+BlockReport),碎片,m25:TBloc,train
+只有一个写入者,碎片,m25:只有一个,dev
+ENT：为表和列添加注释,碎片,m23:TENT为,train
+然后,标题,k:然后,train
+或 5000 的员工信息,碎片,m23:T或500,train
+http,碎片,m24:http,train
+hive_stop(),碎片,m23:Thive,test
+0000</value>,碎片,m23:T0000,test
+块数据，以及块数据的校验,碎片,m25:T块数据以,train
+"blk2,blk3",碎片,m25:blk2,train
+8重命名成Fsimage,标题,m25:8重命名成F,train
+就使用 NULL 值替代,碎片,m23:T就使用N,train
+元数据包括数据块的长度,碎片,m25:元数据包,train
+例如,碎片,m23:例如,dev
+Hive安装(mysql 8.0),标题,m23:Hive安装,test
+而方法一需要重启HD,碎片,m25:C而方法一,train
+结构化数据，它们与人类信,碎片,m24:T结构化数,train
+大数据之定义,标题,m24:大数据之定义,train
+descend）: 降序,碎片,m23:Tdesc,train
+"blk1,blk3",碎片,m25:blk1,train
+SALF,标题,m24:SALF,train
+收到DataNode2的心跳,碎片,m25:收到Da,train
+北京邮电大学,标题,k:北京邮电,train
+wonga,标题,m24:wonga,dev
+穿透方案？,标题,m19:穿透方案,train
+传输层（TCP）,标题,m11:传输层TCP,test
+HTTP,标题,k:HTTP,train
+DBS(对象<存下).,标题,k:DBS对,train
+e发回给namenode,碎片,m25:Te发回给,test
+华为云服务存下储服务,标题,m20:华为云服务存,train
+型繁多(Variety),碎片,m24:T型繁多V,train
+启动另一个窗口开启 hiveserver2,标题,m23:启动另一个窗,train
+increasing.,碎片,f:cet46_exam:Tincr,train
+查看数据表的结构信息,标题,k:查看数据,train
+查询 comm 为空的所有员工信,标题,k:查询co,train
+常见方式,标题,k:常见方式,train
+partition:表示上传到指定分区,标题,m23:partit,train
+长期稳定使用→frp/花生壳,标题,m19:长期稳定使用,train
+常用内网穿透工具,标题,k:常用内网,train
+1010data,标题,m24:1010da,test
+e Mile Sense,碎片,m24:TeMil,train
+hosts</name>,碎片,m23:Thost,train
+练习,碎片,m23:练习,train
+Export导出到HDFS上,标题,m23:Export,train
+第17页,标题,m23:第17页,dev
+有什么区别？,标题,m19:有什么区别,dev
+主键可以为空，但必须唯一,碎片,f:notes:T主键可以,train
+第22页,标题,m23:第22页,train
+0 （同一节点上的进程）,碎片,m25:T0同一节,train
+fault)>quit;,碎片,m23:Tfaul,train
+第31页,标题,m23:第31页,dev
+开启一个窗口启动 metastore,标题,m23:开启一个窗口,train
+无人驾驶汽车：谷歌汽车/特斯拉,标题,m24:无人驾驶汽车,train
+§NameNode是主节点,碎片,m25:Name,train
+第62页,标题,m23:第62页,test
+复制block达到预期设,碎片,m25:T复制bl,train
+不适合处理低延迟数据访问,碎片,m25:T不适合处,train
+☆Tips,碎片,m19:Tips,dev
+[词汇] raise | /reɪz/ | v. | 举起,碎片,f:cet46_reference:词汇ra,train
+、需要私有云与公有云协同管理,标题,m20:需要私有云与,test
+B级-＞EB级-＞ZB级,碎片,m24:TB级EB,train
+每年50%的速度增长，也,碎片,m24:T每年50,train
+7728</value>,碎片,m25:T7728,train
+MySQL安装,标题,m23:MySQL安,train
+FLOAT,标题,k:FLOA,train
+then,标题,m23:then,train
+P请求（Request）,碎片,m18:TP请求R,dev
+Management,标题,m24:Manage,train
+p 1秒定律,碎片,m24:p1秒定,train
+§数据块复制,标题,k:数据块复,train
+的机架感知是没有被启用的,碎片,m25:T的机架感,train
+HadoopRelated,标题,m24:Hadoop,train
+稳定使用→frp/花生壳,碎片,m19:T稳定使用,train
+载数据覆盖表中已有的数据,碎片,m23:T载数据覆,train
+第41页,标题,m23:第41页,train
+er/Tailscale,碎片,m19:TerTa,train
+HTTP是什么,标题,k:HTTP,train
+0genOATASTAX,碎片,m24:T0gen,train
+启动mysql服务,标题,m23:启动mysq,train
+的值都小于等于根节点的值,碎片,f:notes:T的值都小,train
+手机总量,标题,m24:手机总量,train
+<value>jdbc:mysql,碎片,m23:valu,train
+法二：通过命令修改备份数,碎片,m25:T法二通过,train
+"value, ...)]",碎片,m23:Tvalu,train
+locname from,碎片,m23:Tlocn,dev
+load data:表示加载数据,标题,m23:loadda,train
+§可移植性,标题,m25:可移植性,dev
+§检测和快速恢复硬件故障,标题,k:检测和快,train
+各个领域开始了量化进程，,碎片,m24:T各个领域,test
+表的元数据信息会被删除掉,碎片,m23:T表的元数,train
+k | Executor,碎片,m23:TkExe,train
+数据损坏处理,标题,k:数据损坏,train
+名之间加入关键字‘AS’,碎片,m23:T名之间加,dev
+ing outside.,碎片,f:cet46_reference:Tingo,train
+数据仓库和数据库的联系和区别,标题,m23:数据仓库和数,train
+保险：海量数据挖掘及风险预测,碎片,m24:保险海量,test
+CROWD,标题,m24:CROWD,train
+Hive在Hadoop生态圈中的位置,标题,m23:Hive在H,train
+数据（Response),碎片,m18:T数据Re,test
+创建Hive账号,标题,m23:创建Hive,train
+器与服务器之间的数据交换,碎片,m18:T器与服务,dev
+BIGINT,标题,k:BIGI,dev
+数据如何组织,标题,m18:数据如何组织,train
+AWBONE,标题,m24:AWBONE,train
+出和表 l;进行连接操作,碎片,m23:T出和表l,train
+双精度浮点数 | 1.0,碎片,m23:T双精度浮,dev
+查找名字中带有 A 的员工信息,标题,m23:查找名字中带,train
+ngrok,标题,m19:ngrok,train
+"word string,",碎片,m23:Tword,train
+Data,标题,m24:Data,train
+INT | 4个字节（32位）有符号整数 | 1,标题,m23:INT4个字,train
+主要组件功能,标题,k:主要组件,train
+个副本在另一个机架的随机,碎片,m25:T个副本在,train
+alse</value>,碎片,m23:Talse,dev
+保险,碎片,m24:保险,train
+10genOATASTAX,标题,m24:10genO,train
+那么这个最近距离怎么计算呢,标题,k:那么这个,dev
+按照员工薪水的 2 倍排序,标题,m23:按照员工薪水,train
+知识点：主键,标题,f:exam:知识点主键,train
+inpath:表示加载数据的路径,标题,m23:inpath,train
+§简化一致性模型,标题,m25:简化一致性模,train
+frp,标题,m19:frp,train
+过程中，可能有用的数据仅,碎片,m24:T过程中可,train
+途径：京承高速公路、三环,碎片,m24:T途径京承,dev
+CPU,标题,m25:CPU,train
+（4）反映历史变化：指通过这些信息,碎片,m23:4反映历,train
+数据体量巨大,标题,m24:数据体量巨大,train
+启用机架感知功能,碎片,m25:启用机架,train
+第97页,标题,m23:第97页,dev
+，作主语时谓语动词用单数,碎片,f:cet46_exam:T作主语时,train
+令设置root用户密码：,碎片,m23:T令设置r,dev
+查询出薪水等于 5000 的所有,标题,k:查询出薪,test
+Hive的数据操作语言DML,标题,m23:Hive的数,train
+查询语言 | HiveQL | SQL,标题,m23:查询语言Hi,train
+client,标题,m25:client,dev
+第28页,标题,m23:第28页,train
+§ r: read; w,碎片,m25:rrea,train
+keyword string,碎片,m23:keyw,train
+select empno,碎片,m23:sele,dev
+（1）数据库是面向事务设计的,碎片,m23:1数据库,train
+时间非常少,标题,m24:时间非常少,train
+tart|status',碎片,m23:Ttart,train
+，然后开始合并edits,碎片,m25:T然后开始,test
+dfs-site.xml,碎片,m25:Tdfss,test
+打车约43元途径：北苑路、三环,标题,m24:打车约43元,train
+Hash(1123224)=14,标题,k:Hash,train
+打印当前库和表头：,标题,m23:打印当前库和,train
+1）对id字段（列）重命名,碎片,m23:1对id,train
+常见含义为“放弃；抛弃”,碎片,f:cet46_exam:T常见含义,dev
+行于廉价的商用机器集群上,碎片,m25:T行于廉价,dev
+from table）,碎片,m23:Tfrom,train
+副本存放策略,标题,k:副本存放,train
+apReduce离线计算,碎片,m24:TapRe,train
+商品推荐,标题,k:商品推荐,train
+iver</value>,碎片,m23:Tiver,train
+数据更新 | 不支持 | 支持,标题,m23:数据更新不支,test
+第32页,标题,m23:第32页,train
+age.chkpoint,碎片,m25:Tagec,train
+第53页,标题,m23:第53页,train
+块存储结构,标题,m25:块存储结构,train
+事件A的概率范围是0到1,碎片,f:notes:T事件A的,test
+fin,标题,m24:fin,train
+打车约54元途径：京承高速公路、四环,标题,m24:打车约54元,test
+show tables；,碎片,m23:Tshow,train
+于 1000 的所有员工,碎片,m23:T于100,train
+中转服务器,标题,m19:中转服务器,train
+nsensitive):,碎片,m25:Tnsen,train
+ntirplatfora,碎片,m24:Tntir,train
+（如：Web）,标题,m19:如Web,train
+CheckPoint触发条件：,标题,m25:CheckP,train
+或多个字符(任意个字符),碎片,m23:T或多个字,dev
+第86页,标题,m23:第86页,dev
+frastructure,碎片,m24:Tfras,train
+每一个数据块又保存有多个副本,标题,m25:每一个数据块,train
+注意：insert 不支持插入部分字段,标题,m23:注意inse,test
+sql root用户密码,碎片,m23:Tsqlr,test
+nt.db</name>,碎片,m23:Tntdb,test
+的主键不能为空且必须唯一,碎片,f:textbook:T的主键不,train
+ive的安装部署相对简单,碎片,m23:Tive的,test
+通过复制另一张表的表结构来创建表,标题,m23:通过复制另一,train
+还有很多,标题,m24:还有很多,test
+知识点：The number of + 复数名词,标题,f:cet46_exam:知识点The,dev
+驶汽车：谷歌汽车/特斯拉,碎片,m24:T驶汽车谷,train
+列别名,标题,m23:列别名,test
+是可变的，元组是不可变的,碎片,f:textbook:T是可变的,train
+hiveserver2,碎片,m23:Thive,test
+"语言实现的,具有很好的跨",碎片,m25:T语言实现,train
+第5页,标题,m23:第5页,train
+报表组,标题,m24:报表组,train
+9083</value>,碎片,m23:T9083,train
+overwrite,标题,k:over,test
+构培养的,碎片,m24:构培养的,train
+Google,标题,m24:Google,train
+|| return 1,碎片,m23:Tretu,test
+rder by sal;,碎片,m23:Trder,train
+ed the game.,碎片,f:cet46_notes:Tedth,train
+ster</value>,碎片,m23:Tster,train
+字以 A 开头的员工信息,碎片,m23:T字以A开,train
+栈属于线性表,标题,k:栈属于线,train
+服务器联合起来实现其功能,碎片,m25:T服务器联,train
+rth reading.,碎片,f:cet46_reference:Trthr,train
+本在第二个副本所在机架的,碎片,m25:T本在第二,test
+IKE 运算选择类似的值,碎片,m23:TIKE运,train
+Limit语句,标题,m23:Limit语,train
+NED BY 创建分区表,碎片,m23:TNEDB,train
+NATAPP,标题,m19:NATAPP,dev
+VE_HOME/logs,碎片,m23:TVEHO,train
+设置集群Block的备份数,标题,k:设置集群,train
+第20页,标题,m23:第20页,train
+STRING | 字符串 | ‘djt',碎片,m23:STRI,train
+重启HDFS系统才能生效,碎片,m25:T重启HD,train
+o=b.bmnumber,碎片,m23:Tobbm,train
+第34页,标题,m23:第34页,dev
+同一机架上的不同节点）,碎片,m25:T同一机架,train
+（私有IP）,标题,m19:私有IP,train
+（1）load data,碎片,m23:1loa,train
+p企业应用,标题,m24:p企业应用,train
+Where语句,标题,m23:Where语,dev
+（1）使用别名可以简化查询,碎片,m23:1使用别,train
+5.6公里|19个红绿灯,碎片,m24:T56公里,train
+"<?xml version=""1.0""?>",标题,m23:xmlver,train
+知识点：栈,标题,f:exam:知识点栈,train
+0.华为云服务存下储服务,碎片,m20:T0华为云,train
+mm 为空的所有员工信息,碎片,m23:Tmm为空,train
+查询出薪水大于 1000 的所有员工,标题,m23:查询出薪水大,dev
+P或用户，避免暴露在公网,碎片,m19:TP或用户,train
+p+HTTPS/隧道加密,碎片,m19:TpHTT,train
+大厂题目,标题,k:大厂题目,test
+内网服务,标题,m19:内网服务,train
+左外连接,碎片,m23:左外连接,train
+*2 from emp;,碎片,m23:T2fro,train
+为空，并且主键值必须唯一,碎片,f:exam:T为空并且,train
+个字母为 A 的员工信息,碎片,m23:T个字母为,train
+HTTP请求（Request）,标题,k:HTTP,train
+数据仓库（Data Warehouse）的概念,标题,k:数据仓库,train
+o doing sth.,碎片,f:cet46_exam:Todoi,train
+所有表中的所有行互相连接,标题,m23:所有表中的所,train
+<description>,标题,m25:descri,train
+Distance(/d1/r2/n0,碎片,m25:Dist,dev
+hive> show tables,碎片,m23:hive,train
+fsimage,标题,m25:fsimag,train
+交易记录,标题,m24:交易记录,dev
+栈是一种后进先出的线性表,碎片,f:exam:T栈是一种,train
+2请求执行,标题,m25:2请求执行,train
+型、数据可视化、业务应用,碎片,m24:T型数据可,train
+企业數字化转型发展三大段,标题,k:企业數字,train
+blk1,碎片,m25:blk1,train
+花生壳（oray),标题,m19:花生壳ora,train
+按照部门和工资升序排序,标题,m23:按照部门和工,train
+Hive安装,标题,m23:Hive安装,test
+Wiki,标题,m24:Wiki,train
+Par,标题,m24:Par,train

@@ -1,0 +1,64 @@
+{
+  "source": "teammate-build-500",
+  "samples": 500,
+  "labels": [
+    "知识点",
+    "问题",
+    "噪声"
+  ],
+  "label_distribution": {
+    "知识点": 350,
+    "问题": 75,
+    "噪声": 75
+  },
+  "dev": {
+    "n": 67,
+    "accuracy": 0.9403,
+    "macro_f1": 0.8922,
+    "per_label": {
+      "知识点": {
+        "precision": 0.9444,
+        "recall": 0.9808,
+        "f1": 0.9623,
+        "support": 52
+      },
+      "问题": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 7
+      },
+      "噪声": {
+        "precision": 0.8333,
+        "recall": 0.625,
+        "f1": 0.7143,
+        "support": 8
+      }
+    }
+  },
+  "test": {
+    "n": 67,
+    "accuracy": 0.9254,
+    "macro_f1": 0.8602,
+    "per_label": {
+      "知识点": {
+        "precision": 0.9744,
+        "recall": 0.9048,
+        "f1": 0.9383,
+        "support": 42
+      },
+      "问题": {
+        "precision": 0.9524,
+        "recall": 1.0,
+        "f1": 0.9756,
+        "support": 20
+      },
+      "噪声": {
+        "precision": 0.5714,
+        "recall": 0.8,
+        "f1": 0.6667,
+        "support": 5
+      }
+    }
+  }
+}

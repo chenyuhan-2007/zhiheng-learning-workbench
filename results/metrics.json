@@ -1,0 +1,120 @@
+{
+  "dataset": {
+    "total": 1111,
+    "train": 767,
+    "dev": 169,
+    "test": 175,
+    "positive_rate": 0.4914
+  },
+  "metrics": {
+    "纯规则": {
+      "accuracy": 0.6571,
+      "precision": 0.6296,
+      "recall": 0.7727,
+      "f1": 0.6939,
+      "false_positive_rate": 0.4598,
+      "tp": 68,
+      "tn": 47,
+      "fp": 40,
+      "fn": 20
+    },
+    "TF-IDF+逻辑回归": {
+      "accuracy": 0.8171,
+      "precision": 0.7692,
+      "recall": 0.9091,
+      "f1": 0.8333,
+      "false_positive_rate": 0.2759,
+      "tp": 80,
+      "tn": 63,
+      "fp": 24,
+      "fn": 8
+    },
+    "TF-IDF+MLP": {
+      "accuracy": 0.8057,
+      "precision": 0.7328,
+      "recall": 0.9659,
+      "f1": 0.8333,
+      "false_positive_rate": 0.3563,
+      "tp": 85,
+      "tn": 56,
+      "fp": 31,
+      "fn": 3
+    },
+    "混合方案": {
+      "accuracy": 0.7543,
+      "precision": 0.6744,
+      "recall": 0.9886,
+      "f1": 0.8018,
+      "false_positive_rate": 0.4828,
+      "tp": 87,
+      "tn": 45,
+      "fp": 42,
+      "fn": 1
+    },
+    "BiLSTM+Attention": {
+      "accuracy": 0.8857,
+      "precision": 0.8778,
+      "recall": 0.8977,
+      "f1": 0.8876,
+      "false_positive_rate": 0.1264,
+      "tp": 79,
+      "tn": 76,
+      "fp": 11,
+      "fn": 9
+    },
+    "中文RoBERTa微调": {
+      "accuracy": 0.68,
+      "precision": 0.6509,
+      "recall": 0.7841,
+      "f1": 0.7113,
+      "false_positive_rate": 0.4253,
+      "tp": 69,
+      "tn": 50,
+      "fp": 37,
+      "fn": 19
+    }
+  },
+  "models": [
+    "纯规则",
+    "TF-IDF+逻辑回归",
+    "TF-IDF+MLP",
+    "混合方案",
+    "BiLSTM+Attention",
+    "中文RoBERTa微调"
+  ],
+  "deep_model": {
+    "name": "BiLSTM+Attention",
+    "device": "cpu",
+    "config": {
+      "embedding_dim": 96,
+      "hidden_dim": 64,
+      "dropout": 0.3,
+      "feature_dim": 15,
+      "max_length": 256
+    },
+    "decision_threshold": 0.475,
+    "best_dev_f1": 0.8902,
+    "epochs_run": 10
+  },
+  "mlp_selection": {
+    "svd_components": 32,
+    "hidden_layer_sizes": [
+      64
+    ],
+    "alpha": 0.001,
+    "dev_f1": 0.8772
+  },
+  "roberta_model": {
+    "pretrained_model": "uer/chinese_roberta_L-4_H-256",
+    "device": "cpu",
+    "config": {
+      "epochs": 5,
+      "batch_size": 16,
+      "max_length": 192,
+      "learning_rate": 5e-05,
+      "decision_threshold": 0.3
+    },
+    "best_dev_f1": 0.7778,
+    "epochs_run": 5
+  }
+}

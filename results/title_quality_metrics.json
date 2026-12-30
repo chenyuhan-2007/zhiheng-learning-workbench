@@ -1,0 +1,14 @@
+{
+  "samples": 351,
+  "label_distribution": {
+    "碎片": 234,
+    "标题": 117
+  },
+  "status": "weak-supervision",
+  "note": "本地资料弱监督训练；指标仅用于稳定性检查，不代表人工真值准确率。",
+  "group_holdout": {
+    "n": 25,
+    "accuracy": 0.72,
+    "macro_f1": 0.72
+  }
+}

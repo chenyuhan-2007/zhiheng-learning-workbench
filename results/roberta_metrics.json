@@ -1,0 +1,64 @@
+{
+  "model": "中文RoBERTa微调",
+  "pretrained_model": "uer/chinese_roberta_L-4_H-256",
+  "task": "句子对语义一致性二分类",
+  "device": "cpu",
+  "dataset": {
+    "train": 767,
+    "dev": 169,
+    "test": 175
+  },
+  "config": {
+    "epochs": 5,
+    "batch_size": 16,
+    "max_length": 192,
+    "learning_rate": 5e-05,
+    "decision_threshold": 0.3
+  },
+  "best_dev_f1": 0.7778,
+  "threshold_dev_f1": 0.7978,
+  "metrics": {
+    "accuracy": 0.68,
+    "precision": 0.6509,
+    "recall": 0.7841,
+    "f1": 0.7113,
+    "false_positive_rate": 0.4253,
+    "tp": 69,
+    "tn": 50,
+    "fp": 37,
+    "fn": 19
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.6667,
+      "dev_loss": 0.5855,
+      "dev_f1": 0.562
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.5358,
+      "dev_loss": 0.5004,
+      "dev_f1": 0.6504
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.4458,
+      "dev_loss": 0.4482,
+      "dev_f1": 0.7778
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.4089,
+      "dev_loss": 0.4635,
+      "dev_f1": 0.7068
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.3831,
+      "dev_loss": 0.4902,
+      "dev_f1": 0.6719
+    }
+  ],
+  "artifact_dir": "artifacts/roberta_semantic"
+}

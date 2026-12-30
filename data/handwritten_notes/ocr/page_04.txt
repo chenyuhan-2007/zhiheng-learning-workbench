@@ -1,0 +1,26 @@
+厂人服务中心（品营面）一租户中为服务工年，运营
+33ManageOne三大模块
+天管理中一（管理面）一权限系玩道
+34FusionCare是孕为云Stack中面同维人统一起及Fusivnphere离线日收果
+4:35.ClondNetbebug为云Stack中面间色维焕实现导面自池化抓和按运准1具
+42 36.LVs(Unux Vrtual erver)为混云服劳提供一级负我均衡i
+一级负我均衡是回辰贝我均衡
+二级负我均衔般是七层(Ngimx等），在Lvs之后.Console灵面我均衡提传同代理
+C城名解朽易DNS的1作D时钟同多是N化
+bns（Domoin Name Sysiem）域名系统
+NTp（Netwrk TimePnotocol)网流时1间协仪
+"HAPoxy也灵负我均倾j.提传从Console于点列Service点的负载均j
+DMk：密钥管理相关组件，与负我均衡无天统一亲的新看与安装配置平，实现服节
+一的专装舒男与补升级：
+(beploy Managementkit).邮调官理套件：2、回事理
+引华为云stac么共组件中,提供Ap的管理以及Ai的内外闲隔离的组4卖P1关
+?组AP灵API网天里的一种能力，不是组件
+CCs（cloud Corfiguration Service云配置服节（标生管理组件）
+作用：资源标发纤理，
+Svk（Service Data Pecorder）记单/计量记系组4
+作用·计量记单生成
+38、组务AP1为性服务器、设盘.硬盘伤等服务技石台能力.买Con501e控别点对店
+的后端服务
+. MysaL. PostgresaL用源数据库视云 Stack1为置么女数抗弃组件。
+·Redis缓教据本，用来热点数据.主业方教招库
+： 40. FusinSphere基于 Mitaka h本的 OpenStack构建;有除3商锁交实现算,存循网
