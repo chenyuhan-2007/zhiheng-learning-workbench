@@ -18,27 +18,40 @@ class AppSmokeTest(unittest.TestCase):
                 {str(app_path)!r}, default_timeout=45
             ).run()
             assert not app.exception, app.exception
-            pages = [
-                "1. 资料校验与知识树",
-                "2. 笔记本",
-                "3. 智能练习与学习成长",
-                "4. 资料中心",
-                "5. 人工复核",
+            all_pages = [
+                "首页",
+                "资料校验与知识树",
+                "笔记本",
+                "智能练习与学习成长",
+                "资料中心",
+                "人工复核",
             ]
-            assert app.sidebar.radio[0].options == pages
-            for page in pages:
-                app.sidebar.radio[0].set_value(page)
+            assert app.radio[0].options == all_pages
+            home_markup = "\\n".join(
+                str(item.value) for item in app.markdown
+            )
+            assert "home-title" in home_markup
+            home_button = next(
+                item for item in app.button
+                if item.label == "生成知识树"
+            )
+            home_button.click()
+            app.run()
+            assert not app.exception, app.exception
+            assert app.radio[0].value == "资料校验与知识树"
+            for page in all_pages[1:]:
+                app.radio[0].set_value(page)
                 app.run()
                 assert not app.exception, (page, app.exception)
                 page_markup = "\\n".join(
                     str(item.value) for item in app.markdown
                 )
-                page_title = page.split(". ", 1)[1]
+                page_title = page
                 assert (
                     f'<div class="hero"><h1>{{page_title}}</h1></div>'
                     in page_markup
                 )
-                if page == "2. 笔记本":
+                if page == "笔记本":
                     assert any(
                         item.label == "下载知识树卡片"
                         for item in app.button
@@ -47,7 +60,7 @@ class AppSmokeTest(unittest.TestCase):
                         item.label == "删除知识树"
                         for item in app.button
                     )
-                if page == "4. 资料中心":
+                if page == "资料中心":
                     assert [item.label for item in app.tabs] == [
                         "资料库",
                         "上传文件",
@@ -58,7 +71,7 @@ class AppSmokeTest(unittest.TestCase):
                         for item in app.button
                     )
             all_options = "\\n".join(
-                app.sidebar.radio[0].options
+                app.radio[0].options
             )
             for removed in (
                 "生成试卷题目",
@@ -99,14 +112,26 @@ class AppSmokeTest(unittest.TestCase):
             app = AppTest.from_file(
                 {str(app_path)!r}, default_timeout=45
             ).run()
-            app.sidebar.text_input[0].set_value(
+            name_input = next(
+                item for item in app.text_input
+                if item.label == "科目名称"
+            )
+            desc_input = next(
+                item for item in app.text_input
+                if item.label == "科目说明（可选）"
+            )
+            name_input.set_value(
                 "操作系统自动化测试"
             )
-            app.sidebar.text_input[1].set_value("课程测试说明")
-            app.sidebar.button[0].click()
+            desc_input.set_value("课程测试说明")
+            create_button = next(
+                item for item in app.button
+                if item.label == "创建并切换"
+            )
+            create_button.click()
             app.run()
             assert not app.exception, app.exception
-            selected = int(app.sidebar.selectbox[0].value)
+            selected = int(app.selectbox[0].value)
             subject = db.get_subject(selected)
             assert subject
             assert subject["name"] == "操作系统自动化测试"
@@ -141,6 +166,9 @@ class AppSmokeTest(unittest.TestCase):
             app = AppTest.from_file(
                 {str(app_path)!r}, default_timeout=60
             ).run()
+            app.radio[0].set_value("资料校验与知识树")
+            app.run()
+            assert not app.exception, app.exception
             reference = next(
                 item for item in app.text_area
                 if item.label == "或粘贴参考资料"
@@ -170,9 +198,9 @@ class AppSmokeTest(unittest.TestCase):
                 if item.label == "或粘贴个人笔记"
             )
             reference.set_value(
-                "栈是后进先出的线性表。队列是先进先出的线性表。"
+                "栈是后进先出的线性表。"
             )
-            note.set_value("栈是先进先出的线性表。")
+            note.set_value("栈不是后进先出的线性表。")
             start = next(
                 item for item in app.button
                 if item.label == "开始处理"
@@ -275,8 +303,8 @@ class AppSmokeTest(unittest.TestCase):
             app = AppTest.from_file(
                 {str(app_path)!r}, default_timeout=60
             ).run()
-            app.sidebar.radio[0].set_value(
-                "3. 智能练习与学习成长"
+            app.radio[0].set_value(
+                "智能练习与学习成长"
             )
             app.run()
             assert not app.exception, app.exception

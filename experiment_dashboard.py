@@ -207,13 +207,16 @@ elif (ARTIFACTS_DIR / "roberta_semantic" / "config.json").exists():
     roberta_status = "已找到本地模型"
 else:
     roberta_status = "尚未训练，可运行 scripts/train_roberta.py"
-st.caption(
+st.markdown(
+    '<div class="dashboard-note">'
     "当前主结果来自最终融合配对模型："
     f"{len(pair_base_view)} 条基础配对 + {len(pair_extra_view)} 条规则增广 + "
     f"{len(curated_view)} 条长文本回归；上方四项指标与下方"
     "“最新通用配对模型与融合校验”完全一致。"
     f"前序 1111 条基础语义集及深度模型（双向LSTM＋注意力，中文RoBERTa：{roberta_status}）"
     "作为基线对照保留在数据集浏览器和方法指标页；只读取离线实验产物，不调用任何外部大模型API。"
+    "</div>",
+    unsafe_allow_html=True,
 )
 
 tabs = st.tabs(

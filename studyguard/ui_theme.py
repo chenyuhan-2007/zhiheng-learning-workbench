@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import base64
 from pathlib import Path
 
 import streamlit as st
@@ -14,6 +15,13 @@ def inject_theme() -> None:
     css_path = ASSETS_DIR / "theme.css"
     js_path = ASSETS_DIR / "zh_ui.js"
     css = css_path.read_text(encoding="utf-8")
+    background_path = ASSETS_DIR / "book-garden-bg.jpg"
+    if background_path.exists():
+        encoded = base64.b64encode(background_path.read_bytes()).decode("ascii")
+        css = css.replace(
+            "__GLOBAL_BACKGROUND_DATA__",
+            f"data:image/jpeg;base64,{encoded}",
+        )
     st.markdown(f"<style>{css}</style>", unsafe_allow_html=True)
     js = js_path.read_text(encoding="utf-8")
     # A tiny same-origin component translates Streamlit's built-in toolbar and

@@ -41,7 +41,7 @@ st.set_page_config(
     page_title="知衡 · 资料知识树与笔记语义校验",
     page_icon="📘",
     layout="wide",
-    initial_sidebar_state="expanded",
+    initial_sidebar_state="collapsed",
 )
 
 ensure_directories()
@@ -3083,108 +3083,149 @@ def render_unified_workspace() -> None:
             )
 
 
+HOME_PAGE = "首页"
 PAGE_OPTIONS = [
-    "1. 资料校验与知识树",
-    "2. 笔记本",
-    "3. 智能练习与学习成长",
-    "4. 资料中心",
-    "5. 人工复核",
+    HOME_PAGE,
+    "资料校验与知识树",
+    "笔记本",
+    "智能练习与学习成长",
+    "资料中心",
+    "人工复核",
 ]
 
-with st.sidebar:
-    st.markdown(
-        '<div class="sidebar-brand">'
-        '<div class="sidebar-brand-icon">📘</div>'
-        '<div><div class="sidebar-brand-title">知衡学习工作台</div>'
-        '<div class="sidebar-brand-subtitle">'
-        "资料知识树 · 笔记语义校验</div></div></div>",
-        unsafe_allow_html=True,
+if "main_navigation" not in st.session_state:
+    st.session_state["main_navigation"] = HOME_PAGE
+
+
+def _enter_generate_tree() -> None:
+    st.session_state["main_navigation"] = "资料校验与知识树"
+
+
+with st.container(key="top_nav_bar"):
+    brand_col, nav_col, subject_col, action_col = st.columns(
+        [1.1, 5.7, 1.5, 0.95],
+        gap="small",
+        vertical_alignment="center",
     )
+    with brand_col:
+        st.markdown(
+            '<div class="top-brand">'
+            '<span class="top-brand-seal">衡</span>'
+            '<span class="top-brand-text"><b>知衡</b>'
+            "<small>学习工作台</small></span>"
+            "</div>",
+            unsafe_allow_html=True,
+        )
+    with nav_col:
+        page = st.radio(
+            "页面导航",
+            PAGE_OPTIONS,
+            key="main_navigation",
+            label_visibility="collapsed",
+            horizontal=True,
+        )
+
     subjects = db.list_subjects()
     subject_ids = [int(item["id"]) for item in subjects]
+    if not subject_ids:
+        seed_demo_data(force=False)
+        subjects = db.list_subjects()
+        subject_ids = [int(item["id"]) for item in subjects]
     if st.session_state.get("selected_subject_id") not in subject_ids:
         st.session_state["selected_subject_id"] = subject_ids[0]
     selector_revision = int(
         st.session_state.get("subject_selector_revision", 0)
     )
     selector_key = f"subject_selector_{selector_revision}"
-    selected_subject = int(
-        st.session_state["selected_subject_id"]
-    )
-    current_subject_id = st.selectbox(
-        "当前科目",
-        subject_ids,
-        index=subject_ids.index(selected_subject),
-        format_func=lambda value: next(
-            item["name"]
-            for item in subjects
-            if int(item["id"]) == int(value)
-        ),
-        key=selector_key,
-        on_change=lambda key=selector_key: st.session_state.__setitem__(
-            "selected_subject_id",
-            int(st.session_state[key]),
-        ),
-    )
-    current_subject_id = int(current_subject_id)
-    st.session_state["selected_subject_id"] = current_subject_id
+    selected_subject = int(st.session_state["selected_subject_id"])
 
-    with st.popover("＋ 新建科目"):
-        with st.form("create_subject_form"):
-            subject_name = st.text_input(
-                "科目名称",
-                placeholder="例如：云计算、数据结构",
-            )
-            subject_description = st.text_input(
-                "科目说明（可选）",
-                placeholder="例如：课程资料与个人笔记",
-            )
-            create_subject = st.form_submit_button(
-                "创建并切换",
+    with subject_col:
+        current_subject_id = st.selectbox(
+            "当前科目",
+            subject_ids,
+            index=subject_ids.index(selected_subject),
+            format_func=lambda value: next(
+                item["name"]
+                for item in subjects
+                if int(item["id"]) == int(value)
+            ),
+            key=selector_key,
+            label_visibility="collapsed",
+            help="当前科目",
+            on_change=lambda key=selector_key: st.session_state.__setitem__(
+                "selected_subject_id",
+                int(st.session_state[key]),
+            ),
+        )
+        current_subject_id = int(current_subject_id)
+        st.session_state["selected_subject_id"] = current_subject_id
+
+    with action_col:
+        with st.popover("＋ 科目", use_container_width=True):
+            with st.form("create_subject_form"):
+                subject_name = st.text_input(
+                    "科目名称",
+                    placeholder="例如：云计算、数据结构",
+                )
+                subject_description = st.text_input(
+                    "科目说明（可选）",
+                    placeholder="例如：课程资料与个人笔记",
+                )
+                create_subject = st.form_submit_button(
+                    "创建并切换",
+                    type="primary",
+                    use_container_width=True,
+                )
+            if create_subject:
+                try:
+                    new_id = db.add_subject(
+                        subject_name,
+                        subject_description,
+                    )
+                    st.session_state["selected_subject_id"] = new_id
+                    st.session_state["subject_selector_revision"] = (
+                        selector_revision + 1
+                    )
+                    st.rerun()
+                except Exception as exc:
+                    st.error(str(exc))
+
+if page == HOME_PAGE:
+    with st.container(key="home_hero"):
+        st.markdown(
+            '<div class="home-copy">'
+            '<div class="home-kicker">资料知识树 · 笔记语义校验</div>'
+            '<div class="home-title-row">'
+            '<h1 class="home-title">知衡</h1>'
+            '<div class="home-vertical">'
+            '<span class="home-seal">学</span><b>学习工作台</b></div>'
+            "</div>"
+            '<div class="home-divider"><span></span>'
+            "<b>ZHIHENG · LEARNING WORKBENCH</b>"
+            "</div>"
+            '<p class="home-subtitle">把每一页资料，读成一片会生长的知识森林</p>'
+            "</div>",
+            unsafe_allow_html=True,
+        )
+        cta_left, cta_mid, cta_right = st.columns([1.0, 1.85, 1.0])
+        with cta_mid:
+            st.button(
+                "生成知识树",
+                key="home_generate_tree",
                 type="primary",
+                on_click=_enter_generate_tree,
                 use_container_width=True,
             )
-        if create_subject:
-            try:
-                new_id = db.add_subject(
-                    subject_name,
-                    subject_description,
-                )
-                st.session_state["selected_subject_id"] = new_id
-                st.session_state["subject_selector_revision"] = (
-                    selector_revision + 1
-                )
-                st.rerun()
-            except Exception as exc:
-                st.error(str(exc))
-
-    st.divider()
-    page = st.radio(
-        "核心功能",
-        PAGE_OPTIONS,
-        key="main_navigation",
-    )
-    st.divider()
-    stats = db.dashboard_stats(
-        subject_id=int(current_subject_id)
-    )
-    st.caption(
-        f"资料 {stats['materials']} · "
-        f"知识点 {stats['knowledge']} · "
-        f"疑似问题 {stats['checks_suspicious']}"
-    )
-
-
-if page == PAGE_OPTIONS[0]:
+elif page == "资料校验与知识树":
     render_unified_workspace()
-elif page == PAGE_OPTIONS[1]:
+elif page == "笔记本":
     render_notebook_page()
-elif page == PAGE_OPTIONS[2]:
+elif page == "智能练习与学习成长":
     render_practice_page(
         int(current_subject_id),
         semantic_service_factory=get_semantic_service,
     )
-elif page == PAGE_OPTIONS[3]:
+elif page == "资料中心":
     render_materials_center_page()
 else:
     render_review_page()

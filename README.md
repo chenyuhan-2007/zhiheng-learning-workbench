@@ -29,7 +29,7 @@
 ## 项目结构
 
 ```text
-知衡学习工作台-融合版/
+知衡学习工作台/
 ├─ app.py                         # 五个主页面与统一工作台
 ├─ experiment_dashboard.py        # 独立实验看板（端口 8502）
 ├─ run.bat                        # 启动主应用
@@ -156,6 +156,8 @@ Copy-Item .env.example .env
 
 ## 运行教程与使用说明
 
+仓库已附带一份可直接查看的演示数据库 `runtime/studyguard.db`，启动后即可看到示例科目、资料、知识树和练习记录，不需要先手工导入数据。若希望从全新空白数据开始，可先备份并删除该数据库，程序会在首次启动时自动重建演示数据。
+
 ### 1. 启动主应用
 
 ```powershell
@@ -257,7 +259,7 @@ python -m unittest discover -s tests -v
 为保证代码仓库可公开访问且不包含敏感信息，本仓库不提交以下内容：
 
 - `.env`、API Key、访问令牌等运行密钥；
-- `runtime/` 下的本地上传资料、SQLite 数据库和日志；
+- `runtime/` 下的临时上传文件、转换缓存和日志（仅保留不含密钥的演示数据库 `runtime/studyguard.db`）；
 - `data/handwritten_notes/raw/` 中的个人手写照片原图，仅保留 OCR 统计记录和说明；
 - 体积较大的预训练模型权重 `artifacts/nli_structbert/pytorch_model.bin` 和 `artifacts/roberta_semantic/model.safetensors`。
 

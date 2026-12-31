@@ -9,7 +9,12 @@ ROBERTA_METRICS = ROOT / "results" / "roberta_metrics.json"
 
 
 @unittest.skipUnless(
-    ROBERTA_DIR.exists() and ROBERTA_METRICS.exists(),
+    ROBERTA_DIR.exists()
+    and ROBERTA_METRICS.exists()
+    and any(
+        (ROBERTA_DIR / filename).exists()
+        for filename in ("model.safetensors", "pytorch_model.bin")
+    ),
     "中文RoBERTa微调模型尚未训练",
 )
 class RobertaModelTest(unittest.TestCase):

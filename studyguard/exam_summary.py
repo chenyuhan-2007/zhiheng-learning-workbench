@@ -129,7 +129,14 @@ def is_valid_question_term(term: str) -> bool:
     if not value or value in BAD_TERM_VALUES:
         return False
     if len(value) < 2:
-        return False
+        # Keep one-character subject terms such as “栈 / 树 / 图 / 表”.
+        return bool(
+            re.fullmatch(r"[\u4e00-\u9fff]", value)
+            and not re.fullmatch(
+                r"[的是了着过吗呢啊吧其这那和与及或在为对把将被]",
+                value,
+            )
+        )
     if re.fullmatch(r"[的是了着过吗呢啊吧其这那和与及或在为对把将被]+", value):
         return False
     if re.fullmatch(r"[\d\s.,，%+\-—/]+", value):

@@ -4,7 +4,8 @@ __pycache__/
 .env
 .idea/
 .vscode/
-runtime/
+runtime/*
+!runtime/studyguard.db
 .streamlit/secrets.toml
 .DS_Store
 *.log

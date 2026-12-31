@@ -15,22 +15,26 @@ from .config import BASE_DIR, RUNTIME_DIR, ensure_directories
 
 def _load_local_env() -> None:
     """Load optional project .env values without overriding OS variables."""
-    env_path = BASE_DIR / ".env"
-    if not env_path.exists():
-        return
-    try:
-        lines = env_path.read_text(encoding="utf-8").splitlines()
-    except OSError:
-        return
-    for raw_line in lines:
-        line = raw_line.strip()
-        if not line or line.startswith("#") or "=" not in line:
+    candidates = [
+        directory / ".env"
+        for directory in (BASE_DIR, *list(BASE_DIR.parents)[:3])
+    ]
+    for env_path in candidates:
+        if not env_path.exists():
             continue
-        key, value = line.split("=", 1)
-        key = key.strip()
-        value = value.strip().strip('"').strip("'")
-        if key and key not in os.environ:
-            os.environ[key] = value
+        try:
+            lines = env_path.read_text(encoding="utf-8").splitlines()
+        except OSError:
+            continue
+        for raw_line in lines:
+            line = raw_line.strip()
+            if not line or line.startswith("#") or "=" not in line:
+                continue
+            key, value = line.split("=", 1)
+            key = key.strip()
+            value = value.strip().strip('"').strip("'")
+            if key and key not in os.environ:
+                os.environ[key] = value
 
 
 _load_local_env()
